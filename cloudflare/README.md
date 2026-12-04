@@ -19,7 +19,7 @@ just cloudflare-apply
 
 `cloudflare-apply` shows the plan and asks for confirmation before it changes anything.
 
-The recipes read `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` from `~/.config/sops-nix/secrets/`, which Home Manager renders from `wimpysworld/nix-config`. They derive the S3 credentials for the `wimpysworld-tofu-state` state bucket from the token: the access key is the token ID, and the secret is the SHA-256 of the token value. The state key is `extra-life/terraform.tfstate`.
+The recipes use the workstation's Cloudflare credentials from `wimpysworld/nix-config`, and keep state in the private `wimpysworld-tofu-state` bucket under `extra-life/`.
 
 ## What OpenTofu does not manage
 
