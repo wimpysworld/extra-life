@@ -470,6 +470,7 @@
                 nix-output-monitor
                 nixfmt
                 nixfmt-tree
+                opentofu
                 rclone
                 sops
                 statix

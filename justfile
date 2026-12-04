@@ -583,23 +583,29 @@ boot-disk: build-disk
 vm *args:
     nix run .#vm-retro -- {{ args }}
 
-# Provision the extralife-ota Cloudflare R2 bucket and custom domain via wrangler and sops
-cf-setup:
+# Show the Cloudflare changes that OpenTofu would make
+cloudflare-plan: (_cloudflare-tofu "plan")
+
+# Apply the Cloudflare configuration with OpenTofu, after confirmation
+cloudflare-apply: (_cloudflare-tofu "apply")
+
+_cloudflare-tofu action:
     #!/usr/bin/env bash
     set -euo pipefail
-    secrets_file="secrets/secrets.yaml"
-    if [[ ! -f "${secrets_file}" ]]; then
-        echo "Error: ${secrets_file} not found" >&2
-        exit 1
-    fi
-    echo "Cloudflare 󰅟 Provisioning R2 bucket and extralife-ota.wimpys.world"
-    export CLOUDFLARE_ACCOUNT_ID
-    export CLOUDFLARE_API_TOKEN
-    CLOUDFLARE_ACCOUNT_ID="$(sops decrypt --extract '["cloudflare_account_id"]' "${secrets_file}")"
-    CLOUDFLARE_API_TOKEN="$(sops decrypt --extract '["cloudflare_api_token"]' "${secrets_file}")"
-    zone_id="$(sops decrypt --extract '["cloudflare_zone_id"]' "${secrets_file}")"
-    wrangler r2 bucket create extralife-ota || true
-    wrangler r2 bucket domain add extralife-ota --domain extralife-ota.wimpys.world --zone-id "${zone_id}" --force
+    secrets="${XDG_CONFIG_HOME:-$HOME/.config}/sops-nix/secrets"
+    read_secret() { tr -d '\n' < "${secrets}/$1"; }
+    export CLOUDFLARE_API_TOKEN TF_VAR_account_id
+    export AWS_ACCESS_KEY_ID AWS_SECRET_ACCESS_KEY
+    CLOUDFLARE_API_TOKEN=$(read_secret CLOUDFLARE_API_TOKEN)
+    TF_VAR_account_id=$(read_secret CLOUDFLARE_ACCOUNT_ID)
+    # R2 accepts an API token as S3 credentials: the access key is the token ID
+    # and the secret is the SHA-256 of the token value.
+    AWS_ACCESS_KEY_ID=$(curl -fsS -H "Authorization: Bearer ${CLOUDFLARE_API_TOKEN}" \
+        "https://api.cloudflare.com/client/v4/accounts/${TF_VAR_account_id}/tokens/verify" | jq -r .result.id)
+    AWS_SECRET_ACCESS_KEY=$(printf '%s' "${CLOUDFLARE_API_TOKEN}" | sha256sum | cut -d' ' -f1)
+    cd cloudflare/tofu
+    tofu init -input=false >/dev/null
+    tofu {{ action }}
 
 # Publish staged dist/ artefacts and merged releases.json to Cloudflare R2
 publish-ota target="":

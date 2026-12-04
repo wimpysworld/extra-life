@@ -4,7 +4,7 @@ Extra Life provides a reproducible development environment for `x86_64-linux`, `
 
 ## Development shell (`nix develop` and `direnv`)
 
-The repository includes a flake development shell (`devShells.default`) and an `.envrc` file for `direnv`. The shell installs `just`, `nixfmt`, `nixfmt-tree`, `deadnix`, `statix`, `actionlint`, `nix-output-monitor` (`nom`), `jq`, `rclone`, `sops`, `wrangler`, `xz`, `zstd`, and `vm-retro`.
+The repository includes a flake development shell (`devShells.default`) and an `.envrc` file for `direnv`. The shell installs `just`, `nixfmt`, `nixfmt-tree`, `deadnix`, `statix`, `actionlint`, `nix-output-monitor` (`nom`), `jq`, `opentofu`, `rclone`, `sops`, `wrangler`, `xz`, `zstd`, and `vm-retro`.
 
 ```bash
 # Enter the development shell directly
@@ -32,7 +32,7 @@ Run `just` with no arguments to list all recipes in the repository `justfile`. T
 | `just boot-iso` | Builds `.#iso` and boots `.vm/extra-life.iso` in `vm-retro`. |
 | `just vm *args` | Passes arguments (`--shutdown`, `--kill`, `--usb-device VID:PID`) directly to `nix run .#vm-retro`. |
 | `just publish-ota [target]` | Builds missing target artefacts with `just build-device`, merges existing `r2:extralife-ota/releases.json` entries with local `dist/v*/*/meta.json` manifests, and uploads `dist/v<version>/<variant>/` and `dist/releases.json` to Cloudflare R2 (`extralife-ota.wimpys.world`). |
-| `just cf-setup` | Decrypts Cloudflare credentials from `secrets/secrets.yaml` with `sops` and provisions the `extralife-ota` R2 bucket and `extralife-ota.wimpys.world` custom domain with `wrangler`. |
+| `just cloudflare-plan`, `just cloudflare-apply` | Plans or applies the OpenTofu configuration for the `extralife-ota` R2 bucket. See [`cloudflare/README.md`](https://github.com/wimpysworld/extra-life/blob/main/cloudflare/README.md) for what this repository owns on Cloudflare and how to recreate the `extralife-ota.wimpys.world` custom domain. |
 | `just update` | Updates `flake.lock` inputs (`just update [input] [lock_only] [override_url]`). |
 | `just clean` | Stops `vm-retro` if it runs, deletes `.vm/` and `dist/`, and removes `result` and `result-*` symlinks. |
 

@@ -18,6 +18,7 @@ Extra Life (`extra-life`) is a NixOS retro game appliance flake that runs `ludo 
 ## Architecture notes
 
 - Publish release images, update bundles, and release metadata to Cloudflare R2 through `just publish-ota`.
+- Manage the `extralife-ota` R2 bucket with OpenTofu through `just cloudflare-plan` and `just cloudflare-apply`. Read `cloudflare/README.md` for what this repository owns on Cloudflare.
 - Track `nixos-26.05` as the primary `nixpkgs` input. Expose `nixos-unstable` at `pkgs.unstable` for package overrides. Keep the flake structure ready to switch to `nixos-26.11` when that release branches.
 - Keep the system a pure appliance. Boot straight into `cage`. Run `ludo -ludos` as user `ludo` (user identifier (UID) 1000).
 - Do not add a desktop environment, display manager, X11 server, Xwayland layer, or RetroArch user interface (UI).
