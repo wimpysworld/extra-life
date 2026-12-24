@@ -206,7 +206,6 @@ in
     };
 
     boot.initrd = {
-      systemd.enable = true;
       supportedFilesystems = [
         "vfat"
         "ext4"
