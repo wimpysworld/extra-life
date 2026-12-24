@@ -13,7 +13,6 @@
 
   boot = {
     consoleLogLevel = if config.extraLife.debug then 7 else 3;
-    initrd.systemd.enable = true;
     loader = {
       grub.enable = lib.mkForce false;
       timeout = lib.mkForce 0;
