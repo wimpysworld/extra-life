@@ -6,7 +6,7 @@
     <meta name="color-scheme" content="light dark">
     <meta name="theme-color" content="#fff" media="(prefers-color-scheme: light)">
     <meta name="theme-color" content="rgb(19, 22.5, 30.5)" media="(prefers-color-scheme: dark)">
-    <meta name="description" content="Extra Life is a clean console operating system that gives extra life to classic games and hardware.">
+    <meta name="description" content="Extra Life is a clean console operating system that gives classic games extra life on modern hardware.">
     <title>Extra Life</title>
     <link rel="icon" href="icon.svg" type="image/svg+xml">
     <script src="theme.js"></script>
@@ -50,95 +50,36 @@
 
     <main id="main" class="container" tabindex="-1">
       <section class="site-hero" aria-labelledby="hero-title">
+        <h1 id="hero-title">Give classic games extra&nbsp;life on&nbsp;modern hardware</h1>
         <div class="hero-copy">
-          <p class="eyebrow">Retro gaming appliance</p>
-          <h1 id="hero-title">Extra Life</h1>
-          <p class="lead">Extra Life is a clean, uncluttered console operating system that gives extra life to classic games and hardware. Turn on your handheld, Raspberry Pi, or personal computer (PC) and start playing immediately.</p>
-          <p>The system boots straight into your game library with zero text consoles, zero emulator setup menus, and automatic updates.</p>
+          <p class="lead">Extra Life is an operating system that turns your handheld, Raspberry Pi or PC into a games console. Switch it on, pick a game and play.</p>
           <div class="site-hero-actions">
-            <a class="primary-action" href="./devices.html">Find Your Device <span class="octicon inline-icon arrow-down" aria-hidden="true"></span></a>
-            <a class="text-link" href="#systems">Explore Supported Systems</a>
+            <a class="primary-action" href="./devices.html">Find Your Device</a>
+            <a class="text-link" href="#systems">See the systems it plays</a>
           </div>
-          <p class="hero-note">Supports 80+ handhelds, Raspberry Pi boards, retro cases, and PCs with 33 built-in emulators.</p>
         </div>
+        <picture class="hero-lineup">
+          <source media="(max-width: 40rem)" srcset="lineup-small.svg" width="345" height="155">
+          <img src="lineup.svg" alt="A line-up of supported devices at their true relative sizes, including a Raspberry Pi 5, folding, upright and widescreen handhelds." width="982" height="155">
+        </picture>
+      </section>
 
-        <figure class="console-showcase" aria-label="Extra Life console screen and quick start steps">
-          <div class="console-screen">
-            <svg viewBox="0 0 560 320" role="img" aria-label="Illustration of the Extra Life Ludo game library interface" xmlns="http://www.w3.org/2000/svg">
-              <defs>
-                <linearGradient id="screen-bg" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0%" stop-color="#131722"/>
-                  <stop offset="100%" stop-color="#1e2436"/>
-                </linearGradient>
-                <linearGradient id="accent-pink" x1="0" y1="0" x2="1" y2="1">
-                  <stop offset="0%" stop-color="#ff135b"/>
-                  <stop offset="100%" stop-color="#ff5c8d"/>
-                </linearGradient>
-              </defs>
-              <rect width="560" height="320" rx="14" fill="url(#screen-bg)"/>
-              <rect x="18" y="16" width="524" height="36" rx="8" fill="#0d1018" opacity="0.7"/>
-              <circle cx="38" cy="34" r="10" fill="#ff135b"/>
-              <path d="M34 34h8M38 30v8" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
-              <text x="56" y="39" fill="#ffffff" font-family="sans-serif" font-size="13" font-weight="700">Extra Life</text>
-              <text x="135" y="39" fill="#9ba3b8" font-family="sans-serif" font-size="12">Super Nintendo</text>
-              <circle cx="478" cy="34" r="4" fill="#3dd68c"/>
-              <text x="488" y="38" fill="#9ba3b8" font-family="sans-serif" font-size="11">Wi-Fi</text>
-
-              <g transform="translate(24, 68)">
-                <rect x="0" y="0" width="96" height="132" rx="10" fill="#252c40" stroke="#36405a" stroke-width="1.5"/>
-                <rect x="12" y="14" width="72" height="54" rx="6" fill="#181d2c"/>
-                <path d="M36 41h24M48 29v24" stroke="#6d7894" stroke-width="4" stroke-linecap="round"/>
-                <rect x="12" y="80" width="56" height="8" rx="4" fill="#9ba3b8"/>
-                <rect x="12" y="94" width="40" height="6" rx="3" fill="#5e6782"/>
-
-                <rect x="112" y="-6" width="112" height="144" rx="12" fill="#2a324b" stroke="#ff135b" stroke-width="3"/>
-                <rect x="126" y="10" width="84" height="68" rx="6" fill="url(#accent-pink)"/>
-                <polygon points="160,30 160,58 184,44" fill="#ffffff"/>
-                <rect x="126" y="90" width="72" height="9" rx="4.5" fill="#ffffff"/>
-                <rect x="126" y="106" width="52" height="7" rx="3.5" fill="#ff85aa"/>
-                <rect x="126" y="119" width="38" height="12" rx="6" fill="#ff135b"/>
-                <text x="145" y="128" fill="#ffffff" font-family="sans-serif" font-size="8" font-weight="700" text-anchor="middle">PLAY</text>
-
-                <rect x="240" y="0" width="96" height="132" rx="10" fill="#252c40" stroke="#36405a" stroke-width="1.5"/>
-                <rect x="252" y="14" width="72" height="54" rx="6" fill="#181d2c"/>
-                <circle cx="288" cy="41" r="14" stroke="#4c9aff" stroke-width="3" fill="none"/>
-                <rect x="252" y="80" width="64" height="8" rx="4" fill="#9ba3b8"/>
-                <rect x="252" y="94" width="44" height="6" rx="3" fill="#5e6782"/>
-
-                <rect x="352" y="0" width="96" height="132" rx="10" fill="#252c40" stroke="#36405a" stroke-width="1.5"/>
-                <rect x="364" y="14" width="72" height="54" rx="6" fill="#181d2c"/>
-                <rect x="384" y="27" width="32" height="28" rx="4" stroke="#f5a623" stroke-width="3" fill="none"/>
-                <rect x="364" y="80" width="52" height="8" rx="4" fill="#9ba3b8"/>
-                <rect x="364" y="94" width="36" height="6" rx="3" fill="#5e6782"/>
-              </g>
-
-              <rect x="24" y="220" width="512" height="80" rx="10" fill="#0d1018" opacity="0.85"/>
-              <g transform="translate(40, 238)">
-                <circle cx="14" cy="14" r="14" fill="#ff135b"/>
-                <text x="14" y="18" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle">01</text>
-                <text x="38" y="13" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="700">Pick your device</text>
-                <text x="38" y="28" fill="#9ba3b8" font-family="sans-serif" font-size="11">Flash to SD or USB</text>
-              </g>
-              <g transform="translate(208, 238)">
-                <circle cx="14" cy="14" r="14" fill="#2563eb"/>
-                <text x="14" y="18" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle">02</text>
-                <text x="38" y="13" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="700">Copy your games</text>
-                <text x="38" y="28" fill="#9ba3b8" font-family="sans-serif" font-size="11">Via SD card or Wi-Fi</text>
-              </g>
-              <g transform="translate(378, 238)">
-                <circle cx="14" cy="14" r="14" fill="#10b981"/>
-                <text x="14" y="18" fill="#ffffff" font-family="sans-serif" font-size="11" font-weight="700" text-anchor="middle">03</text>
-                <text x="38" y="13" fill="#ffffff" font-family="sans-serif" font-size="12" font-weight="700">Pick and play</text>
-                <text x="38" y="28" fill="#9ba3b8" font-family="sans-serif" font-size="11">Instant controller play</text>
-              </g>
-            </svg>
-          </div>
-          <ol class="quick-start-list">
-            <li><span class="step-badge">01</span> <strong>Pick your device and flash</strong> the Extra Life image to a Secure Digital (SD) card or Universal Serial Bus (USB) drive.</li>
-            <li><span class="step-badge">02</span> <strong>Copy games via SD card or Wi-Fi</strong> right from your computer file manager.</li>
-            <li><span class="step-badge">03</span> <strong>Pick a game and play</strong> with automatic controller setup and save states.</li>
-          </ol>
-        </figure>
+      <section class="section-rule" aria-labelledby="steps-title">
+        <h2 id="steps-title">Three steps to your first game</h2>
+        <ol class="step-list">
+          <li>
+            <h3>Flash the image</h3>
+            <p>Find your device, download its image and write it to a microSD card or USB drive.</p>
+          </li>
+          <li>
+            <h3>Copy your games</h3>
+            <p>Put the card in your computer and drag your games across, or send them over Wi-Fi.</p>
+          </li>
+          <li>
+            <h3>Press start</h3>
+            <p>Your library is the first thing you see. Controllers and save states are ready to use.</p>
+          </li>
+        </ol>
       </section>
 
       <section class="features section-rule" aria-labelledby="features-title">
@@ -169,40 +110,56 @@
 
       <section id="systems" class="section-rule" aria-labelledby="systems-title">
         <div class="section-heading">
-          <p class="eyebrow">40+ classic platforms</p>
           <h2 id="systems-title">Play the systems you love</h2>
           <p>Extra Life includes 33 pre-configured emulators so that your games run out of the box. Drop your games into the matching system folder and start playing.</p>
         </div>
 
-        <div class="row systems-grid">
-          <div class="col-12 col-md-6 col-lg-4">
-            <article class="card-primary system-card">
-              <div class="system-card-head">
-                <span class="system-icon" aria-hidden="true">
-                  <svg viewBox="0 0 36 36" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2">
-                    <rect x="3" y="10" width="30" height="16" rx="4"/>
-                    <path d="M9 18h6M12 15v6"/>
-                    <circle cx="24" cy="19" r="2" fill="currentColor"/>
-                    <circle cx="28" cy="16" r="2" fill="currentColor"/>
-                  </svg>
-                </span>
-                <h3>Nintendo Consoles</h3>
-              </div>
-              <p>From 8-bit family classics to 3D home consoles.</p>
-              <ul class="tag-list" aria-label="Supported Nintendo consoles">
-                <li>NES</li>
-                <li>Famicom Disk System</li>
-                <li>Super Nintendo</li>
-                <li>Satellaview</li>
-                <li>Sufami Turbo</li>
-                <li>Nintendo 64</li>
-                <li>GameCube</li>
-                <li>Wii</li>
-                <li>Virtual Boy</li>
-              </ul>
-            </article>
+        <div class="system-group">
+          <div class="system-group-head">
+            <h3>Nintendo consoles</h3>
+            <p>From 8-bit family classics to 3D home consoles.</p>
           </div>
+          <ul class="system-list">
+            <li>
+              <img src="systems/nes.svg" alt="" width="320" height="200" loading="lazy">
+              <span>NES</span>
+            </li>
+            <li>
+              <img src="systems/famicom-disk-system.svg" alt="" width="320" height="200" loading="lazy">
+              <span>Famicom Disk System</span>
+            </li>
+            <li>
+              <img src="systems/super-nintendo.svg" alt="" width="320" height="200" loading="lazy">
+              <span>Super Nintendo</span>
+            </li>
+            <li>
+              <img src="systems/satellaview.svg" alt="" width="320" height="200" loading="lazy">
+              <span>Satellaview</span>
+            </li>
+            <li>
+              <img src="systems/sufami-turbo.svg" alt="" width="320" height="200" loading="lazy">
+              <span>Sufami Turbo</span>
+            </li>
+            <li>
+              <img src="systems/nintendo-64.svg" alt="" width="320" height="200" loading="lazy">
+              <span>Nintendo 64</span>
+            </li>
+            <li>
+              <img src="systems/gamecube.svg" alt="" width="320" height="200" loading="lazy">
+              <span>GameCube</span>
+            </li>
+            <li>
+              <img src="systems/wii.svg" alt="" width="320" height="200" loading="lazy">
+              <span>Wii</span>
+            </li>
+            <li>
+              <img src="systems/virtual-boy.svg" alt="" width="320" height="200" loading="lazy">
+              <span>Virtual Boy</span>
+            </li>
+          </ul>
+        </div>
 
+        <div class="row systems-grid">
           <div class="col-12 col-md-6 col-lg-4">
             <article class="card-primary system-card">
               <div class="system-card-head">
@@ -505,7 +462,7 @@
             <img class="brand-mark" src="icon.svg" alt="" width="40" height="40">
             <span class="brand-name">Extra Life</span>
           </a>
-          <p>Give Extra Life to Classic Games and Hardware 🕹️</p>
+          <p>Give Classic Games Extra Life on Modern Hardware 🕹️</p>
         </div>
         <nav class="footer-links" aria-label="Footer navigation">
           <div><h3>Resources</h3><ul>

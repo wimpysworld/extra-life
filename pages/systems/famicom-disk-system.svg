@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Famicom Disk System</title>
+  <path d="M99.7 118.6L220.3 118.6L221.5 122.7L221.5 187.5Q221.5 189.9 219 189.9L101 189.9Q98.5 189.9 98.5 187.5L98.5 122.7Z" fill="#bb1a22" stroke="#7a0f16" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M99.7 118.6L220.3 118.6L221.5 122.7L98.5 122.7Z" fill="#cf2730"/>
+  <rect x="100.5" y="128.4" width="118.9" height="45.1" rx="1.6" fill="#232428"/>
+  <path d="M102.6 150.6L114.9 150.6M102.6 153.9L114.9 153.9M102.6 157.1L114.9 157.1M102.6 160.4L114.9 160.4M102.6 163.7L114.9 163.7M102.6 167L114.9 167M102.6 170.3L114.9 170.3M191.2 160.4L217.4 160.4M191.2 163.7L217.4 163.7M191.2 167L217.4 167M191.2 170.3L217.4 170.3" fill="none" stroke="#4a4c55" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="118.2" y="132.5" width="69.7" height="36.1" rx="1.6" fill="#131418" stroke="#4a4c55" stroke-width="1"/>
+  <rect x="123.1" y="139.1" width="52.5" height="4.9" fill="#000"/>
+  <rect x="149.3" y="144" width="26.2" height="4.1" fill="#34353b"/>
+  <rect x="167.4" y="153" width="11.5" height="6.6" rx="1" fill="#f2c21b"/>
+  <path d="M122.3 156.3L137 156.3" fill="none" stroke="#d9d9d6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="191.2" y="132.5" width="27.1" height="23.8" rx="1.2" fill="#232428" stroke="#4a4c55" stroke-width="1"/>
+  <circle cx="197.7" cy="149.8" r="1.5" fill="#ff3b3b"/>
+  <path d="M99.3 181.7L220.7 181.7" fill="none" stroke="#7a0f16" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M107.4 33L212.6 33Q217.2 33 217.3 34.6L221.5 90.7L221.5 116.1Q221.5 118.6 219 118.6L101 118.6Q98.5 118.6 98.5 116.1L98.5 90.7L102.7 34.6Q102.8 33 107.4 33Z" fill="#dcd6c8"/>
+  <path d="M107.4 33L212.6 33Q217.2 33 217.3 34.6L221.4 89.2Q221.5 90.7 216.6 90.7L103.4 90.7Q98.5 90.7 98.6 89.2L102.7 34.6Q102.8 33 107.4 33Z" fill="#ece7db"/>
+  <path d="M109.1 78.1L210.9 78.1L211.3 84.4L108.7 84.4Z" fill="#a81c2e"/>
+  <path d="M120.3 81.3L183.5 81.3" fill="none" stroke="#e3c98a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M126.8 61.3L141 61.3L140.9 66.1L126.6 66.1Z" fill="#a81c2e" stroke="#8a1424" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M179 61.3L193.2 61.3L193.4 66.1L179.1 66.1Z" fill="#a81c2e" stroke="#8a1424" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M98.5 90.7L221.5 90.7" fill="none" stroke="#c2bcae" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="147.7" y="100.6" width="24.6" height="13.1" rx="1.6" fill="#a81c2e" stroke="#8a1424" stroke-width="1"/>
+  <path d="M107.4 33L212.6 33Q217.2 33 217.3 34.6L221.5 90.7L221.5 116.1Q221.5 118.6 219 118.6L101 118.6Q98.5 118.6 98.5 116.1L98.5 90.7L102.7 34.6Q102.8 33 107.4 33Z" fill="none" stroke="#9c9687" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M103.3 17L113.3 17L111.3 50.1L100.9 50.1Z" fill="#b3243a" stroke="#6e0f1c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="100.9" y="50.1" width="10.4" height="19.7" fill="#8e1526" stroke="#6e0f1c" stroke-width="1"/>
+  <path d="M206.7 17L216.7 17L219.1 50.1L208.7 50.1Z" fill="#b3243a" stroke="#6e0f1c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="208.7" y="50.1" width="10.4" height="19.7" fill="#8e1526" stroke="#6e0f1c" stroke-width="1"/>
+  <path d="M119.6 7.4L200.4 7.4L201.6 31.5L118.4 31.5Z" fill="#34353b" stroke="#6b707c" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="118.4" y="31.5" width="83.3" height="24.6" fill="#232428" stroke="#6b707c" stroke-width="1.2"/>
+  <path d="M120.7 17.3L199.3 17.3M120.6 18.4L199.4 18.4M120.5 19.4L199.5 19.4" fill="none" stroke="#4a4c55" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M170.1 23.1L191.9 23.1" fill="none" stroke="#c9c9c6" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M149.8 52.2L170.2 52.2L170.3 60L149.7 60Z" fill="#b92a3c" stroke="#6e0f1c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="149.7" y="60" width="20.7" height="6.6" fill="#8e1526" stroke="#6e0f1c" stroke-width="1"/>
+</svg>

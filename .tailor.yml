@@ -12,7 +12,7 @@ mcp:
   playwright: false
 
 repository:
-  description: "Give Extra Life to Classic Games 🕹️"
+  description: "Give Classic Games Extra Life on Modern Hardware 🕹️"
   homepage: "https://extralife.wimpys.world"
   has_wiki: true
   has_discussions: false

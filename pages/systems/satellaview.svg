@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Satellaview</title>
+  <rect x="98.8" y="142.7" width="122.4" height="14.6" rx="3.3" fill="#bab8b4" stroke="#85858c" stroke-width="2.5"/>
+  <path d="M113.5 61.2L206.5 61.2Q221.2 61.2 221.7 66L226.5 109.5L226.5 141.4Q226.5 150.7 217.2 150.7L102.8 150.7Q93.5 150.7 93.5 141.4L93.5 109.5L98.3 66Q98.8 61.2 113.5 61.2Z" fill="#cbc9c5"/>
+  <path d="M113.5 61.2L206.5 61.2Q221.2 61.2 221.7 66L226 104.7Q226.5 109.5 210.5 109.5L109.5 109.5Q93.5 109.5 94 104.7L98.3 66Q98.8 61.2 113.5 61.2Z" fill="#dcdad6"/>
+  <path d="M114.5 63.4L205.5 63.4M108.4 91.5L106.8 109.5M211.6 91.5L213.2 109.5" fill="none" stroke="#b1afab" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M115.7 64.4L204.3 64.4Q210.5 64.4 210.6 66.4L212.7 89.5Q212.9 91.5 206.5 91.5L113.5 91.5Q107.1 91.5 107.3 89.5L109.4 66.4Q109.5 64.4 115.7 64.4Z" fill="#939297" stroke="#7d7c82" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M122.7 70.8L197.3 70.8Q199.8 70.8 199.9 71.6L200.1 74Q200.1 74.8 197.6 74.8L122.4 74.8Q119.9 74.8 119.9 74L120.1 71.6Q120.2 70.8 122.7 70.8Z" fill="#77767c"/>
+  <path d="M125.1 71.8L194.9 71.8Q196.8 71.8 196.8 72.4L196.9 73.2Q196.9 73.8 195 73.8L125 73.8Q123.1 73.8 123.1 73.2L123.2 72.4Q123.2 71.8 125.1 71.8Z" fill="#5d5d64"/>
+  <ellipse cx="198.9" cy="66.4" rx="2.8" ry="0.9" fill="#3b63d6"/>
+  <ellipse cx="194.6" cy="67.4" rx="2.8" ry="0.9" fill="#2f9e4f"/>
+  <ellipse cx="203.3" cy="67.4" rx="2.8" ry="0.9" fill="#d8232a"/>
+  <ellipse cx="199" cy="68.4" rx="2.9" ry="0.9" fill="#f2c21b"/>
+  <path d="M117 80.4L133.4 80.4Q135.9 80.4 135.9 81.2L135.7 87.1Q135.6 87.9 133.1 87.9L116.4 87.9Q113.8 87.9 113.9 87.1L114.4 81.2Q114.4 80.4 117 80.4Z" fill="#c9c7c3" stroke="#7d7c82" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M186.6 80.4L203 80.4Q205.6 80.4 205.6 81.2L206.1 87.1Q206.2 87.9 203.6 87.9L186.9 87.9Q184.4 87.9 184.3 87.1L184.1 81.2Q184.1 80.4 186.6 80.4Z" fill="#c9c7c3" stroke="#7d7c82" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M118.8 81.2L131.5 81.2Q132.7 81.2 132.7 81.5L132.6 84.7Q132.6 85.1 131.3 85.1L118.5 85.1Q117.2 85.1 117.3 84.7L117.5 81.5Q117.5 81.2 118.8 81.2Z" fill="#5d5d64"/>
+  <path d="M188.6 81.9L201.3 81.9Q202.5 81.9 202.6 82.3L202.8 86.3Q202.9 86.7 201.6 86.7L188.8 86.7Q187.5 86.7 187.5 86.3L187.3 82.3Q187.3 81.9 188.6 81.9Z" fill="#5d5d64"/>
+  <path d="M145.4 80.8L174.6 80.8Q177.7 80.8 177.8 81.7L177.9 86.9Q178 87.9 174.7 87.9L145.3 87.9Q142 87.9 142.1 86.9L142.2 81.7Q142.3 80.8 145.4 80.8Z" fill="#88878d" stroke="#6a696f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M117 96.7L149.6 96.7" fill="none" stroke="#55565c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M116.9 99.1L157.4 99.1" fill="none" stroke="#55565c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M191.6 103.9L197.6 103.9Q198.9 103.9 198.9 104.3L198.9 104.7Q198.9 105.1 197.6 105.1L191.7 105.1Q190.4 105.1 190.3 104.7L190.3 104.3Q190.3 103.9 191.6 103.9Z" fill="#f0443a"/>
+  <path d="M93.5 109.5L226.5 109.5" fill="none" stroke="#b1afab" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="102.8" y="122.1" width="109.1" height="21.9" rx="11" fill="#bcbab6" stroke="#96969c" stroke-width="1.2"/>
+  <rect x="120.1" y="128.4" width="26.6" height="9.3" rx="2.7" fill="#6f6f76" stroke="#4d4d54" stroke-width="1.2"/>
+  <rect x="122.8" y="131.1" width="8" height="4" rx="1" fill="#b9b8b4"/>
+  <rect x="132.7" y="131.1" width="11.3" height="4" rx="1" fill="#b9b8b4"/>
+  <rect x="166.7" y="128.4" width="26.6" height="9.3" rx="2.7" fill="#6f6f76" stroke="#4d4d54" stroke-width="1.2"/>
+  <rect x="169.3" y="131.1" width="8" height="4" rx="1" fill="#b9b8b4"/>
+  <rect x="179.3" y="131.1" width="11.3" height="4" rx="1" fill="#b9b8b4"/>
+  <circle cx="110.1" cy="133.1" r="2.7" fill="none" stroke="#a3a29e" stroke-width="1"/>
+  <circle cx="204.6" cy="133.1" r="2.7" fill="none" stroke="#a3a29e" stroke-width="1"/>
+  <path d="M113.5 61.2L206.5 61.2Q221.2 61.2 221.7 66L226.5 109.5L226.5 141.4Q226.5 150.7 217.2 150.7L102.8 150.7Q93.5 150.7 93.5 141.4L93.5 109.5L98.3 66Q98.8 61.2 113.5 61.2Z" fill="none" stroke="#85858c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M92.2 154.7Q92.2 150.7 96.2 150.7L223.8 150.7Q227.8 150.7 227.8 154.7L227.8 176L219.9 190.6L100.2 190.6L92.2 176Z" fill="#d2d0cc" stroke="#85858c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="100.2" y="156" width="114.4" height="20" rx="2.7" fill="#dcdad6" stroke="#b1afab" stroke-width="1"/>
+  <rect x="105.5" y="162" width="6.7" height="6.7" rx="1.3" fill="#3a3b42"/>
+  <path d="M115.4 163.3L133.4 163.3" fill="none" stroke="#55565c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M115.4 167.3L142.7 167.3" fill="none" stroke="#55565c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="174.6" cy="166" r="6" fill="#cfcdc9" stroke="#b1afab" stroke-width="1"/>
+  <path d="M174.6 164L174.6 170" fill="none" stroke="#3a3b42" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="195.9" cy="166" r="6" fill="#cfcdc9" stroke="#b1afab" stroke-width="1"/>
+  <path d="M195.9 164L195.9 170" fill="none" stroke="#f0443a" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M105.1 180.6H214.9" stroke="#9a9894" stroke-width="2" stroke-dasharray="2 2.7"/>
+  <path d="M107.5 185.3H212.5" stroke="#9a9894" stroke-width="2" stroke-dasharray="2 2.7"/>
+  <path d="M120.1 10L199.9 10L200.1 13.6L119.9 13.6Z" fill="#7a7b83" stroke="#3f4047" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="119.9" y="13.6" width="80.2" height="61.2" fill="#5c5d65" stroke="#3f4047" stroke-width="1.2"/>
+  <rect x="134.9" y="16.2" width="50.1" height="23.9" rx="2" fill="#6c6d75" stroke="#484950" stroke-width="1"/>
+  <rect x="139.9" y="19.6" width="40.1" height="8" rx="1" fill="#ecebe6"/>
+  <rect x="126.2" y="44.2" width="67.7" height="23.9" rx="1.3" fill="#f1e372"/>
+  <rect x="126.2" y="44.2" width="67.7" height="5.3" rx="1.3" fill="#ecebe6"/>
+  <rect x="148.7" y="53.5" width="22.6" height="8.6" rx="1.3" fill="#e0457b"/>
+</svg>

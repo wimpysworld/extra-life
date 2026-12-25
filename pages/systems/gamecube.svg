@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Nintendo GameCube</title>
+  <rect x="116.5" y="10" width="87" height="22.2" rx="7.4" fill="#22232a" stroke="#6b707c" stroke-width="1.5"/>
+  <path d="M105.8 21.1L214.2 21.1Q224.5 21.1 224.9 26.1L229.3 88.1L229.3 184.3Q229.3 189.9 223.8 189.9L96.1 189.9Q90.6 189.9 90.6 184.3L90.6 88.1L95.1 26.1Q95.5 21.1 105.8 21.1Z" fill="#5248a2"/>
+  <path d="M105.8 21.1L214.2 21.1Q224.5 21.1 224.9 26.1L229 83.1Q229.3 88.1 218.2 88.1L101.7 88.1Q90.6 88.1 91 83.1L95.1 26.1Q95.5 21.1 105.8 21.1Z" fill="#655bb5"/>
+  <path d="M132.2 30.3L187.8 30.3Q210.4 30.3 211 41.1L212.5 67.7Q213.1 78.5 189.3 78.5L130.7 78.5Q106.9 78.5 107.5 67.7L109 41.1Q109.6 30.3 132.2 30.3Z" fill="#5d53ad" stroke="#443a92" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="160" cy="54.4" rx="36.6" ry="17.1" fill="#17181c" stroke="#3d3e48" stroke-width="1.2"/>
+  <path d="M147.5 54.4L172.5 54.4" fill="none" stroke="#8f93a0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="109.7" cy="27.3" rx="7.8" ry="3.7" fill="#e9e9ef" stroke="#8f8fa0" stroke-width="1"/>
+  <path d="M190.2 23.6L209.1 23.6Q212.6 23.6 212.7 25.3L212.7 25.7Q212.8 27.3 209.4 27.3L190.3 27.3Q186.8 27.3 186.8 25.7L186.8 25.3Q186.7 23.6 190.2 23.6Z" fill="#655bb5" stroke="#443a92" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="102.9" cy="82.7" rx="8.7" ry="4" fill="#7468c8" stroke="#443a92" stroke-width="1.2"/>
+  <ellipse cx="217" cy="82.7" rx="8.7" ry="4" fill="#7468c8" stroke="#443a92" stroke-width="1.2"/>
+  <path d="M90.6 88.1L229.3 88.1" fill="none" stroke="#443a92" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="102.6" y="114" width="114.7" height="59.2" rx="5.6" fill="#d9dae0" stroke="#84859a" stroke-width="1.2"/>
+  <circle cx="119.3" cy="133.4" r="9.2" fill="#2b2c33" stroke="#84859a" stroke-width="1.2"/>
+  <circle cx="119.3" cy="133.4" r="4.2" fill="#4a4b55"/>
+  <circle cx="116.5" cy="119.6" r="0.8" fill="#84859a"/>
+  <circle cx="122" cy="119.6" r="0.8" fill="#84859a"/>
+  <circle cx="146.1" cy="133.4" r="9.2" fill="#2b2c33" stroke="#84859a" stroke-width="1.2"/>
+  <circle cx="146.1" cy="133.4" r="4.2" fill="#4a4b55"/>
+  <circle cx="143.3" cy="119.6" r="0.8" fill="#84859a"/>
+  <circle cx="148.9" cy="119.6" r="0.8" fill="#84859a"/>
+  <circle cx="173.8" cy="133.4" r="9.2" fill="#2b2c33" stroke="#84859a" stroke-width="1.2"/>
+  <circle cx="173.8" cy="133.4" r="4.2" fill="#4a4b55"/>
+  <circle cx="171.1" cy="119.6" r="0.8" fill="#84859a"/>
+  <circle cx="176.6" cy="119.6" r="0.8" fill="#84859a"/>
+  <circle cx="200.7" cy="133.4" r="9.2" fill="#2b2c33" stroke="#84859a" stroke-width="1.2"/>
+  <circle cx="200.7" cy="133.4" r="4.2" fill="#4a4b55"/>
+  <circle cx="197.9" cy="119.6" r="0.8" fill="#84859a"/>
+  <circle cx="203.4" cy="119.6" r="0.8" fill="#84859a"/>
+  <rect x="108.2" y="151.9" width="48.1" height="13.9" rx="2.3" fill="#c3c4cc" stroke="#84859a" stroke-width="1"/>
+  <rect x="113.7" y="157" width="37" height="3.7" rx="0.9" fill="#3a3b44"/>
+  <rect x="163.7" y="151.9" width="48.1" height="13.9" rx="2.3" fill="#c3c4cc" stroke="#84859a" stroke-width="1"/>
+  <rect x="169.2" y="157" width="37" height="3.7" rx="0.9" fill="#3a3b44"/>
+  <path d="M92.4 179.7L227.5 179.7" fill="none" stroke="#443a92" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="105.4" y="184.3" width="13" height="5.6" rx="0.9" fill="#443a92"/>
+  <rect x="201.6" y="184.3" width="13" height="5.6" rx="0.9" fill="#443a92"/>
+  <path d="M105.8 21.1L214.2 21.1Q224.5 21.1 224.9 26.1L229.3 88.1L229.3 184.3Q229.3 189.9 223.8 189.9L96.1 189.9Q90.6 189.9 90.6 184.3L90.6 88.1L95.1 26.1Q95.5 21.1 105.8 21.1Z" fill="none" stroke="#342b78" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

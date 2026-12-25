@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Sufami Turbo</title>
+  <rect x="89.3" y="173.1" width="141.5" height="16.9" rx="3.8" fill="#bab8b4" stroke="#85858c" stroke-width="2.5"/>
+  <path d="M106.2 67.7L213.8 67.7Q230.7 67.7 231.4 74.3L236.9 134.7L236.9 171.6Q236.9 182.4 226.1 182.4L93.9 182.4Q83.1 182.4 83.1 171.6L83.1 134.7L88.6 74.3Q89.3 67.7 106.2 67.7Z" fill="#cbc9c5"/>
+  <path d="M106.2 67.7L213.8 67.7Q230.7 67.7 231.4 74.3L236.3 128.1Q236.9 134.7 218.4 134.7L101.6 134.7Q83.1 134.7 83.7 128.1L88.6 74.3Q89.3 67.7 106.2 67.7Z" fill="#dcdad6"/>
+  <path d="M107.4 70.7L212.6 70.7M100.3 109.8L98.5 134.7M219.7 109.8L221.5 134.7" fill="none" stroke="#b1afab" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M108.8 72.1L211.2 72.1Q218.3 72.1 218.6 74.9L221 107Q221.2 109.8 213.7 109.8L106.3 109.8Q98.8 109.8 99 107L101.4 74.9Q101.7 72.1 108.8 72.1Z" fill="#939297" stroke="#7d7c82" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M116.8 81L203.2 81Q206.1 81 206.1 82.1L206.3 85.4Q206.4 86.5 203.5 86.5L116.5 86.5Q113.6 86.5 113.7 85.4L113.9 82.1Q113.9 81 116.8 81Z" fill="#77767c"/>
+  <path d="M119.6 82.4L200.4 82.4Q202.5 82.4 202.6 83.2L202.6 84.3Q202.7 85.1 200.5 85.1L119.5 85.1Q117.3 85.1 117.4 84.3L117.4 83.2Q117.5 82.4 119.6 82.4Z" fill="#5d5d64"/>
+  <ellipse cx="205" cy="74.9" rx="3.3" ry="1.3" fill="#3b63d6"/>
+  <ellipse cx="200.1" cy="76.3" rx="3.3" ry="1.3" fill="#2f9e4f"/>
+  <ellipse cx="210.1" cy="76.3" rx="3.3" ry="1.3" fill="#d8232a"/>
+  <ellipse cx="205.1" cy="77.7" rx="3.3" ry="1.3" fill="#f2c21b"/>
+  <path d="M110.2 94.3L129.3 94.3Q132.2 94.3 132.1 95.4L131.9 103.7Q131.8 104.8 128.9 104.8L109.6 104.8Q106.6 104.8 106.7 103.7L107.2 95.4Q107.3 94.3 110.2 94.3Z" fill="#c9c7c3" stroke="#7d7c82" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M190.7 94.3L209.8 94.3Q212.7 94.3 212.8 95.4L213.3 103.7Q213.4 104.8 210.4 104.8L191.1 104.8Q188.2 104.8 188.1 103.7L187.9 95.4Q187.8 94.3 190.7 94.3Z" fill="#c9c7c3" stroke="#7d7c82" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M112.4 95.4L127 95.4Q128.5 95.4 128.5 95.9L128.3 100.4Q128.3 100.9 126.8 100.9L112 100.9Q110.6 100.9 110.6 100.4L110.9 95.9Q110.9 95.4 112.4 95.4Z" fill="#5d5d64"/>
+  <path d="M193 96.5L207.7 96.5Q209.2 96.5 209.2 97L209.5 102.6Q209.6 103.1 208.1 103.1L193.3 103.1Q191.8 103.1 191.8 102.6L191.6 97Q191.6 96.5 193 96.5Z" fill="#5d5d64"/>
+  <path d="M143.2 94.8L176.8 94.8Q180.5 94.8 180.5 96.2L180.7 103.4Q180.8 104.8 177.1 104.8L142.9 104.8Q139.2 104.8 139.3 103.4L139.5 96.2Q139.5 94.8 143.2 94.8Z" fill="#88878d" stroke="#6a696f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M110.3 117L148 117" fill="none" stroke="#55565c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M110.1 120.3L157 120.3" fill="none" stroke="#55565c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M196.6 126.9L203.4 126.9Q205 126.9 205 127.5L205 128.1Q205 128.6 203.5 128.6L196.6 128.6Q195.1 128.6 195.1 128.1L195.1 127.5Q195 126.9 196.6 126.9Z" fill="#f0443a"/>
+  <path d="M83.1 134.7L236.9 134.7" fill="none" stroke="#b1afab" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="93.9" y="149.3" width="126.1" height="25.4" rx="12.7" fill="#bcbab6" stroke="#96969c" stroke-width="1.2"/>
+  <rect x="113.9" y="156.6" width="30.8" height="10.8" rx="3.1" fill="#6f6f76" stroke="#4d4d54" stroke-width="1.2"/>
+  <rect x="116.9" y="159.7" width="9.2" height="4.6" rx="1.2" fill="#b9b8b4"/>
+  <rect x="128.5" y="159.7" width="13.1" height="4.6" rx="1.2" fill="#b9b8b4"/>
+  <rect x="167.7" y="156.6" width="30.8" height="10.8" rx="3.1" fill="#6f6f76" stroke="#4d4d54" stroke-width="1.2"/>
+  <rect x="170.8" y="159.7" width="9.2" height="4.6" rx="1.2" fill="#b9b8b4"/>
+  <rect x="182.3" y="159.7" width="13.1" height="4.6" rx="1.2" fill="#b9b8b4"/>
+  <circle cx="102.3" cy="162" r="3.1" fill="none" stroke="#a3a29e" stroke-width="1"/>
+  <circle cx="211.5" cy="162" r="3.1" fill="none" stroke="#a3a29e" stroke-width="1"/>
+  <path d="M106.2 67.7L213.8 67.7Q230.7 67.7 231.4 74.3L236.9 134.7L236.9 171.6Q236.9 182.4 226.1 182.4L93.9 182.4Q83.1 182.4 83.1 171.6L83.1 134.7L88.6 74.3Q89.3 67.7 106.2 67.7Z" fill="none" stroke="#85858c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="114" y="77.8" width="92" height="8.7" fill="#62635f" stroke="#4b4c48" stroke-width="1.2"/>
+  <path d="M107.1 25.6L212.9 25.6L214.4 31.4L105.6 31.4Z" fill="#8b8c87" stroke="#4b4c48" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="114.3" y="27.1" width="42.8" height="19.6" fill="#5a5b56"/>
+  <rect x="114.3" y="38" width="42.8" height="8.7" fill="#232421"/>
+  <rect x="162.9" y="27.1" width="42.8" height="19.6" fill="#5a5b56"/>
+  <rect x="162.9" y="38" width="42.8" height="8.7" fill="#232421"/>
+  <rect x="157.8" y="29.3" width="4.3" height="2.9" fill="#8b8c87" stroke="#4b4c48" stroke-width="1"/>
+  <path d="M117.2 10.4L154.9 10.4L156.4 12.6L115.8 12.6Z" fill="#e2e0d6" stroke="#8e8c80" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="115.8" y="12.6" width="40.6" height="34.1" rx="2.2" fill="#cfcdc2" stroke="#8e8c80" stroke-width="1.2"/>
+  <rect x="120.1" y="22" width="31.9" height="20.3" rx="1.2" fill="#eef1ea" stroke="#c9a03c" stroke-width="1"/>
+  <path d="M123.8 28.5L139.7 28.5" fill="none" stroke="#d8232a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M123.8 35.1L147 35.1" fill="none" stroke="#55565c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M105.6 31.4L114.3 31.4L114.3 45.9L157.1 45.9L157.1 31.4L162.9 31.4L162.9 45.9L205.7 45.9L205.7 31.4L214.4 31.4L220.9 60.4L220.9 67.7L214.4 77.8L105.6 77.8L99.1 67.7L99.1 60.4Z" fill="#73746f" stroke="#4b4c48" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M99.1 60.4Q107.8 51 119.4 51L200.6 51Q212.2 51 220.9 60.4" fill="none" stroke="#5a5b57" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="133.9" y="57.5" width="52.2" height="15.2" rx="4.3" fill="#8f9092"/>
+  <path d="M142.6 65.1L167.2 65.1" fill="none" stroke="#e9e9e6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="177.4" cy="65.1" r="4" fill="none" stroke="#e9e9e6" stroke-width="1"/>
+</svg>

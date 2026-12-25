@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Super Nintendo Entertainment System</title>
+  <rect x="65.2" y="166.7" width="189.5" height="22.7" rx="5.2" fill="#bab8b4" stroke="#85858c" stroke-width="2.5"/>
+  <path d="M88 10.5L232 10.5Q254.8 10.5 255.6 20.9L263 115.2L263 164.6Q263 179 248.6 179L71.4 179Q57 179 57 164.6L57 115.2L64.4 20.9Q65.2 10.5 88 10.5Z" fill="#cbc9c5"/>
+  <path d="M88 10.5L232 10.5Q254.8 10.5 255.6 20.9L262.2 104.8Q263 115.2 238.3 115.2L81.7 115.2Q57 115.2 57.8 104.8L64.4 20.9Q65.2 10.5 88 10.5Z" fill="#dcdad6"/>
+  <path d="M89.6 15.3L230.4 15.3M80.1 76.3L77.6 115.2M239.9 76.3L242.4 115.2" fill="none" stroke="#b1afab" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M91.4 17.4L228.6 17.4Q238.1 17.4 238.4 21.7L241.7 71.9Q241.9 76.3 232 76.3L88 76.3Q78.1 76.3 78.3 71.9L81.6 21.7Q81.9 17.4 91.4 17.4Z" fill="#939297" stroke="#7d7c82" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M102.2 31.3L217.8 31.3Q221.7 31.3 221.8 33L222 38.2Q222.1 39.9 218.2 39.9L101.8 39.9Q97.9 39.9 98 38.2L98.2 33Q98.3 31.3 102.2 31.3Z" fill="#77767c"/>
+  <path d="M105.9 33.4L214.1 33.4Q217 33.4 217 34.7L217.1 36.5Q217.2 37.8 214.3 37.8L105.7 37.8Q102.8 37.8 102.9 36.5L103 34.7Q103 33.4 105.9 33.4Z" fill="#5d5d64"/>
+  <ellipse cx="220.3" cy="21.7" rx="4.4" ry="2" fill="#3b63d6"/>
+  <ellipse cx="213.7" cy="23.9" rx="4.4" ry="2" fill="#2f9e4f"/>
+  <ellipse cx="227.1" cy="23.9" rx="4.4" ry="2" fill="#d8232a"/>
+  <ellipse cx="220.5" cy="26.1" rx="4.4" ry="2" fill="#f2c21b"/>
+  <path d="M93.3 52L118.8 52Q122.7 52 122.7 53.8L122.3 66.7Q122.3 68.5 118.3 68.5L92.5 68.5Q88.5 68.5 88.6 66.7L89.3 53.8Q89.4 52 93.3 52Z" fill="#c9c7c3" stroke="#7d7c82" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M201.2 52L226.7 52Q230.6 52 230.7 53.8L231.4 66.7Q231.5 68.5 227.5 68.5L201.7 68.5Q197.7 68.5 197.7 66.7L197.3 53.8Q197.3 52 201.2 52Z" fill="#c9c7c3" stroke="#7d7c82" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M96.2 53.8L115.8 53.8Q117.8 53.8 117.8 54.6L117.5 61.5Q117.5 62.4 115.5 62.4L95.8 62.4Q93.8 62.4 93.8 61.5L94.2 54.6Q94.2 53.8 96.2 53.8Z" fill="#5d5d64"/>
+  <path d="M204.2 55.5L223.9 55.5Q225.9 55.5 225.9 56.4L226.4 65Q226.4 65.9 224.4 65.9L204.6 65.9Q202.6 65.9 202.6 65L202.3 56.4Q202.3 55.5 204.2 55.5Z" fill="#5d5d64"/>
+  <path d="M137.4 52.9L182.6 52.9Q187.5 52.9 187.5 55.1L187.8 66.3Q187.8 68.5 182.8 68.5L137.2 68.5Q132.2 68.5 132.2 66.3L132.5 55.1Q132.5 52.9 137.4 52.9Z" fill="#88878d" stroke="#6a696f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M93.5 87.5L143.9 87.5" fill="none" stroke="#55565c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M93.2 92.7L156 92.7" fill="none" stroke="#55565c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M209 103.1L218.2 103.1Q220.2 103.1 220.2 103.9L220.3 104.8Q220.3 105.7 218.3 105.7L209.1 105.7Q207 105.7 207 104.8L207 103.9Q206.9 103.1 209 103.1Z" fill="#f0443a"/>
+  <path d="M57 115.2L263 115.2" fill="none" stroke="#b1afab" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="71.4" y="134.8" width="168.9" height="34" rx="17" fill="#bcbab6" stroke="#96969c" stroke-width="1.2"/>
+  <rect x="98.2" y="144.5" width="41.2" height="14.4" rx="4.1" fill="#6f6f76" stroke="#4d4d54" stroke-width="1.2"/>
+  <rect x="102.3" y="148.7" width="12.4" height="6.2" rx="1.5" fill="#b9b8b4"/>
+  <rect x="117.8" y="148.7" width="17.5" height="6.2" rx="1.5" fill="#b9b8b4"/>
+  <rect x="170.3" y="144.5" width="41.2" height="14.4" rx="4.1" fill="#6f6f76" stroke="#4d4d54" stroke-width="1.2"/>
+  <rect x="174.4" y="148.7" width="12.4" height="6.2" rx="1.5" fill="#b9b8b4"/>
+  <rect x="189.9" y="148.7" width="17.5" height="6.2" rx="1.5" fill="#b9b8b4"/>
+  <circle cx="82.8" cy="151.8" r="4.1" fill="none" stroke="#a3a29e" stroke-width="1"/>
+  <circle cx="229" cy="151.8" r="4.1" fill="none" stroke="#a3a29e" stroke-width="1"/>
+  <path d="M88 10.5L232 10.5Q254.8 10.5 255.6 20.9L263 115.2L263 164.6Q263 179 248.6 179L71.4 179Q57 179 57 164.6L57 115.2L64.4 20.9Q65.2 10.5 88 10.5Z" fill="none" stroke="#85858c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

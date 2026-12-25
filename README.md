@@ -4,7 +4,7 @@
   Extra Life
 </h1>
 
-<p align="center"><b>Give Extra Life to Classic Games and Hardware 🕹</b></p>
+<p align="center"><b>Give Classic Games Extra Life on Modern Hardware 🕹️</b></p>
 
 [Extra Life](https://extralife.wimpys.world) is a clean, uncluttered operating system for a game console that gets you to your classic games fast. Turn a spare personal computer (PC), single-board computer, or handheld into a dedicated game console with a simple menu that you control with a gamepad.
 

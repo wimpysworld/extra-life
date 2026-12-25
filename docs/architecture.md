@@ -1,6 +1,6 @@
 # Extra Life architecture
 
-Extra Life (`extra-life`, `https://extralife.wimpys.world`) is a NixOS retro game appliance built around Ludo and the Cage Wayland kiosk compositor. It gives extra life to classic games and hardware with a zero-jank, console-grade appliance experience across `x86_64` PCs, Raspberry Pi boards, and ARM handhelds.
+Extra Life (`extra-life`, `https://extralife.wimpys.world`) is a NixOS retro game appliance built around Ludo and the Cage Wayland kiosk compositor. It gives classic games extra life on modern hardware with a zero-jank, console-grade appliance experience across `x86_64` PCs, Raspberry Pi boards, and ARM handhelds.
 
 ## Product principles
 
