@@ -81,6 +81,31 @@ let
           '';
         });
 
+    # nixpkgs removed Linux 7.2 at end of life, but the ROCKNIX patch sets for
+    # h700, rk3326, rk3588, sm6115, sm8250 and sm8550 target it. Remove this
+    # pin once those kernels build from a series that nixpkgs still ships.
+    linux_7_2 = prev.linux_7_3.override {
+      argsOverride = rec {
+        version = "7.2.15";
+        modDirVersion = version;
+        src = final.fetchurl {
+          url = "mirror://kernel/linux/kernel/v7.x/linux-${version}.tar.xz";
+          hash = "sha256-0Pax1zJMk3zK61xMpwhL/Pcdsu2z4tOjHwrYOmgYCas=";
+        };
+      };
+      kernelPatches = prev.linux_7_3.kernelPatches ++ [
+        {
+          # 7.2.6 and later use five-cell iommu-map entries that the driver
+          # misreads, which breaks PCIe Wi-Fi on sm8250 and sm8550.
+          name = "pci-qcom-honor-iommu-cells";
+          patch = final.fetchurl {
+            url = "https://raw.githubusercontent.com/ROCKNIX/distribution/930e79c161c8ec00066619c89be326fd6f211cf4/projects/ROCKNIX/devices/SM8550/patches/linux/1060-pci-qcom-honor-iommu-providers-iommu-cells-in-config-sid-1-9-0.patch";
+            hash = "sha256-VAFY1jCE0om5INDQIVYVcQthEzk3vIx0x0YjWvGC/Hw=";
+          };
+        }
+      ];
+    };
+
     cage =
       (prev.cage.override {
         inherit (final) wlroots_0_20;
