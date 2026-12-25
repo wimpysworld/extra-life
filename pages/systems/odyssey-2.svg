@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Magnavox Odyssey 2</title>
+  <rect x="10" y="159.3" width="299.9" height="25.1" rx="4.7" fill="#2c2d33" stroke="#6b707c" stroke-width="2.5"/>
+  <path d="M40.5 15.5L279.3 15.5Q290.6 15.5 291.4 22.5L305.1 156.2L305.1 163.2Q305.1 164.8 303.6 164.8L16.3 164.8Q14.7 164.8 14.7 163.2L14.7 156.2L28.5 22.5Q29.2 15.5 40.5 15.5Z" fill="#aeb0b3"/>
+  <path d="M40.5 15.5L279.3 15.5Q290.6 15.5 291.4 22.5L304.4 149.1Q305.1 156.2 292.6 156.2L27.3 156.2Q14.7 156.2 15.4 149.1L28.5 22.5Q29.2 15.5 40.5 15.5Z" fill="#cbccce"/>
+  <path d="M25.1 55.1L294.7 55.1L305.1 156.2L14.7 156.2Z" fill="#bbbcbf"/>
+  <path d="M25.1 55.1L294.7 55.1" fill="none" stroke="#a9abb0" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M35.5 30.4L69.1 30.4" fill="none" stroke="#3a3b40" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M71.4 29.1L75.7 29.1L75.5 31.8L71.2 31.8Z" fill="#d9382f"/>
+  <path d="M91 22.1L275 22.1Q277.8 22.1 278 23.9L279.9 44.5Q280.1 46.3 277.2 46.3L89.7 46.3Q86.8 46.3 86.9 44.5L88.1 23.9Q88.2 22.1 91 22.1Z" fill="#1b1c20" stroke="#55565e" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M131.4 28.7L200.6 28.7L201.1 43.6L131 43.6Z" fill="#0c0d10"/>
+  <path d="M91.71 36.2H125.89" stroke="#a3a6ad" stroke-width="13.19" stroke-dasharray="1.63 2.44"/>
+  <path d="M203.72 36.2H218.37" stroke="#a3a6ad" stroke-width="13.19" stroke-dasharray="1.72 2.58"/>
+  <path d="M223.5 28.7L270.6 28.7" fill="none" stroke="#e6e6e6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M231.7 30.9L243.1 30.9L243.6 38L232 38Z" fill="#ee4a3f" stroke="#8f1d18" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="232" y="38" width="11.5" height="3.9" fill="#d9382f" stroke="#8f1d18" stroke-width="1"/>
+  <path d="M86.9 70.5L280.1 70.5Q283.8 70.5 284 72.6L290.7 144.7Q290.9 146.9 287 146.9L82.7 146.9Q78.8 146.9 78.9 144.7L83.1 72.6Q83.3 70.5 86.9 70.5Z" fill="#b0b1b4" stroke="#7d7f86" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M90.4 74L276.7 74Q278.9 74 279 75.3L285.1 142.5Q285.2 143.9 282.9 143.9L86.8 143.9Q84.4 143.9 84.5 142.5L88.2 75.3Q88.2 74 90.4 74Z" fill="#1b1c20"/>
+  <path d="M98.61 83.4H274.92" stroke="#ecebe6" stroke-width="4.6" stroke-linecap="round" stroke-dasharray="9.49 9.05"/>
+  <path d="M98.03 95.5H257.27" stroke="#ecebe6" stroke-width="4.6" stroke-linecap="round" stroke-dasharray="9.62 9.09"/>
+  <path d="M266.36 95.5H275.98" stroke="#d9382f" stroke-width="4.6" stroke-linecap="round"/>
+  <path d="M97.3 110.9H277.33" stroke="#ecebe6" stroke-width="4.6" stroke-linecap="round" stroke-dasharray="9.78 9.14"/>
+  <path d="M104.87 120.6H267.16" stroke="#ecebe6" stroke-width="4.6" stroke-linecap="round" stroke-dasharray="9.88 9.17"/>
+  <path d="M112.96 129.6H276.36" stroke="#ecebe6" stroke-width="4.6" stroke-linecap="round" stroke-dasharray="9.98 9.2"/>
+  <path d="M156.47 139.9H209.16" stroke="#ecebe6" stroke-width="3.96" stroke-linecap="round"/>
+  <path d="M87.76 139.9H147.98" stroke="#8d9098" stroke-width="3.96" stroke-dasharray="1.24 1.86"/>
+  <path d="M215.79 139.9H276.76" stroke="#8d9098" stroke-width="3.96" stroke-dasharray="1.26 1.89"/>
+  <path d="M14.7 156.2L305.1 156.2" fill="none" stroke="#9a9ca2" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M40.5 15.5L279.3 15.5Q290.6 15.5 291.4 22.5L305.1 156.2L305.1 163.2Q305.1 164.8 303.6 164.8L16.3 164.8Q14.7 164.8 14.7 163.2L14.7 156.2L28.5 22.5Q29.2 15.5 40.5 15.5Z" fill="none" stroke="#7d7f86" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

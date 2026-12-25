@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>PlayStation Portable</title>
+  <path d="M63.7 32.8L47 33.3Q35.8 36.4 29.5 45.4L53.8 45.4Z" fill="#c5c9d1" stroke="#8f93a0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M256.3 32.8L273 33.3Q284.2 36.4 290.5 45.4L266.2 45.4Z" fill="#c5c9d1" stroke="#8f93a0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M25.7 146.2L31.8 153.6L41.9 165.3Q43.9 168 48.4 168L259 168L272.5 156.6L287.8 156.6L294.3 146.2Z" fill="#c5c9d1" stroke="#8f93a0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M65.5 32.1L254.5 32.1L266.9 41.8L289.2 43.4Q292.5 44 293.9 47.9C313 87.5 313 113.1 293.7 149.1Q292.3 151.4 288.2 151.4L273 151.4L256.1 162.2L63.9 162.2L47 151.4L31.8 151.4Q27.7 151.4 26.4 149.1C7 113.1 7 87.5 26.1 47.9Q27.5 44 30.8 43.4L53.1 41.8Z" fill="#24262d"/>
+  <path d="M69.1 35.9H251.8" stroke="#4b4e59" stroke-width="2.5" stroke-dasharray="2.2 2.2"/>
+  <rect x="75.6" y="42.9" width="170.5" height="97.9" fill="#3b404d" stroke="#5a5f6c" stroke-width="1"/>
+  <path d="M52 144.9L268 144.9L273 151.4L256.1 162.2L63.9 162.2L47 151.4Z" fill="#1a1b20"/>
+  <rect x="65.5" y="148.7" width="16.9" height="7.9" rx="4" fill="#30333b" stroke="#6b707c" stroke-width="0.9"/>
+  <rect x="92.1" y="148.7" width="9" height="7.9" rx="4" fill="#30333b" stroke="#6b707c" stroke-width="0.9"/>
+  <rect x="111.6" y="148.7" width="9" height="7.9" rx="4" fill="#30333b" stroke="#6b707c" stroke-width="0.9"/>
+  <rect x="185.9" y="148.7" width="9" height="7.9" rx="4" fill="#30333b" stroke="#6b707c" stroke-width="0.9"/>
+  <rect x="198.7" y="148.7" width="9" height="7.9" rx="4" fill="#30333b" stroke="#6b707c" stroke-width="0.9"/>
+  <rect x="212.9" y="148.7" width="16.9" height="7.9" rx="4" fill="#30333b" stroke="#6b707c" stroke-width="0.9"/>
+  <rect x="231.8" y="148.7" width="16.9" height="7.9" rx="4" fill="#30333b" stroke="#6b707c" stroke-width="0.9"/>
+  <path d="M145.6 152.7L174.4 152.7" fill="none" stroke="#c5c9d1" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M253.6 51.5L278.8 51.5" fill="none" stroke="#c5c9d1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M33.1 54.4L40.3 54.4" fill="none" stroke="#c5c9d1" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="42.8" cy="90" r="22.7" fill="#1c1d22" stroke="#6b707c" stroke-width="1"/>
+  <rect x="36.2" y="70.1" width="13.3" height="13.3" rx="3.6" fill="#33363e" stroke="#6b707c" stroke-width="0.9"/>
+  <rect x="36.2" y="96.7" width="13.3" height="13.3" rx="3.6" fill="#33363e" stroke="#6b707c" stroke-width="0.9"/>
+  <rect x="22.8" y="83.4" width="13.3" height="13.3" rx="3.6" fill="#33363e" stroke="#6b707c" stroke-width="0.9"/>
+  <rect x="49.5" y="83.4" width="13.3" height="13.3" rx="3.6" fill="#33363e" stroke="#6b707c" stroke-width="0.9"/>
+  <circle cx="42.8" cy="130.5" r="10.1" fill="#16171b" stroke="#6b707c" stroke-width="1.2"/>
+  <circle cx="42.8" cy="130.5" r="5.4" fill="none" stroke="#3a3d45" stroke-width="1"/>
+  <circle cx="274.1" cy="90" r="22.7" fill="none" stroke="#4b4e59" stroke-width="1"/>
+  <circle cx="274.1" cy="73.1" r="8.3" fill="#1c1d22" stroke="#6b707c" stroke-width="1.1"/>
+  <circle cx="274.1" cy="73.1" r="3.4" fill="none" stroke="#9a9ea8" stroke-width="0.9"/>
+  <circle cx="291" cy="90" r="8.3" fill="#1c1d22" stroke="#6b707c" stroke-width="1.1"/>
+  <circle cx="291" cy="90" r="3.4" fill="none" stroke="#9a9ea8" stroke-width="0.9"/>
+  <circle cx="274.1" cy="107" r="8.3" fill="#1c1d22" stroke="#6b707c" stroke-width="1.1"/>
+  <circle cx="274.1" cy="107" r="3.4" fill="none" stroke="#9a9ea8" stroke-width="0.9"/>
+  <circle cx="257.2" cy="90" r="8.3" fill="#1c1d22" stroke="#6b707c" stroke-width="1.1"/>
+  <circle cx="257.2" cy="90" r="3.4" fill="none" stroke="#9a9ea8" stroke-width="0.9"/>
+  <circle cx="295.9" cy="123.7" r="1.8" fill="#3fd07a"/>
+  <path d="M65.5 32.1L254.5 32.1L266.9 41.8L289.2 43.4Q292.5 44 293.9 47.9C313 87.5 313 113.1 293.7 149.1Q292.3 151.4 288.2 151.4L273 151.4L256.1 162.2L63.9 162.2L47 151.4L31.8 151.4Q27.7 151.4 26.4 149.1C7 113.1 7 87.5 26.1 47.9Q27.5 44 30.8 43.4L53.1 41.8Z" fill="none" stroke="#6b707c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

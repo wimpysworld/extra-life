@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Sega SG-1000</title>
+  <path d="M34 46.5L286 46.5L300.2 56L309.6 139.4L309.6 146.5Q309.6 153.5 302.6 153.5L17.4 153.5Q10.4 153.5 10.4 146.5L10.4 139.4L19.8 56Z" fill="#d9d8d3"/>
+  <path d="M34 46.5L286 46.5L300.2 56L309.6 139.4L10.4 139.4L19.8 56Z" fill="#efeeea"/>
+  <path d="M10.4 139.4L309.6 139.4" fill="none" stroke="#bfbeb9" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M47.8 56L108.9 56L107.9 80.3L45.7 80.3Z" fill="#e6e5e0" stroke="#bfbeb9" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M51.6 59.7L104.6 59.7M51.3 63.4L104.4 63.4M51 67.1L104.3 67.1M50.7 70.8L104.1 70.8M50.4 74.5L103.9 74.5M50 78.2L103.8 78.2" fill="none" stroke="#bfbeb9" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M211.1 56L272.2 56L274.3 80.3L212.1 80.3Z" fill="#e6e5e0" stroke="#bfbeb9" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M215.4 59.7L268.4 59.7M215.6 63.4L268.7 63.4M215.7 67.1L269 67.1M215.9 70.8L269.3 70.8M216.1 74.5L269.6 74.5M216.2 78.2L270 78.2" fill="none" stroke="#bfbeb9" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M117.3 49.7L202.7 49.7L203.8 81.3L116.2 81.3Z" fill="#a3a3a6" stroke="#77777d" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M127.8 59.2L192.2 59.2L192.6 71.8L127.4 71.8Z" fill="#7b7c82"/>
+  <path d="M130.2 61.3L189.8 61.3L189.9 65.5L130.1 65.5Z" fill="#56575d"/>
+  <path d="M33.5 84.5L286.5 84.5L290.6 125.7L29.4 125.7Z" fill="#d3d5da"/>
+  <path d="M31.4 105.6L288.6 105.6L289.1 109.9L30.9 109.9Z" fill="#e0413a"/>
+  <path d="M30.9 109.9L289.1 109.9L290.6 125.7L29.4 125.7Z" fill="#2746ad"/>
+  <path d="M33.5 84.5L286.5 84.5L290.6 125.7L29.4 125.7Z" fill="none" stroke="#2746ad" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M139.6 95.1L182.1 95.1" fill="none" stroke="#2746ad" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M44.3 114.6L97.8 114.6" fill="none" stroke="#f0574d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M116.7 117.8L217.1 117.8" fill="none" stroke="#f4f5f7" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M225.9 116.9L257.1 116.9L257.9 126.4L226.4 126.4Z" fill="#f0463a" stroke="#a0241c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="226.4" y="126.4" width="31.5" height="3.5" fill="#c22e25" stroke="#a0241c" stroke-width="1"/>
+  <path d="M156.5 131L164.4 131" fill="none" stroke="#55565c" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M34 46.5L286 46.5L300.2 56L309.6 139.4L309.6 146.5Q309.6 153.5 302.6 153.5L17.4 153.5Q10.4 153.5 10.4 146.5L10.4 139.4L19.8 56Z" fill="none" stroke="#8b8b93" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

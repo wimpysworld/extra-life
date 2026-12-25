@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Atari Jaguar</title>
+  <path d="M25 48L32.4 48L27.7 107.8L20 107.8Z" fill="#2f3137" stroke="#6b707c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="20" y="107.8" width="7.7" height="14.7" fill="#222327" stroke="#6b707c" stroke-width="1.5"/>
+  <path d="M287.5 48L294.9 48L299.9 107.8L292.2 107.8Z" fill="#2f3137" stroke="#6b707c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="292.2" y="107.8" width="7.7" height="14.7" fill="#222327" stroke="#6b707c" stroke-width="1.5"/>
+  <path d="M33.3 14L286.6 14L294.3 111.3L294.3 149.7Q296 171.1 238.5 173Q159.4 176.8 81.4 173Q24 171.1 25.6 149.7L25.6 111.3Z" fill="#292b31"/>
+  <path d="M33.3 14L286.6 14L294.3 111.3Q296 132.6 238.5 134.5Q159.4 138.3 81.4 134.5Q24 132.6 25.6 111.3Z" fill="#34363d"/>
+  <path d="M25.6 111.3Q24 132.6 81.4 134.5Q159.4 138.3 238.5 134.5Q296 132.6 294.3 111.3" fill="none" stroke="#555862" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M33.3 14L85.9 14L83.7 60.5L29.7 60.5Z" fill="#26272c"/>
+  <path d="M38.5 14.9L35.1 60.5M46.9 14.9L43.7 60.5M55.3 14.9L52.4 60.5M63.8 14.9L61 60.5M72.2 14.9L69.7 60.5M80.6 14.9L78.3 60.5" fill="none" stroke="#5d606b" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M234.1 14L286.6 14L290.3 60.5L236.2 60.5Z" fill="#26272c"/>
+  <path d="M239.4 14.9L241.6 60.5M247.8 14.9L250.3 60.5M256.2 14.9L258.9 60.5M264.6 14.9L267.6 60.5M273 14.9L276.2 60.5M281.4 14.9L284.9 60.5" fill="none" stroke="#5d606b" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M113 20.6L206.9 20.6L207.6 44.4L112.3 44.4Z" fill="#0f1014" stroke="#5a5d68" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M121.2 30.1L198.7 30.1L199 41.5L120.9 41.5Z" fill="#26272c"/>
+  <ellipse cx="159.4" cy="74.7" rx="65.4" ry="28.5" fill="#2d2f35" stroke="#595c67" stroke-width="1.2"/>
+  <path d="M53.6 127.9C90.9 95.6 229 95.6 266.3 127.9Q159.4 140.2 53.6 127.9Z" fill="#222327" stroke="#595c67" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="159.4" cy="106.1" rx="13.3" ry="5.7" fill="#e2502a" stroke="#8f2f10" stroke-width="1"/>
+  <ellipse cx="159.4" cy="115.6" rx="2.2" ry="0.9" fill="#8f93a0"/>
+  <path d="M98.8 124.1Q159.4 129.8 221.2 124.1" fill="none" stroke="#c9ccd3" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M44.1 102.3L95.6 89.9" fill="none" stroke="#c8362b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="111.9" y="149.1" width="31.6" height="12.4" rx="2.3" fill="#16171b" stroke="#666a76" stroke-width="1"/>
+  <rect x="175.2" y="149.1" width="31.6" height="12.4" rx="2.3" fill="#16171b" stroke="#666a76" stroke-width="1"/>
+  <path d="M33.3 14L286.6 14L294.3 111.3L294.3 149.7Q296 171.1 238.5 173Q159.4 176.8 81.4 173Q24 171.1 25.6 149.7L25.6 111.3Z" fill="none" stroke="#6b707c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

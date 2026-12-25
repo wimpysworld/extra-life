@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Spectravideo SVI-328</title>
+  <path d="M21.4 146.6L301.9 146.6L298.1 158.8L25.2 158.8Z" fill="#d6d2c6" stroke="#9c988b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M53.34 153.3H141.22" stroke="#a8a497" stroke-width="5.42" stroke-dasharray="0.99 1.49"/>
+  <path d="M180.62 153.3H287.46" stroke="#a8a497" stroke-width="5.42" stroke-dasharray="0.98 1.48"/>
+  <path d="M22.1 41.5L298.1 41.5L310.1 138.6L310.1 146.6L10 146.6L9.8 138.6Z" fill="#ebe8de" stroke="#9c988b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10.3 139.3L309.8 139.3" fill="none" stroke="#bdb9ad" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M19.2 66.1L301.2 66.1L302 73.2L18.1 73.2Z" fill="#d6d2c6"/>
+  <path d="M19.2 66.1L301.2 66.1" fill="none" stroke="#bdb9ad" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M25 73.2L295.1 71.8L296.3 130.2L237.8 131.2L236.9 137.2L27.1 137.2Z" fill="#99978e"/>
+  <rect x="38.5" y="54.2" width="64.4" height="6.7" rx="0.5" fill="#26272c"/>
+  <rect x="59.3" y="55.2" width="33.5" height="4.6" fill="#a9abb2"/>
+  <rect x="93.9" y="55.2" width="7.3" height="4.6" fill="#d8313a"/>
+  <rect x="195.4" y="42.5" width="61.9" height="16.2" rx="0.8" fill="#d6d2c6" stroke="#bdb9ad" stroke-width="1"/>
+  <path d="M198.1 45L254.7 45M198.2 47.5L254.7 47.5M198.3 49.9L254.7 49.9M198.4 52.4L254.7 52.4" fill="none" stroke="#bdb9ad" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M200.1 55.9L253.1 55.9" fill="none" stroke="#8f8c80" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M31.25 78.8H147.14" stroke="#76777a" stroke-width="8.66" stroke-dasharray="21.9 1.6"/>
+  <path d="M158.77 78.8H232.76" stroke="#76777a" stroke-width="8.66" stroke-dasharray="13.84 1.2"/>
+  <path d="M35.69 89.4H46.66" stroke="#76777a" stroke-width="8.66"/>
+  <path d="M47.86 89.4H214.01" stroke="#cbccc8" stroke-width="8.66" stroke-dasharray="11.67 1.2"/>
+  <path d="M215.21 89.4H230.74" stroke="#76777a" stroke-width="8.66"/>
+  <path d="M30.9 99.9H51.9" stroke="#76777a" stroke-width="8.66"/>
+  <path d="M53.1 99.9H203.44" stroke="#cbccc8" stroke-width="8.66" stroke-dasharray="11.43 1.2"/>
+  <path d="M207.48 105.2H231.11" stroke="#76777a" stroke-width="19.22"/>
+  <path d="M29.12 110.5H55.32" stroke="#76777a" stroke-width="8.66"/>
+  <path d="M56.52 110.5H200.1" stroke="#cbccc8" stroke-width="8.66" stroke-dasharray="10.87 1.2"/>
+  <path d="M28.17 121H40.2" stroke="#76777a" stroke-width="8.66"/>
+  <path d="M41.4 121H61.31" stroke="#76777a" stroke-width="8.66"/>
+  <path d="M62.51 121H198.65" stroke="#cbccc8" stroke-width="8.66" stroke-dasharray="12.53 1.2"/>
+  <path d="M200.41 121H235.24" stroke="#76777a" stroke-width="8.66"/>
+  <path d="M26.06 131.6H58.69" stroke="#76777a" stroke-width="8.66"/>
+  <path d="M59.89 131.6H87.57" stroke="#76777a" stroke-width="8.66" stroke-dasharray="13.24 1.2"/>
+  <path d="M88.77 131.6H198.95" stroke="#bcbdb9" stroke-width="8.66"/>
+  <path d="M200.97 131.6H235.52" stroke="#76777a" stroke-width="8.66"/>
+  <path d="M237.1 76H292.75" stroke="#76777a" stroke-width="8.66" stroke-dasharray="13.01 1.2"/>
+  <path d="M237.71 86.9H278.78" stroke="#cbccc8" stroke-width="9.36" stroke-dasharray="12.89 1.2"/>
+  <path d="M279.98 86.9H292.87" stroke="#76777a" stroke-width="9.36"/>
+  <path d="M238.37 98.2H279.09" stroke="#cbccc8" stroke-width="9.36" stroke-dasharray="12.77 1.2"/>
+  <path d="M280.29 98.2H293.07" stroke="#76777a" stroke-width="9.36"/>
+  <path d="M239.08 109.8H279.48" stroke="#cbccc8" stroke-width="10.07" stroke-dasharray="12.67 1.2"/>
+  <path d="M280.68 109.8H293.35" stroke="#76777a" stroke-width="10.07"/>
+  <path d="M239.84 122.3H279.89" stroke="#cbccc8" stroke-width="11.12" stroke-dasharray="12.55 1.2"/>
+  <path d="M281.09 122.3H293.65" stroke="#76777a" stroke-width="11.12"/>
+</svg>

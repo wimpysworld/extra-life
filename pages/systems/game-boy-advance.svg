@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Game Boy Advance</title>
+  <path d="M71.6 26.3C70.6 22.8 65.6 22.4 59.5 23.6L35.3 30.9C20.1 36.6 11.6 48.5 10.8 69.7L10.2 87.9C10.2 91.1 12 92.3 15.1 92.3L28.2 89.9L46.4 41.4L71.6 31.3Z" fill="#c6c6ce" stroke="#85858f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M248.4 26.3C249.4 22.8 254.4 22.4 260.5 23.6L284.7 30.9C299.9 36.6 308.4 48.5 309.2 69.7L309.8 87.9C309.8 91.1 308 92.3 304.9 92.3L291.8 89.9L273.6 41.4L248.4 31.3Z" fill="#c6c6ce" stroke="#85858f" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M81.7 17.2L238.3 17.2C246.4 17.2 249.4 28.5 258.5 30.1L282.7 38.6C295.9 43.4 302.1 53.5 303.1 69.7L306 118.2C306 138.4 300.9 154.5 287.8 163.6C257.5 177.8 212.5 182.8 160 182.8C107.5 182.8 62.5 177.8 32.2 163.6C19.1 154.5 14 138.4 14 118.2L16.9 69.7C17.9 53.5 24.1 43.4 37.3 38.6L61.5 30.1C70.6 28.5 73.6 17.2 81.7 17.2Z" fill="#5d50b4" stroke="#332a7a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M94.8 36.4Q156.5 33.3 218.1 36.4C230.2 37 235.5 43.4 236.1 54.5Q238.7 101 236.1 147.5C235.5 158.6 230.2 165.1 218.1 165.7Q156.5 168.7 94.8 165.7C82.7 165.1 77.5 158.6 76.9 147.5Q74.2 101 76.9 54.5C77.5 43.4 82.7 37 94.8 36.4Z" fill="#25262b" stroke="#121317" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="94.8" y="55.6" width="123.6" height="82.4" fill="#74777a"/>
+  <rect x="123.1" y="151.7" width="74.7" height="5.7" rx="1.2" fill="#c9cad0"/>
+  <path d="M37.1 65.7L51.2 65.7L51.2 78.8L64.3 78.8L64.3 92.9L51.2 92.9L51.2 106.1L37.1 106.1L37.1 92.9L23.9 92.9L23.9 78.8L37.1 78.8Z" fill="#c6c6ce" stroke="#85858f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="44.1" cy="85.9" r="3.4" fill="#b3b3bc"/>
+  <rect x="37.3" y="124.6" width="24.2" height="9.3" rx="4.6" fill="#4a3e9c"/>
+  <circle cx="65.6" cy="129.3" r="4.8" fill="#c6c6ce" stroke="#85858f" stroke-width="1"/>
+  <rect x="37.3" y="140.8" width="24.2" height="9.3" rx="4.6" fill="#4a3e9c"/>
+  <circle cx="65.6" cy="145.5" r="4.8" fill="#c6c6ce" stroke="#85858f" stroke-width="1"/>
+  <circle cx="252.8" cy="94.1" r="10.1" fill="#c6c6ce" stroke="#85858f" stroke-width="1.2"/>
+  <circle cx="281.1" cy="84.8" r="10.1" fill="#c6c6ce" stroke="#85858f" stroke-width="1.2"/>
+  <path d="M241.3 127.3L273.6 120.2M241.3 132.7L273.6 125.7M241.3 138.2L273.6 131.1M241.3 143.6L272.6 136.6M241.3 149.1L268.6 142M241.3 154.5L261.5 147.5" fill="none" stroke="#332a7a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="256.5" cy="48.1" r="2.2" fill="#2c2560"/>
+</svg>

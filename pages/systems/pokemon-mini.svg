@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Pokémon mini</title>
+  <rect x="220.8" y="19.7" width="12.2" height="51.1" rx="4.9" fill="#2f6dc0" stroke="#1c4788" stroke-width="1.2"/>
+  <path d="M106.5 10L211.1 10C222 10 228.1 16.1 228.1 27L228.1 175.4C228.1 185.1 223.2 190 215.9 190C201.4 190 194.1 176.6 177 173.7C152.7 169.6 125.9 171.8 104.1 163.7C93.1 159.6 87 148.6 87 136.5L87 29.5C87 17.3 94.3 10 106.5 10Z" fill="#cfdbea" stroke="#6a83aa" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="151.2" cy="71.8" rx="51.6" ry="40.4" fill="#1b1d22" stroke="#0e0f13" stroke-width="1.2"/>
+  <rect x="116.7" y="47" width="69.3" height="49.6" fill="#b5c8c0"/>
+  <rect x="139.3" y="35.8" width="24.3" height="6.3" rx="3.2" fill="none" stroke="#e9eaee" stroke-width="0.9"/>
+  <rect x="125.5" y="101" width="31.6" height="4.6" rx="1.2" fill="#e9eaee"/>
+  <rect x="160" y="101" width="15.8" height="4.6" rx="1.2" fill="#e8c520"/>
+  <circle cx="115.7" cy="135.8" r="23.4" fill="#bccbdf"/>
+  <path d="M109 117.5L122.4 117.5L122.4 129.1L134 129.1L134 142.4L122.4 142.4L122.4 154L109 154L109 142.4L97.5 142.4L97.5 129.1L109 129.1Z" fill="#2f6dc0" stroke="#1c4788" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="115.7" cy="135.8" r="3.2" fill="#2861ad"/>
+  <circle cx="197.5" cy="127.5" r="9.2" fill="#2f6dc0" stroke="#1c4788" stroke-width="1.2"/>
+  <circle cx="172.9" cy="145.2" r="9.2" fill="#2f6dc0" stroke="#1c4788" stroke-width="1.2"/>
+  <circle cx="149.5" cy="133.3" r="4.1" fill="#9aa5b5" stroke="#6a83aa" stroke-width="0.8"/>
+  <circle cx="150.8" cy="153.5" r="2.4" fill="#9aa5b5"/>
+</svg>

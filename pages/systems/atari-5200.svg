@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Atari 5200</title>
+  <path d="M24.2 31.6L295.7 31.6Q299.4 31.6 299.5 33.3L309.8 140.7L309.8 165.9Q309.8 169 306.7 169L13.1 169Q10 169 10 165.9L10 140.7L20.3 33.3Q20.5 31.6 24.2 31.6Z" fill="#292b31"/>
+  <path d="M24.2 31.6L295.7 31.6Q299.4 31.6 299.5 33.3L309.7 139Q309.8 140.7 305.9 140.7L13.9 140.7Q10 140.7 10.2 139L20.3 33.3Q20.5 31.6 24.2 31.6Z" fill="#34363d"/>
+  <path d="M17.4 64L302.5 64L304.3 83.5L15.5 83.5Z" fill="#2b2d33"/>
+  <path d="M22.5 73.7H114.4" stroke="#565963" stroke-width="17.5" stroke-dasharray="2.4 2.4"/>
+  <path d="M209.3 73.7H297.4" stroke="#565963" stroke-width="17.5" stroke-dasharray="2.4 2.4"/>
+  <path d="M17.4 64L302.5 64" fill="none" stroke="#555862" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15.5 83.5L304.3 83.5L306.8 108.6L13.1 108.6Z" fill="#b7b9bd" stroke="#7f8188" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M126.6 66.6L204.5 66.6L205.2 87.8L126.1 87.8Z" fill="#16171b" stroke="#5a5d68" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M132.4 75.2L198.8 75.2L199 85.8L132.2 85.8Z" fill="#2b2d33"/>
+  <path d="M36.9 99.7L59.9 99.7" fill="none" stroke="#4b4e59" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M63 99.7L84.4 99.7" fill="none" stroke="#4b4e59" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M36.6 103.3L48.9 103.3" fill="none" stroke="#d8232a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M48.9 103.3L61.2 103.3" fill="none" stroke="#f2c21b" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M61.2 103.3L73.5 103.3" fill="none" stroke="#2f9e4f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M21.8 114.4H298" stroke="#565963" stroke-width="2.3" stroke-dasharray="2.7 2.4"/>
+  <path d="M12.2 118.2L307.7 118.2" fill="none" stroke="#555862" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M271.6 122.8L301.1 122.8L301.9 130.8L272.1 130.8Z" fill="#3a3d45" stroke="#70747f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M276.5 126.8L296.8 126.8" fill="none" stroke="#d8402a" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10 140.7L309.8 140.7" fill="none" stroke="#6b707c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="66.7" y="146.2" width="163.7" height="18.1" rx="1.6" fill="#1b1c20" stroke="#555862" stroke-width="1"/>
+  <rect x="79.3" y="149.3" width="25.2" height="11.8" rx="2.4" fill="#16171b" stroke="#666a76" stroke-width="1.1"/>
+  <rect x="84" y="153.3" width="15.7" height="3.9" rx="0.8" fill="#3f424b"/>
+  <rect x="117" y="149.3" width="25.2" height="11.8" rx="2.4" fill="#16171b" stroke="#666a76" stroke-width="1.1"/>
+  <rect x="121.8" y="153.3" width="15.7" height="3.9" rx="0.8" fill="#3f424b"/>
+  <rect x="156.4" y="149.3" width="25.2" height="11.8" rx="2.4" fill="#16171b" stroke="#666a76" stroke-width="1.1"/>
+  <rect x="161.1" y="153.3" width="15.7" height="3.9" rx="0.8" fill="#3f424b"/>
+  <rect x="195.7" y="149.3" width="25.2" height="11.8" rx="2.4" fill="#16171b" stroke="#666a76" stroke-width="1.1"/>
+  <rect x="200.5" y="153.3" width="15.7" height="3.9" rx="0.8" fill="#3f424b"/>
+  <path d="M24.2 31.6L295.7 31.6Q299.4 31.6 299.5 33.3L309.8 140.7L309.8 165.9Q309.8 169 306.7 169L13.1 169Q10 169 10 165.9L10 140.7L20.3 33.3Q20.5 31.6 24.2 31.6Z" fill="none" stroke="#6b707c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

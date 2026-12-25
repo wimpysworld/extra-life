@@ -1734,5 +1734,6 @@ specs = [
   ["Chip", "64-bit Intel or AMD"],
   ["Firmware", "UEFI"],
   ["Graphics", "Intel or AMD"],
+  ["RAM", "4 GB, 8 GB for PlayStation 2"],
   ["Boots from", "USB drive or SD card"],
 ]

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Arcade cabinet</title>
+  <path d="M113.7 188.3L113.7 105.9L110.6 104.2L110.6 96.4Q126.5 66.5 112.4 45.7L112.4 21.2L113.7 18.7L130.9 11.8L193.6 11.8L209.5 20.2L209.5 175L176.4 188.3Z" fill="#3a6fd8"/>
+  <path d="M110.6 96.4Q126.5 66.5 112.4 45.7L126.9 39.9L126.9 43.8L117.2 92.8Z" fill="#1d3f8a"/>
+  <path d="M113.7 18.7L176.4 18.7L193.6 11.8L130.9 11.8Z" fill="#5b89e6"/>
+  <path d="M117.2 92.8L179.9 92.8L189.6 43.8L126.9 43.8Z" fill="#17191f"/>
+  <path d="M125.7 89.3L172.8 89.3L179.9 53.6L132.8 53.6Z" fill="#2a322f" stroke="#4a524f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M113.7 105.9L176.4 105.9L173.3 104.2L110.6 104.2Z" fill="#1d3f8a"/>
+  <path d="M110.6 104.2L173.3 104.2L173.3 101.3L110.6 101.3Z" fill="#9aa0ad"/>
+  <path d="M110.6 101.3L173.3 101.3L179.9 92.8L117.2 92.8Z" fill="#262a33" stroke="#6b707c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M112.4 45.7L175.1 45.7L175.1 21.2L112.4 21.2Z" fill="#17191f"/>
+  <path d="M114.3 43.8L173.1 43.8L173.1 23.2L114.3 23.2Z" fill="#fff1b8"/>
+  <path d="M122.2 37.9L165.3 37.9L165.3 28.1L122.2 28.1Z" fill="#ff135b"/>
+  <path d="M128 41.3L159.4 41.3L159.4 39.8L128 39.8Z" fill="#3aa0ff"/>
+  <path d="M113.7 188.3L176.4 188.3L176.4 180.4L113.7 180.4Z" fill="#1d3f8a"/>
+  <path d="M127.4 148.1L162.7 148.1L162.7 118.7L127.4 118.7Z" fill="#17191f" stroke="#6b707c" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M135.2 132.4L142.1 132.4L142.1 123.6L135.2 123.6Z" fill="#ff5a2a"/>
+  <path d="M135.2 143.2L142.1 143.2L142.1 138.3L135.2 138.3Z" fill="#3a3d47"/>
+  <path d="M148 132.4L154.8 132.4L154.8 123.6L148 123.6Z" fill="#ff5a2a"/>
+  <path d="M148 143.2L154.8 143.2L154.8 138.3L148 138.3Z" fill="#3a3d47"/>
+  <circle cx="158.8" cy="128" r="1.6" fill="#9aa0ad"/>
+  <path d="M176.4 188.3L176.4 105.9L173.3 104.2L173.3 96.4Q189.2 66.5 175.1 45.7L175.1 21.2L176.4 18.7L193.6 11.8L209.5 20.2L209.5 175Z" fill="#2c58b3" stroke="#1b3672" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M179.5 167.4L206 82.4M179.5 151.8L206 66.7" fill="none" stroke="#ffd23f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M133.3 97.3L133.3 90.5" fill="none" stroke="#c9ccd4" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="133.3" cy="89" r="3.3" fill="#e0202f" stroke="#8a1019" stroke-width="1"/>
+  <ellipse cx="146.1" cy="98.5" rx="2.5" ry="1.4" fill="#e0202f"/>
+  <ellipse cx="153.9" cy="97.3" rx="2.5" ry="1.4" fill="#f2c21b"/>
+  <ellipse cx="161.6" cy="96.2" rx="2.5" ry="1.4" fill="#3aa0ff"/>
+  <ellipse cx="152.7" cy="95" rx="2.5" ry="1.4" fill="#f4f5f7"/>
+  <path d="M113.7 188.3L113.7 105.9L110.6 104.2L110.6 96.4Q126.5 66.5 112.4 45.7L112.4 21.2L113.7 18.7L130.9 11.8L193.6 11.8L209.5 20.2L209.5 175L176.4 188.3Z" fill="none" stroke="#1b3672" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

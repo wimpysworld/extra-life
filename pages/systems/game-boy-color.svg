@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Game Boy Color</title>
+  <path d="M114.2 10L205.8 10C209.6 10 212.6 13 212.6 16.7L212.6 172.5C212.6 182.1 204.7 190 195.1 190L124.9 190C115.3 190 107.4 182.1 107.4 172.5L107.4 16.7C107.4 13 110.4 10 114.2 10Z" fill="#6a4fb4" stroke="#3c2a78" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M118.2 18.8L201.8 18.8C205.2 18.8 207.2 20.8 207.2 24.2L207.2 99C207.2 101.7 205.8 103.4 203.1 103.8Q160 109.2 116.9 103.8C114.2 103.4 112.8 101.7 112.8 99L112.8 24.2C112.8 20.8 114.8 18.8 118.2 18.8Z" fill="#232429" stroke="#0f1014" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="130.3" y="30.2" width="59.3" height="53.9" fill="#8f9690"/>
+  <circle cx="117.7" cy="46.4" r="1.5" fill="#e23a3a"/>
+  <path d="M115.8 51.1L124.9 51.1" fill="none" stroke="#8d8e96" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="133" y="94" width="28.3" height="3.5" rx="0.8" fill="#c9cad0"/>
+  <rect x="164.7" y="94" width="3.4" height="3.5" rx="0.8" fill="#e0457b"/>
+  <rect x="169.2" y="94" width="3.4" height="3.5" rx="0.8" fill="#8b5fd0"/>
+  <rect x="173.6" y="94" width="3.4" height="3.5" rx="0.8" fill="#7fc241"/>
+  <rect x="178.1" y="94" width="3.4" height="3.5" rx="0.8" fill="#f2c21b"/>
+  <rect x="182.5" y="94" width="3.4" height="3.5" rx="0.8" fill="#3aa0e0"/>
+  <rect x="145.2" y="114.2" width="27.6" height="5.7" rx="2.8" fill="none" stroke="#573f9c" stroke-width="1.2"/>
+  <circle cx="127.6" cy="136.7" r="14.3" fill="#573f9c"/>
+  <path d="M123.6 124.9L131.7 124.9L131.7 132.7L139.4 132.7L139.4 140.8L131.7 140.8L131.7 148.5L123.6 148.5L123.6 140.8L115.8 140.8L115.8 132.7L123.6 132.7Z" fill="#2a2b31" stroke="#17181c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="127.6" cy="136.7" r="1.9" fill="#3c3d44"/>
+  <circle cx="176.2" cy="139.8" r="6.3" fill="#2a2b31" stroke="#17181c" stroke-width="1.2"/>
+  <circle cx="194.4" cy="134" r="6.3" fill="#2a2b31" stroke="#17181c" stroke-width="1.2"/>
+  <rect x="141.8" y="162.4" width="31.7" height="8.1" rx="4" fill="#573f9c"/>
+  <path d="M146.7 166.4L153.1 166.4" fill="none" stroke="#2a2b31" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M162.2 166.4L168.6 166.4" fill="none" stroke="#2a2b31" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="191" cy="172.5" r="12.8" fill="#573f9c"/>
+  <circle cx="191" cy="172.5" r="1" fill="#3c2a78"/>
+  <circle cx="195.3" cy="172.5" r="1" fill="#3c2a78"/>
+  <circle cx="193.2" cy="176.2" r="1" fill="#3c2a78"/>
+  <circle cx="188.9" cy="176.2" r="1" fill="#3c2a78"/>
+  <circle cx="186.7" cy="172.5" r="1" fill="#3c2a78"/>
+  <circle cx="188.9" cy="168.7" r="1" fill="#3c2a78"/>
+  <circle cx="193.2" cy="168.7" r="1" fill="#3c2a78"/>
+  <circle cx="199.6" cy="172.5" r="1" fill="#3c2a78"/>
+  <circle cx="198.5" cy="176.8" r="1" fill="#3c2a78"/>
+  <circle cx="195.3" cy="179.9" r="1" fill="#3c2a78"/>
+  <circle cx="191" cy="181.1" r="1" fill="#3c2a78"/>
+  <circle cx="186.7" cy="179.9" r="1" fill="#3c2a78"/>
+  <circle cx="183.5" cy="176.8" r="1" fill="#3c2a78"/>
+  <circle cx="182.4" cy="172.5" r="1" fill="#3c2a78"/>
+  <circle cx="183.5" cy="168.2" r="1" fill="#3c2a78"/>
+  <circle cx="186.7" cy="165" r="1" fill="#3c2a78"/>
+  <circle cx="191" cy="163.8" r="1" fill="#3c2a78"/>
+  <circle cx="195.3" cy="165" r="1" fill="#3c2a78"/>
+  <circle cx="198.5" cy="168.2" r="1" fill="#3c2a78"/>
+</svg>
