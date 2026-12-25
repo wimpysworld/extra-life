@@ -629,12 +629,16 @@ article.roadmap-card {
   display: flex;
   align-items: center;
   justify-content: center;
-  aspect-ratio: 2 / 1;
+  aspect-ratio: 8 / 5;
   padding: 0.5rem;
   margin-bottom: 1rem;
   border: 1px solid var(--mu-muted-border-color);
   border-radius: 0.5rem;
   background: var(--mu-background-color);
+}
+.device-illust img {
+  width: 100%;
+  height: auto;
 }
 .device-illust svg {
   width: 100%;

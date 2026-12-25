@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Anbernic RG35XX SP</title>
+  <rect x="109.6" y="7.6" width="100.8" height="86.8" rx="5" fill="#d9d0c9" stroke="#93897f" stroke-width="2.5"/>
+  <rect x="115" y="15.3" width="90.6" height="69.1" rx="1.9" fill="#cdc4bc" stroke="#b5aba2" stroke-width="1.2"/>
+  <rect x="118.6" y="18.5" width="82.9" height="62.2" fill="#1b2236"/>
+  <rect x="125.7" y="32.2" width="24.1" height="34.8" rx="2.5" fill="#ff135b"/>
+  <rect x="153.9" y="32.2" width="18.2" height="34.8" rx="2.5" fill="#2a3450"/>
+  <rect x="176.3" y="32.2" width="18.2" height="34.8" rx="2.5" fill="#2a3450"/>
+  <circle cx="115" cy="10.9" r="1.7" fill="#c6bcb4"/>
+  <circle cx="205" cy="10.9" r="1.7" fill="#c6bcb4"/>
+  <circle cx="160.1" cy="10.7" r="1.7" fill="#c6bcb4"/>
+  <circle cx="111.9" cy="90.2" r="1.7" fill="#c6bcb4"/>
+  <circle cx="208.1" cy="90.2" r="1.7" fill="#c6bcb4"/>
+  <rect x="109.6" y="104.6" width="100.8" height="87.7" rx="5" fill="#d9d0c9" stroke="#93897f" stroke-width="2.5"/>
+  <rect x="110.7" y="94.8" width="98.5" height="11.5" rx="1.5" fill="#c6bcb4" stroke="#93897f" stroke-width="1.8"/>
+  <path d="M117.3 95.2L117.3 105.7" fill="none" stroke="#93897f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M160.1 95.2L160.1 105.7" fill="none" stroke="#93897f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M196.2 95.2L196.2 105.7" fill="none" stroke="#93897f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M202.9 95.2L202.9 105.7" fill="none" stroke="#93897f" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="136.1" cy="138.7" r="20" fill="none" stroke="#bfb5ac" stroke-width="2"/>
+  <circle cx="183.9" cy="138.7" r="20" fill="none" stroke="#bfb5ac" stroke-width="2"/>
+  <path d="M131.7 126.1L140.5 126.1L140.5 134.3L148.8 134.3L148.8 143.2L140.5 143.2L140.5 151.4L131.7 151.4L131.7 143.2L123.4 143.2L123.4 134.3L131.7 134.3Z" fill="#3b3b3f" stroke="#28282b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="136.1" cy="138.7" r="2.1" fill="#55555a"/>
+  <circle cx="183.9" cy="129.3" r="4.8" fill="#c04a86" stroke="#8a2f5e" stroke-width="1.2"/>
+  <circle cx="174.5" cy="138.7" r="4.8" fill="#c04a86" stroke="#8a2f5e" stroke-width="1.2"/>
+  <circle cx="193.5" cy="138.7" r="4.8" fill="#c04a86" stroke="#8a2f5e" stroke-width="1.2"/>
+  <circle cx="183.9" cy="148.1" r="4.8" fill="#c04a86" stroke="#8a2f5e" stroke-width="1.2"/>
+  <circle cx="159.9" cy="118.6" r="3.1" fill="#3b3b3f"/>
+  <circle cx="153" cy="153.7" r="0.7" fill="#4a4541"/>
+  <circle cx="153" cy="158.3" r="0.7" fill="#4a4541"/>
+  <circle cx="153" cy="162.9" r="0.7" fill="#4a4541"/>
+  <circle cx="153" cy="167.5" r="0.7" fill="#4a4541"/>
+  <circle cx="157.6" cy="153.7" r="0.7" fill="#4a4541"/>
+  <circle cx="157.6" cy="158.3" r="0.7" fill="#4a4541"/>
+  <circle cx="157.6" cy="162.9" r="0.7" fill="#4a4541"/>
+  <circle cx="157.6" cy="167.5" r="0.7" fill="#4a4541"/>
+  <circle cx="162.2" cy="153.7" r="0.7" fill="#4a4541"/>
+  <circle cx="162.2" cy="158.3" r="0.7" fill="#4a4541"/>
+  <circle cx="162.2" cy="162.9" r="0.7" fill="#4a4541"/>
+  <circle cx="162.2" cy="167.5" r="0.7" fill="#4a4541"/>
+  <circle cx="166.8" cy="153.7" r="0.7" fill="#4a4541"/>
+  <circle cx="166.8" cy="158.3" r="0.7" fill="#4a4541"/>
+  <circle cx="166.8" cy="162.9" r="0.7" fill="#4a4541"/>
+  <circle cx="166.8" cy="167.5" r="0.7" fill="#4a4541"/>
+  <circle cx="150.9" cy="181.9" r="5.8" fill="#c6bcb4"/>
+  <circle cx="150.9" cy="181.9" r="3.5" fill="#3b3b3f"/>
+  <circle cx="168.9" cy="181.9" r="5.8" fill="#c6bcb4"/>
+  <circle cx="168.9" cy="181.9" r="3.5" fill="#3b3b3f"/>
+  <circle cx="207.5" cy="120.9" r="1" fill="#4fe0b0"/>
+  <circle cx="207.5" cy="126.4" r="1" fill="#4fe0b0"/>
+</svg>

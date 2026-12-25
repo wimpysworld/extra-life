@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Powkiddy RGB30</title>
+  <rect x="54.8" y="8.3" width="21.1" height="9.3" rx="2.5" fill="#3a3d45" stroke="#6b707c" stroke-width="1.5"/>
+  <rect x="244.2" y="8.3" width="21.1" height="9.3" rx="2.5" fill="#3a3d45" stroke="#6b707c" stroke-width="1.5"/>
+  <path d="M12 36.9C12.9 19.5 25 12.1 48 12.1" fill="none" stroke="#6b707c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M308.1 36.9C307.1 19.5 295 12.1 272.1 12.1" fill="none" stroke="#6b707c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="13.2" y="13.9" width="293.6" height="175.8" rx="19.2" fill="#f1f1f2" stroke="#8f939c" stroke-width="2.5"/>
+  <path d="M14.5 95.5L23.8 102.6Q26.9 105.1 26.9 109.4L26.9 142.9Q26.9 147.2 30 150.3L58.5 185.7Q60 188.1 55.4 188.1L32.5 188.1Q14.5 188.1 14.5 170.2Z" fill="#d9dadd"/>
+  <path d="M305.6 95.5L296.3 102.6Q293.2 105.1 293.2 109.4L293.2 142.9Q293.2 147.2 290.1 150.3L261.6 185.7Q260 188.1 264.6 188.1L287.6 188.1Q305.6 188.1 305.6 170.2Z" fill="#d9dadd"/>
+  <rect x="81.4" y="20.1" width="157.5" height="164.9" rx="1.6" fill="#0b0d14"/>
+  <rect x="85.8" y="26.3" width="148.8" height="148.8" fill="#1b2236"/>
+  <rect x="98.4" y="69.5" width="43.2" height="62.5" rx="4.5" fill="#ff135b"/>
+  <rect x="149" y="69.5" width="32.7" height="62.5" rx="4.5" fill="#2a3450"/>
+  <rect x="189.2" y="69.5" width="32.7" height="62.5" rx="4.5" fill="#2a3450"/>
+  <path d="M41.8 47.4L56 47.4L56 62.9L71.5 62.9L71.5 77.2L56 77.2L56 92.7L41.8 92.7L41.8 77.2L26.3 77.2L26.3 62.9L41.8 62.9Z" fill="#26272b" stroke="#111215" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="48.9" cy="70" r="3.4" fill="#3c3e44"/>
+  <circle cx="271.2" cy="53.6" r="8.4" fill="#26272b" stroke="#111215" stroke-width="1.2"/>
+  <circle cx="254.4" cy="70.3" r="8.4" fill="#26272b" stroke="#111215" stroke-width="1.2"/>
+  <circle cx="287.6" cy="70.3" r="8.4" fill="#26272b" stroke="#111215" stroke-width="1.2"/>
+  <circle cx="271.2" cy="86.8" r="8.4" fill="#26272b" stroke="#111215" stroke-width="1.2"/>
+  <circle cx="55.4" cy="129.9" r="23.6" fill="#b9bbc0"/>
+  <circle cx="55.4" cy="129.9" r="16.4" fill="#26272b" stroke="#4b4e56" stroke-width="1.2"/>
+  <circle cx="55.4" cy="129.9" r="10.2" fill="none" stroke="#4b4e56" stroke-width="1.2"/>
+  <circle cx="265" cy="129.9" r="23.6" fill="#b9bbc0"/>
+  <circle cx="265" cy="129.9" r="16.4" fill="#26272b" stroke="#4b4e56" stroke-width="1.2"/>
+  <circle cx="265" cy="129.9" r="10.2" fill="none" stroke="#4b4e56" stroke-width="1.2"/>
+  <path d="M61.6 32.5L74 32.5L71.8 40.6L63.8 40.6Z" fill="#26272b" stroke="#26272b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M246.4 32.5L258.8 32.5L256.6 40.6L248.5 40.6Z" fill="#26272b" stroke="#26272b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M46.1 161.5L67.2 161.5" fill="none" stroke="#8d9098" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M253.2 161.5L274.3 161.5" fill="none" stroke="#8d9098" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M51.4 166.8L67.2 166.8" fill="none" stroke="#8d9098" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M253.2 166.8L269 166.8" fill="none" stroke="#8d9098" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M56.6 172L67.2 172" fill="none" stroke="#8d9098" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M253.2 172L263.7 172" fill="none" stroke="#8d9098" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="247.3" cy="94.2" r="1.4" fill="#26272b"/>
+</svg>
