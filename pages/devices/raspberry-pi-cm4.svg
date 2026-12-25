@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Raspberry Pi Compute Module 4</title>
+  <rect x="35" y="9" width="250.2" height="182" rx="13.6" fill="#17784a" stroke="#0e5233" stroke-width="2.5"/>
+  <rect x="37.7" y="56.8" width="25.5" height="50" rx="2.3" fill="#2a9160"/>
+  <circle cx="50.9" cy="24.9" r="13.6" fill="#e3b93a"/>
+  <circle cx="50.9" cy="24.9" r="6.1" fill="#0b1d14"/>
+  <circle cx="269.3" cy="24.9" r="13.6" fill="#e3b93a"/>
+  <circle cx="269.3" cy="24.9" r="6.1" fill="#0b1d14"/>
+  <circle cx="50.9" cy="175.1" r="13.6" fill="#e3b93a"/>
+  <circle cx="50.9" cy="175.1" r="6.1" fill="#0b1d14"/>
+  <circle cx="269.3" cy="175.1" r="13.6" fill="#e3b93a"/>
+  <circle cx="269.3" cy="175.1" r="6.1" fill="#0b1d14"/>
+  <circle cx="46.8" cy="49.9" r="5.5" fill="#e3c766" stroke="#9c7f1f" stroke-width="1"/>
+  <circle cx="46.8" cy="49.9" r="1.8" fill="#9c7f1f"/>
+  <rect x="79.1" y="29" width="47.8" height="61.4" rx="2.7" fill="#b9bec8" stroke="#6d7482" stroke-width="1"/>
+  <rect x="128.7" y="12.6" width="61" height="53.2" rx="2.3" fill="#22262f"/>
+  <rect x="204.7" y="15.4" width="36.4" height="35.5" rx="1.8" fill="#22262f"/>
+  <rect x="146.5" y="77.2" width="68.2" height="68.2" rx="2.7" fill="#d5d2c6" stroke="#8f8c80" stroke-width="1.2"/>
+  <path d="M148.8 89.5L212.4 89.5" fill="none" stroke="#a9a698" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M148.8 133.2L212.4 133.2" fill="none" stroke="#a9a698" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="227" y="77.2" width="51" height="69.6" rx="2.3" fill="#22262f"/>
+  <rect x="56.8" y="123.2" width="23.7" height="23.7" rx="1.8" fill="#22262f"/>
+  <rect x="44.1" y="112.3" width="10.9" height="10.9" rx="0.9" fill="#4b5160"/>
+  <rect x="44.1" y="141.9" width="10.9" height="10.9" rx="0.9" fill="#4b5160"/>
+  <rect x="82.8" y="112.7" width="10.9" height="10.9" rx="0.9" fill="#4b5160"/>
+  <rect x="82.8" y="141.9" width="10.9" height="10.9" rx="0.9" fill="#4b5160"/>
+  <rect x="249.8" y="36.3" width="11.4" height="13.6" rx="0.9" fill="#22262f"/>
+  <rect x="263.4" y="41.8" width="11.4" height="13.6" rx="0.9" fill="#22262f"/>
+  <rect x="91" y="100.9" width="9.1" height="6.8" rx="0.9" fill="#c9ab84"/>
+  <rect x="91.4" y="126.4" width="9.1" height="6.8" rx="0.9" fill="#c9ab84"/>
+  <rect x="266.6" y="65" width="9.1" height="6.8" rx="0.9" fill="#c9ab84"/>
+  <rect x="243.8" y="160.1" width="9.1" height="6.8" rx="0.9" fill="#c9ab84"/>
+  <rect x="202" y="154.6" width="29.1" height="28.2" rx="1.4" fill="#f2f2f0"/>
+  <circle cx="79.6" cy="17.2" r="4.1" fill="#c9772f"/>
+  <circle cx="80" cy="178.3" r="4.1" fill="#c9772f"/>
+  <circle cx="248.8" cy="179.6" r="4.1" fill="#c9772f"/>
+</svg>

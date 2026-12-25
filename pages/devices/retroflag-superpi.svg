@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>RetroFlag SUPERPi Case</title>
+  <rect x="60.1" y="162.7" width="199.9" height="25.9" rx="4" fill="#b4b4b2" stroke="#85868c" stroke-width="2.5"/>
+  <path d="M77.9 179.4L84.3 179.4M91.8 179.4L98.1 179.4M105.6 179.4L111.9 179.4M119.4 179.4L125.8 179.4M133.2 179.4L139.6 179.4M147.1 179.4L153.4 179.4M160.9 179.4L167.2 179.4M174.7 179.4L181.1 179.4M188.5 179.4L194.9 179.4M202.4 179.4L208.7 179.4M216.2 179.4L222.5 179.4M230 179.4L236.3 179.4" fill="none" stroke="#8b8c90" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M75 10L245.1 10Q261 10 261.5 17.8L269.8 129.6L269.8 158.1Q269.8 168.5 259.4 168.5L60.7 168.5Q50.3 168.5 50.3 158.1L50.3 129.6L58.5 17.8Q59.1 10 75 10Z" fill="#cbcbc9"/>
+  <path d="M75 10L245.1 10Q261 10 261.5 17.8L269.2 121.8Q269.8 129.6 252.5 129.6L67.6 129.6Q50.3 129.6 50.9 121.8L58.5 17.8Q59.1 10 75 10Z" fill="#dededc"/>
+  <path d="M91.4 10L227.9 10L228.1 14.9L91.2 14.9Z" fill="#c1c1bf"/>
+  <path d="M95.6 10.6L95.4 14.3M104.1 10.6L103.9 14.3M112.6 10.6L112.5 14.3M121.1 10.6L121 14.3M129.5 10.6L129.5 14.3M138 10.6L138 14.3M146.5 10.6L146.5 14.3M155 10.6L155 14.3M163.5 10.6L163.5 14.3M172 10.6L172 14.3M180.4 10.6L180.5 14.3M188.9 10.6L189 14.3M197.4 10.6L197.5 14.3M205.9 10.6L206 14.3M214.4 10.6L214.5 14.3M222.9 10.6L223 14.3" fill="none" stroke="#8b8c90" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M69.2 17.8L62.2 124M250.9 17.8L257.9 124M91.2 14.9L90.5 28.1M228.9 14.9L229.6 28.1M86 107.8L84.9 129.6M234.1 107.8L235.2 129.6" fill="none" stroke="#b1b1af" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M83.2 28.1L236 28.1Q240.8 28.1 241 30.5L245.3 105.3Q245.4 107.6 240.3 107.6L78.9 107.6Q73.8 107.6 73.9 105.3L78.3 30.5Q78.4 28.1 83.2 28.1Z" fill="#878b8e" stroke="#6c7073" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="218.5" cy="39.2" rx="12.2" ry="5.8" fill="#979b9e" stroke="#74787b" stroke-width="1"/>
+  <path d="M214.9 37.2L222.4 37.2L222.6 40.3L215 40.3Z" fill="#f08a2c"/>
+  <path d="M99.5 56.1L220.5 56.1Q231.5 56.1 231.8 61.3L231.9 64.7Q232.2 69.9 221.1 69.9L98.9 69.9Q87.9 69.9 88.1 64.7L88.3 61.3Q88.6 56.1 99.5 56.1Z" fill="#7b7f82"/>
+  <path d="M100 57.7L219.2 57.7Q227.5 57.7 227.7 61.6L227.8 64.2Q228 68.1 219.7 68.1L99.6 68.1Q91.3 68.1 91.5 64.2L91.6 61.6Q91.8 57.7 100 57.7Z" fill="#57585a" stroke="#434447" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M94.6 86.6L119.2 86.6Q122.5 86.6 122.5 88.1L122.2 101.4Q122.1 102.9 118.7 102.9L93.8 102.9Q90.4 102.9 90.5 101.4L91.1 88.1Q91.2 86.6 94.6 86.6Z" fill="#57585a" stroke="#eeeeeb" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M200 86.6L224.6 86.6Q228 86.6 228.1 88.1L228.7 101.4Q228.8 102.9 225.4 102.9L200.5 102.9Q197.1 102.9 197 101.4L196.7 88.1Q196.7 86.6 200 86.6Z" fill="#57585a" stroke="#eeeeeb" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M95.2 90.6L118.2 90.6L118.1 93.7L95.1 93.7Z" fill="#737578"/>
+  <path d="M95 95.3L118.1 95.3L118 97.4L94.9 97.4Z" fill="#737578"/>
+  <path d="M134.3 87.8L184.9 87.8Q188.3 87.8 188.3 89.3L188.5 100.1Q188.6 101.6 185.2 101.6L134 101.6Q130.6 101.6 130.7 100.1L130.9 89.3Q130.9 87.8 134.3 87.8Z" fill="#989c9f" stroke="#63676a" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M207.8 118.6L216.3 118.6Q218.6 118.6 218.7 119.6L218.7 120.7Q218.8 121.7 216.5 121.7L207.9 121.7Q205.6 121.7 205.5 120.7L205.5 119.6Q205.5 118.6 207.8 118.6Z" fill="#f0443a"/>
+  <path d="M50.3 129.6L269.8 129.6" fill="none" stroke="#b1b1af" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="83.4" y="140.6" width="153.2" height="20.7" rx="10.4" fill="#bbbbb9" stroke="#96979c" stroke-width="1.2"/>
+  <circle cx="93.5" cy="150.9" r="3.7" fill="#cbcbc9" stroke="#96979c" stroke-width="1"/>
+  <circle cx="226.6" cy="150.9" r="3.7" fill="#cbcbc9" stroke="#96979c" stroke-width="1"/>
+  <rect x="111.1" y="145.7" width="23" height="10.4" rx="1" fill="#0d0e12" stroke="#77787e" stroke-width="1.2"/>
+  <rect x="114.1" y="149.5" width="17" height="2.9" rx="0.6" fill="#eef0f4"/>
+  <rect x="185.9" y="145.7" width="23" height="10.4" rx="1" fill="#0d0e12" stroke="#77787e" stroke-width="1.2"/>
+  <rect x="188.9" y="149.5" width="17" height="2.9" rx="0.6" fill="#eef0f4"/>
+  <path d="M75 10L245.1 10Q261 10 261.5 17.8L269.8 129.6L269.8 158.1Q269.8 168.5 259.4 168.5L60.7 168.5Q50.3 168.5 50.3 158.1L50.3 129.6L58.5 17.8Q59.1 10 75 10Z" fill="none" stroke="#85868c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

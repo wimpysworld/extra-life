@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>AYANEO Pocket S</title>
+  <rect x="18" y="41.3" width="46" height="6" rx="2.3" fill="#c9cbd2" stroke="#9698a3" stroke-width="1.5"/>
+  <rect x="256" y="41.3" width="46" height="6" rx="2.3" fill="#c9cbd2" stroke="#9698a3" stroke-width="1.5"/>
+  <rect x="11" y="42.7" width="298" height="115.7" rx="16" fill="#ececee" stroke="#9698a3" stroke-width="2.5"/>
+  <rect x="68" y="49.3" width="184" height="103.7" fill="#1b2236"/>
+  <rect x="101.9" y="71.8" width="40.6" height="58.8" rx="4.2" fill="#ff135b"/>
+  <rect x="149.5" y="71.8" width="30.8" height="58.8" rx="4.2" fill="#2a3450"/>
+  <rect x="187.3" y="71.8" width="30.8" height="58.8" rx="4.2" fill="#2a3450"/>
+  <circle cx="56.7" cy="55" r="4.3" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <circle cx="36.7" cy="71" r="13" fill="#b4b6bf"/>
+  <circle cx="36.7" cy="71" r="9.7" fill="#f6f6f7" stroke="#a4a6af" stroke-width="1.2"/>
+  <circle cx="36.7" cy="71" r="6" fill="none" stroke="#a4a6af" stroke-width="1.2"/>
+  <circle cx="280" cy="111" r="13" fill="#b4b6bf"/>
+  <circle cx="280" cy="111" r="9.7" fill="#f6f6f7" stroke="#a4a6af" stroke-width="1.2"/>
+  <circle cx="280" cy="111" r="6" fill="none" stroke="#a4a6af" stroke-width="1.2"/>
+  <circle cx="41.7" cy="106.7" r="18.7" fill="#dcdde1"/>
+  <path d="M35.7 90.3L47.7 90.3L47.7 100.7L58 100.7L58 112.7L47.7 112.7L47.7 123L35.7 123L35.7 112.7L25.3 112.7L25.3 100.7L35.7 100.7Z" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="41.7" cy="106.7" r="2.9" fill="#dcdde1"/>
+  <rect x="29.3" y="135.3" width="24.7" height="9.3" rx="4.7" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <circle cx="281.7" cy="70" r="18.7" fill="#dcdde1"/>
+  <circle cx="281.7" cy="59.3" r="5" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <circle cx="271" cy="70" r="5" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <circle cx="292.3" cy="70" r="5" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <circle cx="281.7" cy="80.7" r="5" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <rect x="265.7" y="135.3" width="25.3" height="9.3" rx="4.7" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <path d="M278.3 136L278.3 144" fill="none" stroke="#b4b6bf" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

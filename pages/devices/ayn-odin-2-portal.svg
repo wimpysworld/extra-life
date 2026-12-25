@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>AYN Odin 2 Portal</title>
+  <path d="M17.3 72.8C23.3 54.2 40.7 43.5 67.3 42.2L67.3 54.2L30 74.2Z" fill="#c9cbd6" stroke="#8a8d9c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M302.7 72.8C296.7 54.2 279.3 43.5 252.7 42.2L252.7 54.2L290 74.2Z" fill="#c9cbd6" stroke="#8a8d9c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M66.7 44.2L253.3 44.2C284 44.2 303.3 54.8 307.3 77.5C310 94.2 310 112.5 306.7 130.2C302.7 150.8 284 157.5 256.7 157.5L63.3 157.5C36 157.5 17.3 150.8 13.3 130.2C10 112.5 10 94.2 12.7 77.5C16.7 54.8 36 44.2 66.7 44.2Z" fill="#4d51ac" stroke="#2c2f78" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="69.3" y="50.2" width="180.7" height="101.7" fill="#1b2236"/>
+  <rect x="102.7" y="72.2" width="39.8" height="57.6" rx="4.1" fill="#ff135b"/>
+  <rect x="149.4" y="72.2" width="30.2" height="57.6" rx="4.1" fill="#2a3450"/>
+  <rect x="186.4" y="72.2" width="30.2" height="57.6" rx="4.1" fill="#2a3450"/>
+  <circle cx="55.7" cy="58.2" r="4" fill="#bfc2cc" stroke="#7d8092" stroke-width="1.2"/>
+  <circle cx="264" cy="58.2" r="4" fill="#bfc2cc" stroke="#7d8092" stroke-width="1.2"/>
+  <rect x="32" y="126.8" width="29.3" height="9.3" rx="4.7" fill="#363a8a"/>
+  <rect x="258.7" y="126.8" width="29.3" height="9.3" rx="4.7" fill="#363a8a"/>
+  <circle cx="55.7" cy="131.5" r="3.7" fill="#bfc2cc" stroke="#7d8092" stroke-width="1.2"/>
+  <circle cx="264" cy="131.5" r="3.7" fill="#bfc2cc" stroke="#7d8092" stroke-width="1.2"/>
+  <path d="M36 128.8L37.7 133.8" fill="none" stroke="#191b4d" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M39 128.8L40.7 133.8" fill="none" stroke="#191b4d" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M42 128.8L43.7 133.8" fill="none" stroke="#191b4d" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M45 128.8L46.7 133.8" fill="none" stroke="#191b4d" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M284 128.8L282.3 133.8" fill="none" stroke="#191b4d" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M281 128.8L279.3 133.8" fill="none" stroke="#191b4d" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M278 128.8L276.3 133.8" fill="none" stroke="#191b4d" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M275 128.8L273.3 133.8" fill="none" stroke="#191b4d" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="36" cy="74.2" r="13.3" fill="#363a8a"/>
+  <circle cx="36" cy="74.2" r="9.7" fill="#5fe0d6"/>
+  <circle cx="36" cy="74.2" r="7.3" fill="#bfc2cc" stroke="#7d8092" stroke-width="1.2"/>
+  <circle cx="36" cy="74.2" r="4.5" fill="none" stroke="#7d8092" stroke-width="1.2"/>
+  <circle cx="272" cy="105.8" r="13.3" fill="#363a8a"/>
+  <circle cx="272" cy="105.8" r="9.7" fill="#5fe0d6"/>
+  <circle cx="272" cy="105.8" r="7.3" fill="#bfc2cc" stroke="#7d8092" stroke-width="1.2"/>
+  <circle cx="272" cy="105.8" r="4.5" fill="none" stroke="#7d8092" stroke-width="1.2"/>
+  <circle cx="48.3" cy="105.8" r="15.7" fill="#363a8a"/>
+  <path d="M43.3 92.8L53.3 92.8L53.3 100.8L61.3 100.8L61.3 110.8L53.3 110.8L53.3 118.8L43.3 118.8L43.3 110.8L35.3 110.8L35.3 100.8L43.3 100.8Z" fill="#bfc2cc" stroke="#7d8092" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="48.3" cy="105.8" r="2.4" fill="#a2a5b2"/>
+  <circle cx="284" cy="74.2" r="17.3" fill="#363a8a"/>
+  <circle cx="284" cy="63.5" r="5" fill="#bfc2cc" stroke="#7d8092" stroke-width="1.2"/>
+  <circle cx="273.3" cy="74.2" r="5" fill="#bfc2cc" stroke="#7d8092" stroke-width="1.2"/>
+  <circle cx="294.7" cy="74.2" r="5" fill="#bfc2cc" stroke="#7d8092" stroke-width="1.2"/>
+  <circle cx="284" cy="84.8" r="5" fill="#bfc2cc" stroke="#7d8092" stroke-width="1.2"/>
+  <circle cx="261" cy="70.8" r="0.7" fill="#191b4d"/>
+</svg>

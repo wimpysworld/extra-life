@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Anbernic RG28XX</title>
+  <rect x="41.7" y="30.3" width="21.7" height="6.7" rx="2" fill="#e4e1dd" stroke="#9a958f" stroke-width="1.5"/>
+  <rect x="256.7" y="30.3" width="21.7" height="6.7" rx="2" fill="#e4e1dd" stroke="#9a958f" stroke-width="1.5"/>
+  <path d="M21.7 33L298.3 33Q310 33 310 44.6L310 132Q310 168.6 273.3 168.6L20 168.6Q10 168.6 10 158.6L10 44.6Q10 33 21.7 33Z" fill="#f56a33" stroke="#b3461c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="80.7" y="38.6" width="158.7" height="124.3" rx="4.7" fill="#141018"/>
+  <rect x="91" y="49" width="138" height="103.3" fill="#1b2236"/>
+  <rect x="102.7" y="71.7" width="40" height="58" rx="4.1" fill="#ff135b"/>
+  <rect x="149.6" y="71.7" width="30.4" height="58" rx="4.1" fill="#2a3450"/>
+  <rect x="186.9" y="71.7" width="30.4" height="58" rx="4.1" fill="#2a3450"/>
+  <path d="M38.3 68.1L53.7 68.1L53.7 83L68.5 83L68.5 98.3L53.7 98.3L53.7 113.1L38.3 113.1L38.3 98.3L23.5 98.3L23.5 83L38.3 83Z" fill="#f3f1ee" stroke="#4a2a1e" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="46" cy="90.6" r="3.7" fill="#dedbd7"/>
+  <circle cx="273.3" cy="74.6" r="8" fill="#f3f1ee" stroke="#c2522a" stroke-width="1.2"/>
+  <circle cx="257.7" cy="90.6" r="8" fill="#f3f1ee" stroke="#c2522a" stroke-width="1.2"/>
+  <circle cx="289.3" cy="90.6" r="8" fill="#f3f1ee" stroke="#c2522a" stroke-width="1.2"/>
+  <circle cx="273.3" cy="106.3" r="8" fill="#f3f1ee" stroke="#c2522a" stroke-width="1.2"/>
+  <rect x="23.7" y="136.3" width="19.3" height="8.7" rx="4.3" fill="#f3f1ee" stroke="#c2522a" stroke-width="1.2" transform="rotate(-45 33.3 140.6)"/>
+  <rect x="49.7" y="136.3" width="19.3" height="8.7" rx="4.3" fill="#f3f1ee" stroke="#c2522a" stroke-width="1.2" transform="rotate(-45 59.3 140.6)"/>
+  <path d="M271 141.3L278.3 152" fill="none" stroke="#c44c1b" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M275.2 137.1L282.5 147.7" fill="none" stroke="#c44c1b" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M279.3 132.8L286.7 143.5" fill="none" stroke="#c44c1b" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M283.5 128.6L290.8 139.2" fill="none" stroke="#c44c1b" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M287.7 124.3L295 135" fill="none" stroke="#c44c1b" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

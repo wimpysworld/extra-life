@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Powkiddy RK2023</title>
+  <rect x="64.4" y="22.4" width="17.8" height="8.3" rx="1.8" fill="#3a3d45" stroke="#6b707c" stroke-width="1.5"/>
+  <rect x="237.8" y="22.4" width="17.8" height="8.3" rx="1.8" fill="#3a3d45" stroke="#6b707c" stroke-width="1.5"/>
+  <path d="M28.3 38.7C30.4 31.6 35.1 26.8 42.8 25.1" fill="none" stroke="#6b707c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M291.7 38.7C289.6 31.6 284.9 26.8 277.2 25.1" fill="none" stroke="#6b707c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M40.1 26.2L279.9 26.2C293.2 26.2 300.6 39.9 305 66.5C308.6 90.2 308.6 110.9 305 134.6C301.5 161.2 294.7 177.2 284.3 177.2L35.7 177.2C25.3 177.2 18.5 161.2 15 134.6C11.4 110.9 11.4 90.2 15 66.5C19.4 39.9 26.8 26.2 40.1 26.2Z" fill="#f1f1f2" stroke="#8f939c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="79.5" y="35.7" width="161" height="132.6" rx="6.5" fill="#0b0d14"/>
+  <rect x="90.1" y="45.8" width="139.4" height="104.2" fill="#1b2236"/>
+  <rect x="102" y="68.6" width="40.4" height="58.6" rx="4.2" fill="#ff135b"/>
+  <rect x="149.4" y="68.6" width="30.7" height="58.6" rx="4.2" fill="#2a3450"/>
+  <rect x="187" y="68.6" width="30.7" height="58.6" rx="4.2" fill="#2a3450"/>
+  <path d="M83.6 160.6L139.9 160.6" fill="none" stroke="#4f7fc0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M180.1 160.6L236.4 160.6" fill="none" stroke="#4f7fc0" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="147" y="158.3" width="26" height="4.7" rx="1.2" fill="#4f7fc0"/>
+  <rect x="55.8" y="44.6" width="13" height="6.5" rx="3.3" fill="#26272b"/>
+  <rect x="250.9" y="44.6" width="13" height="6.5" rx="3.3" fill="#26272b"/>
+  <rect x="28.3" y="74.8" width="44.4" height="14.8" rx="6.5" fill="#26272b" stroke="#111215" stroke-width="1.2"/>
+  <rect x="43.1" y="60" width="14.8" height="44.4" rx="6.5" fill="#26272b" stroke="#111215" stroke-width="1.2"/>
+  <rect x="28.9" y="75.4" width="43.2" height="13.6" rx="5.9" fill="#26272b"/>
+  <circle cx="50.5" cy="82.2" r="3.6" fill="#3c3e44"/>
+  <circle cx="269.2" cy="66.2" r="8.6" fill="#26272b" stroke="#111215" stroke-width="1.2"/>
+  <circle cx="253.2" cy="82.2" r="8.6" fill="#26272b" stroke="#111215" stroke-width="1.2"/>
+  <circle cx="285.2" cy="82.2" r="8.6" fill="#26272b" stroke="#111215" stroke-width="1.2"/>
+  <circle cx="269.2" cy="98.2" r="8.6" fill="#26272b" stroke="#111215" stroke-width="1.2"/>
+  <circle cx="52.6" cy="135.8" r="21.6" fill="#b9bbc0"/>
+  <circle cx="52.6" cy="135.8" r="15.4" fill="#26272b" stroke="#4b4e56" stroke-width="1.2"/>
+  <circle cx="52.6" cy="135.8" r="9.5" fill="none" stroke="#4b4e56" stroke-width="1.2"/>
+  <circle cx="267.2" cy="135.8" r="21.6" fill="#b9bbc0"/>
+  <circle cx="267.2" cy="135.8" r="15.4" fill="#26272b" stroke="#4b4e56" stroke-width="1.2"/>
+  <circle cx="267.2" cy="135.8" r="9.5" fill="none" stroke="#4b4e56" stroke-width="1.2"/>
+  <circle cx="248.2" cy="110.9" r="0.9" fill="#26272b"/>
+</svg>

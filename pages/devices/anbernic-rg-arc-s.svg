@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Anbernic RG ARC-S</title>
+  <path d="M23.7 52.4C31.1 32.6 46.6 22.8 70.6 20.9L70.6 36.3L33.6 57.9Z" fill="#d2d3da" stroke="#8c8e9c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M296.4 52.4C289 32.6 273.6 22.8 249.5 20.9L249.5 36.3L286.6 57.9Z" fill="#d2d3da" stroke="#8c8e9c" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M70.6 27.7L249.5 27.7C274.2 28.3 289 41 297.4 59.5C305.1 79.5 308.8 104.2 306.6 122.7C303.5 150.5 287.2 175.2 267.4 175.2C251.1 175.2 241.8 149.9 160.1 149.9C78.3 149.9 69.1 175.2 52.7 175.2C33 175.2 16.6 150.5 13.5 122.7C11.4 104.2 15.1 79.5 22.8 59.5C31.1 41 45.9 28.3 70.6 27.7Z" fill="#5a5dd2" stroke="#2c2e8c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M89.1 36.3L231 36.3L286.6 64.1C294.3 85.7 294.3 113.5 286.6 125.8L231 144.9L89.1 144.9L33.6 125.8C25.9 113.5 25.9 85.7 33.6 64.1Z" fill="#4a4dbd"/>
+  <ellipse cx="53" cy="91.6" rx="29.6" ry="33.3" fill="#2b2d86" stroke="#1d1f66" stroke-width="1.2" transform="rotate(20 53 91.6)"/>
+  <circle cx="53.6" cy="90.9" r="21.6" fill="#8a8b90" stroke="#5d5d61" stroke-width="1.2"/>
+  <path d="M47.5 73.7L59.8 73.7L59.8 84.8L70.9 84.8L70.9 97.1L59.8 97.1L59.8 108.2L47.5 108.2L47.5 97.1L36.4 97.1L36.4 84.8L47.5 84.8Z" fill="#a5a6aa" stroke="#5d5d61" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="53.6" cy="90.9" r="3" fill="#8a8b90"/>
+  <ellipse cx="269.3" cy="91.3" rx="29" ry="34.6" fill="#3d40ad" stroke="#2c2e8c" stroke-width="1.2" transform="rotate(-28 269.3 91.3)"/>
+  <circle cx="242.8" cy="85.7" r="7.1" fill="#d2d3da" stroke="#8c8e9c" stroke-width="1.2"/>
+  <circle cx="257.9" cy="73.4" r="7.1" fill="#d2d3da" stroke="#8c8e9c" stroke-width="1.2"/>
+  <circle cx="276.1" cy="66.3" r="7.1" fill="#d2d3da" stroke="#8c8e9c" stroke-width="1.2"/>
+  <circle cx="249.2" cy="107.9" r="8.9" fill="#5fd070" stroke="#2f8f43" stroke-width="1.2"/>
+  <circle cx="267.4" cy="93.1" r="8.9" fill="#f4dc3a" stroke="#b39a0c" stroke-width="1.2"/>
+  <circle cx="289.3" cy="86.3" r="8.9" fill="#4a63d6" stroke="#22308a" stroke-width="1.2"/>
+  <rect x="90.7" y="34.8" width="139.8" height="107.7" rx="1.9" fill="#8f9096"/>
+  <rect x="96.2" y="39.4" width="129.6" height="98.1" fill="#1b2236"/>
+  <rect x="107.2" y="61.3" width="37.6" height="54.4" rx="3.9" fill="#ff135b"/>
+  <rect x="151.3" y="61.3" width="28.5" height="54.4" rx="3.9" fill="#2a3450"/>
+  <rect x="186.3" y="61.3" width="28.5" height="54.4" rx="3.9" fill="#2a3450"/>
+  <ellipse cx="74.6" cy="47.1" rx="6.5" ry="3.4" fill="#d2d3da" stroke="#8c8e9c" stroke-width="1"/>
+  <ellipse cx="245.5" cy="47.1" rx="6.5" ry="3.4" fill="#d2d3da" stroke="#8c8e9c" stroke-width="1"/>
+  <circle cx="262.5" cy="54.9" r="1.5" fill="#35d05a"/>
+  <circle cx="65.7" cy="137.8" r="14.8" fill="#4a4dbd" stroke="#3d40ad" stroke-width="1.2"/>
+  <circle cx="61.7" cy="132" r="1.4" fill="#1d1f66"/>
+  <circle cx="69.1" cy="132" r="1.4" fill="#1d1f66"/>
+  <circle cx="58.3" cy="137.8" r="1.4" fill="#1d1f66"/>
+  <circle cx="65.7" cy="137.8" r="1.4" fill="#1d1f66"/>
+  <circle cx="73.1" cy="137.8" r="1.4" fill="#1d1f66"/>
+  <circle cx="61.7" cy="143.7" r="1.4" fill="#1d1f66"/>
+  <circle cx="69.1" cy="143.7" r="1.4" fill="#1d1f66"/>
+  <circle cx="255.7" cy="137.8" r="14.8" fill="#4a4dbd" stroke="#3d40ad" stroke-width="1.2"/>
+  <circle cx="251.7" cy="132" r="1.4" fill="#1d1f66"/>
+  <circle cx="259.1" cy="132" r="1.4" fill="#1d1f66"/>
+  <circle cx="248.3" cy="137.8" r="1.4" fill="#1d1f66"/>
+  <circle cx="255.7" cy="137.8" r="1.4" fill="#1d1f66"/>
+  <circle cx="263.1" cy="137.8" r="1.4" fill="#1d1f66"/>
+  <circle cx="251.7" cy="143.7" r="1.4" fill="#1d1f66"/>
+  <circle cx="259.1" cy="143.7" r="1.4" fill="#1d1f66"/>
+</svg>

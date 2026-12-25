@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Argon ONE V2</title>
+  <path d="M10.5 113.7L38 31.3L58.8 13.8L261.2 13.8L282.1 31.3L309.6 113.7L309.6 181L304.4 186.2L15.7 186.2L10.5 181Z" fill="#62656c"/>
+  <path d="M10.5 113.7L38 31.3L58.8 13.8L261.2 13.8L282.1 31.3L309.6 113.7L289.8 124.7L30.3 124.7Z" fill="#80848b"/>
+  <path d="M10.5 113.7L38 31.3L58.8 13.8L75.3 68.7L30.3 124.7Z" fill="#73777e"/>
+  <path d="M36.9 42.3L55.5 29.5M35.7 46.1L56.5 32.1M34.6 49.8L57.5 34.7M33.4 53.6L58.4 37.3M32.3 57.3L59.4 39.9M31.2 61.1L60.3 42.5M30 64.8L61.3 45.2M28.9 68.6L62.3 47.8M27.7 72.3L63.2 50.4" fill="none" stroke="#2b2d33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30.3 124.7L30.3 181" fill="none" stroke="#51545b" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M309.6 113.7L282.1 31.3L261.2 13.8L244.8 68.7L289.8 124.7Z" fill="#73777e"/>
+  <path d="M283.2 42.3L264.5 29.5M284.3 46.1L263.6 32.1M285.5 49.8L262.6 34.7M286.6 53.6L261.6 37.3M287.8 57.3L260.7 39.9M288.9 61.1L259.7 42.5M290.1 64.8L258.8 45.2M291.2 68.6L257.8 47.8M292.3 72.3L256.8 50.4" fill="none" stroke="#2b2d33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M289.8 124.7L289.8 181" fill="none" stroke="#51545b" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M30.3 124.7L75.3 68.7L244.8 68.7L289.8 124.7Z" fill="#696d74" stroke="#4c4f56" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10.5 181L309.6 181L304.4 186.2L15.7 186.2Z" fill="#1e1f23"/>
+  <path d="M34.7 131.3H287.2" stroke="#2b2d33" stroke-width="7.3" stroke-dasharray="5.5 4.2"/>
+  <rect x="36.1" y="141.9" width="17.2" height="34.8" rx="3.3" fill="#121317" stroke="#2b2d33" stroke-width="1.2"/>
+  <path d="M44.7 148.1L44.7 170.8" fill="none" stroke="#7d8493" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="70.6" y="141.9" width="17.2" height="34.8" rx="3.3" fill="#121317" stroke="#2b2d33" stroke-width="1.2"/>
+  <path d="M79.2 148.1L79.2 170.8" fill="none" stroke="#7d8493" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="95.4" y="141.9" width="27.4" height="8.4" rx="4" fill="#121317" stroke="#9a9ea8" stroke-width="1"/>
+  <circle cx="111.9" cy="173" r="7.7" fill="#121317" stroke="#3a3c43" stroke-width="1.2"/>
+  <circle cx="111.9" cy="173" r="2.9" fill="#34363d"/>
+  <rect x="137.5" y="149.2" width="41.4" height="32.9" rx="1.8" fill="#b9bec8" stroke="#6d7482" stroke-width="1.2"/>
+  <rect x="141.2" y="152.8" width="34" height="11.3" rx="1.1" fill="#121317"/>
+  <rect x="143.8" y="156.9" width="28.9" height="3.3" rx="0.7" fill="#eef0f4"/>
+  <rect x="141.2" y="167.9" width="34" height="11.3" rx="1.1" fill="#121317"/>
+  <rect x="143.8" y="171.9" width="28.9" height="3.3" rx="0.7" fill="#eef0f4"/>
+  <rect x="189.5" y="149.2" width="41.4" height="32.9" rx="1.8" fill="#b9bec8" stroke="#6d7482" stroke-width="1.2"/>
+  <rect x="193.2" y="152.8" width="34" height="11.3" rx="1.1" fill="#121317"/>
+  <rect x="195.7" y="156.9" width="28.9" height="3.3" rx="0.7" fill="#2f7de1"/>
+  <rect x="193.2" y="167.9" width="34" height="11.3" rx="1.1" fill="#121317"/>
+  <rect x="195.7" y="171.9" width="28.9" height="3.3" rx="0.7" fill="#2f7de1"/>
+  <rect x="240" y="153.9" width="46.5" height="28.2" rx="1.8" fill="#b9bec8" stroke="#6d7482" stroke-width="1.2"/>
+  <rect x="245.5" y="158.7" width="35.5" height="19" rx="1.5" fill="#121317"/>
+  <rect x="247.3" y="141.1" width="34.8" height="9.2" rx="3.7" fill="#1c1d21" stroke="#3a3c43" stroke-width="1"/>
+  <path d="M10.5 113.7L38 31.3L58.8 13.8L261.2 13.8L282.1 31.3L309.6 113.7L309.6 181L304.4 186.2L15.7 186.2L10.5 181Z" fill="none" stroke="#44474e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

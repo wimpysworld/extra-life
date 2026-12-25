@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>GameConsole R36S</title>
+  <rect x="102.1" y="8.4" width="115.7" height="183.3" rx="8.8" fill="#34373f" stroke="#7a8090" stroke-width="2.5"/>
+  <rect x="103.9" y="10.2" width="111.3" height="88" rx="3.7" fill="#0b0d14" stroke="#565b68" stroke-width="1.5"/>
+  <rect x="109.5" y="16.3" width="100.3" height="75.3" fill="#1b2236"/>
+  <rect x="118" y="32.8" width="29.1" height="42.1" rx="3" fill="#ff135b"/>
+  <rect x="152.1" y="32.8" width="22.1" height="42.1" rx="3" fill="#2a3450"/>
+  <rect x="179.2" y="32.8" width="22.1" height="42.1" rx="3" fill="#2a3450"/>
+  <path d="M103.9 101.5L216 101.5" fill="none" stroke="#23252b" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M117.4 108.5L128.4 108.5L128.4 119.1L139.1 119.1L139.1 130.2L128.4 130.2L128.4 140.8L117.4 140.8L117.4 130.2L106.7 130.2L106.7 119.1L117.4 119.1Z" fill="#17181c" stroke="#5d6270" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="122.9" cy="124.7" r="2.6" fill="#3c3e44"/>
+  <path d="M147.2 112.1L155.7 112.1" fill="none" stroke="#0f1013" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M157.9 112.1L161.2 112.1" fill="none" stroke="#0f1013" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M163.4 112.1L171.8 112.1" fill="none" stroke="#0f1013" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M149.8 117.1L153.1 117.1" fill="none" stroke="#0f1013" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M155.3 117.1L163.7 117.1" fill="none" stroke="#0f1013" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M166 117.1L169.3 117.1" fill="none" stroke="#0f1013" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M147.2 122.1L155.7 122.1" fill="none" stroke="#0f1013" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M157.9 122.1L161.2 122.1" fill="none" stroke="#0f1013" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M163.4 122.1L171.8 122.1" fill="none" stroke="#0f1013" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="196.3" cy="113.2" r="5.3" fill="#17181c" stroke="#5d6270" stroke-width="1.2"/>
+  <circle cx="184.7" cy="124.8" r="5.3" fill="#17181c" stroke="#5d6270" stroke-width="1.2"/>
+  <circle cx="207.9" cy="124.8" r="5.3" fill="#17181c" stroke="#5d6270" stroke-width="1.2"/>
+  <circle cx="196.3" cy="136.4" r="5.3" fill="#17181c" stroke="#5d6270" stroke-width="1.2"/>
+  <circle cx="159.5" cy="137.9" r="5.3" fill="#17181c" stroke="#5d6270" stroke-width="1.2"/>
+  <circle cx="148.8" cy="149.5" r="5.3" fill="#17181c" stroke="#5d6270" stroke-width="1.2"/>
+  <circle cx="170.2" cy="149.5" r="5.3" fill="#17181c" stroke="#5d6270" stroke-width="1.2"/>
+  <circle cx="159.5" cy="149.3" r="0.7" fill="#4fd6e8"/>
+  <circle cx="121.2" cy="161.8" r="15.5" fill="#22242a"/>
+  <circle cx="121.2" cy="161.8" r="10.3" fill="#17181c" stroke="#5d6270" stroke-width="1.2"/>
+  <circle cx="121.2" cy="161.8" r="6.4" fill="none" stroke="#5d6270" stroke-width="1.2"/>
+  <circle cx="197.6" cy="161.8" r="15.5" fill="#22242a"/>
+  <circle cx="197.6" cy="161.8" r="10.3" fill="#17181c" stroke="#5d6270" stroke-width="1.2"/>
+  <circle cx="197.6" cy="161.8" r="6.4" fill="none" stroke="#5d6270" stroke-width="1.2"/>
+</svg>

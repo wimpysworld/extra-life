@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Anbernic RG40XX H</title>
+  <path d="M22.7 52C29.3 33.3 47.3 23.6 75.3 23.6L75.3 38.6L33.3 58.6Z" fill="#55565e" stroke="#7c8090" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M297.3 52C290.7 33.3 272.7 23.6 244.7 23.6L244.7 38.6L286.7 58.6Z" fill="#55565e" stroke="#7c8090" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="113.3" y="26.3" width="11.7" height="4" rx="0.7" fill="#a9a099"/>
+  <rect x="131.7" y="26.3" width="11.7" height="4" rx="0.7" fill="#a9a099"/>
+  <path d="M75.7 28.6L244.3 28.6C286.7 28.6 310 45.3 310 92L310 112C310 148.6 286.7 174.6 235 174.6L85 174.6C33.3 174.6 10 148.6 10 112L10 92C10 45.3 33.3 28.6 75.7 28.6Z" fill="#d5cbc4" stroke="#8f877f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="77.7" y="34.3" width="164.7" height="127.7" rx="2.7" fill="#cbc1ba" stroke="#a39a92" stroke-width="1.2"/>
+  <rect x="82.3" y="38.6" width="156" height="118.3" fill="#0b0d14"/>
+  <rect x="85.3" y="41.6" width="149.7" height="112.3" fill="#1b2236"/>
+  <rect x="98.1" y="66.4" width="43.4" height="62.9" rx="4.5" fill="#ff135b"/>
+  <rect x="148.9" y="66.4" width="32.9" height="62.9" rx="4.5" fill="#2a3450"/>
+  <rect x="189.4" y="66.4" width="32.9" height="62.9" rx="4.5" fill="#2a3450"/>
+  <path d="M37 48.3L51.7 48.3L51.7 62.3L65.7 62.3L65.7 77L51.7 77L51.7 91L37 91L37 77L23 77L23 62.3L37 62.3Z" fill="#4a4a4d" stroke="#2e2e30" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="44.3" cy="69.6" r="3.5" fill="#5f5f63"/>
+  <circle cx="275" cy="55.3" r="8" fill="#2b2b2e" stroke="#151517" stroke-width="1.2"/>
+  <circle cx="260" cy="69.6" r="8" fill="#2b2b2e" stroke="#151517" stroke-width="1.2"/>
+  <circle cx="290" cy="69.6" r="8" fill="#a03a80" stroke="#6e2457" stroke-width="1.2"/>
+  <circle cx="275" cy="85.3" r="8" fill="#a03a80" stroke="#6e2457" stroke-width="1.2"/>
+  <circle cx="51.7" cy="122" r="20.7" fill="#bfb5ae"/>
+  <circle cx="51.7" cy="122" r="16.7" fill="none" stroke="#ffe14d" stroke-width="3.7" stroke-dasharray="17.75 86.97" transform="rotate(0 51.7 122)"/>
+  <circle cx="51.7" cy="122" r="16.7" fill="none" stroke="#57e36b" stroke-width="3.7" stroke-dasharray="17.75 86.97" transform="rotate(60 51.7 122)"/>
+  <circle cx="51.7" cy="122" r="16.7" fill="none" stroke="#3fd0ff" stroke-width="3.7" stroke-dasharray="17.75 86.97" transform="rotate(120 51.7 122)"/>
+  <circle cx="51.7" cy="122" r="16.7" fill="none" stroke="#5b7bff" stroke-width="3.7" stroke-dasharray="17.75 86.97" transform="rotate(180 51.7 122)"/>
+  <circle cx="51.7" cy="122" r="16.7" fill="none" stroke="#d95bff" stroke-width="3.7" stroke-dasharray="17.75 86.97" transform="rotate(240 51.7 122)"/>
+  <circle cx="51.7" cy="122" r="16.7" fill="none" stroke="#ff5b7a" stroke-width="3.7" stroke-dasharray="17.75 86.97" transform="rotate(300 51.7 122)"/>
+  <circle cx="51.7" cy="122" r="13.7" fill="#55555a" stroke="#3a3a3e" stroke-width="1.2"/>
+  <circle cx="268.3" cy="122" r="20.7" fill="#bfb5ae"/>
+  <circle cx="268.3" cy="122" r="16.7" fill="none" stroke="#ffe14d" stroke-width="3.7" stroke-dasharray="17.75 86.97" transform="rotate(0 268.3 122)"/>
+  <circle cx="268.3" cy="122" r="16.7" fill="none" stroke="#57e36b" stroke-width="3.7" stroke-dasharray="17.75 86.97" transform="rotate(60 268.3 122)"/>
+  <circle cx="268.3" cy="122" r="16.7" fill="none" stroke="#3fd0ff" stroke-width="3.7" stroke-dasharray="17.75 86.97" transform="rotate(120 268.3 122)"/>
+  <circle cx="268.3" cy="122" r="16.7" fill="none" stroke="#5b7bff" stroke-width="3.7" stroke-dasharray="17.75 86.97" transform="rotate(180 268.3 122)"/>
+  <circle cx="268.3" cy="122" r="16.7" fill="none" stroke="#d95bff" stroke-width="3.7" stroke-dasharray="17.75 86.97" transform="rotate(240 268.3 122)"/>
+  <circle cx="268.3" cy="122" r="16.7" fill="none" stroke="#ff5b7a" stroke-width="3.7" stroke-dasharray="17.75 86.97" transform="rotate(300 268.3 122)"/>
+  <circle cx="268.3" cy="122" r="13.7" fill="#55555a" stroke="#3a3a3e" stroke-width="1.2"/>
+  <circle cx="60" cy="154.3" r="7.7" fill="#8d8883"/>
+  <circle cx="60" cy="154.3" r="5" fill="#4a4a4d"/>
+  <rect x="249.7" y="150.3" width="14.3" height="8" rx="4" fill="#6a6a6e"/>
+  <rect x="268" y="150.3" width="14.3" height="8" rx="4" fill="#6a6a6e"/>
+</svg>

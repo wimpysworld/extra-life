@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Mangmi Air X</title>
+  <path d="M11.2 65C11.8 47.6 26.5 35 52 35L52 44.6L22 66.8Z" fill="#f07a1c" stroke="#b3530a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M308.8 65C308.2 47.6 293.5 35 268 35L268 44.6L298 66.8Z" fill="#f07a1c" stroke="#b3530a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="190" y="35.6" width="28.5" height="4.2" rx="0.9" fill="#f07a1c" stroke="#b3530a" stroke-width="1.2"/>
+  <rect x="227.5" y="35.6" width="12" height="4.2" rx="0.9" fill="#f07a1c" stroke="#b3530a" stroke-width="1.2"/>
+  <path d="M55 38L265 38C289 38 309.4 53.6 309.4 74.6L309.4 131.6C309.4 151.1 295 163.1 274 163.1L46 163.1C25 163.1 10.6 151.1 10.6 131.6L10.6 74.6C10.6 53.6 31 38 55 38Z" fill="#efefed" stroke="#8f939c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="60.4" y="47" width="198.6" height="108" rx="3" fill="#0b0d14"/>
+  <rect x="69.8" y="50.5" width="179.7" height="101.1" fill="#1b2236"/>
+  <rect x="103.1" y="72.3" width="39.6" height="57.3" rx="4.1" fill="#ff135b"/>
+  <rect x="149.5" y="72.3" width="30" height="57.3" rx="4.1" fill="#2a3450"/>
+  <rect x="186.3" y="72.3" width="30" height="57.3" rx="4.1" fill="#2a3450"/>
+  <path d="M29.5 56.3L41.5 56.3L41.5 67.1L52.3 67.1L52.3 79.1L41.5 79.1L41.5 89.9L29.5 89.9L29.5 79.1L18.7 79.1L18.7 67.1L29.5 67.1Z" fill="#f8f8f6" stroke="#a4a7ae" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="35.5" cy="61.7" r="1.6" fill="#f07a1c"/>
+  <circle cx="35.5" cy="84.5" r="1.6" fill="#f07a1c"/>
+  <circle cx="24.1" cy="73.1" r="1.6" fill="#f07a1c"/>
+  <circle cx="46.9" cy="73.1" r="1.6" fill="#f07a1c"/>
+  <circle cx="41.5" cy="115.1" r="14.4" fill="#dcdde0"/>
+  <circle cx="41.5" cy="115.1" r="10.2" fill="#f8f8f6" stroke="#a4a7ae" stroke-width="1.2"/>
+  <circle cx="41.5" cy="115.1" r="6.3" fill="none" stroke="#a4a7ae" stroke-width="1.2"/>
+  <circle cx="277" cy="115.1" r="14.4" fill="#dcdde0"/>
+  <circle cx="277" cy="115.1" r="10.2" fill="#f8f8f6" stroke="#a4a7ae" stroke-width="1.2"/>
+  <circle cx="277" cy="115.1" r="6.3" fill="none" stroke="#a4a7ae" stroke-width="1.2"/>
+  <circle cx="283.6" cy="61.1" r="6" fill="#f8f8f6" stroke="#a4a7ae" stroke-width="1.2"/>
+  <circle cx="283.6" cy="61.1" r="2.1" fill="#d9c52e"/>
+  <circle cx="271.9" cy="73.1" r="6" fill="#f8f8f6" stroke="#a4a7ae" stroke-width="1.2"/>
+  <circle cx="271.9" cy="73.1" r="2.1" fill="#3f8fd0"/>
+  <circle cx="295.6" cy="73.1" r="6" fill="#f8f8f6" stroke="#a4a7ae" stroke-width="1.2"/>
+  <circle cx="295.6" cy="73.1" r="2.1" fill="#d94a4a"/>
+  <circle cx="283.6" cy="84.5" r="6" fill="#f8f8f6" stroke="#a4a7ae" stroke-width="1.2"/>
+  <circle cx="283.6" cy="84.5" r="2.1" fill="#3fae56"/>
+  <rect x="31" y="137.6" width="27" height="9.6" rx="4.8" fill="#e2e3e5" stroke="#a4a7ae" stroke-width="1.2"/>
+  <path d="M44.5 138.5L44.5 146.3" fill="none" stroke="#a4a7ae" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="261.1" y="137.6" width="27" height="9.6" rx="4.8" fill="#e2e3e5" stroke="#a4a7ae" stroke-width="1.2"/>
+  <path d="M274.6 138.5L274.6 146.3" fill="none" stroke="#a4a7ae" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>RetroFlag GPi Case</title>
+  <rect x="121.9" y="8.6" width="4.9" height="2.9" rx="0.6" fill="#8d8e98" stroke="#5f606b" stroke-width="1"/>
+  <path d="M108.1 10L211.9 10Q214.8 10 214.8 12.9L214.8 167.1C214.8 179.7 204.5 190 191.9 190L109.3 190Q105.2 190 105.2 185.9L105.2 12.9Q105.2 10 108.1 10Z" fill="#c9c5d1" stroke="#85818f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M105.8 18.2L214.2 18.2M114.4 10.6L114.4 18.2M206 10.6L206 18.2" fill="none" stroke="#85818f" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="117.4" y="12.4" width="22.9" height="4.1" rx="2" fill="#b6b2bf" stroke="#85818f" stroke-width="1"/>
+  <rect x="113.4" y="24.7" width="92.7" height="70.8" rx="3.7" fill="#56565a"/>
+  <rect x="119.9" y="29.4" width="80.2" height="61" fill="#1b2236"/>
+  <rect x="126.7" y="43.1" width="23.3" height="33.7" rx="2.4" fill="#ff135b"/>
+  <rect x="154" y="43.1" width="17.6" height="33.7" rx="2.4" fill="#2a3450"/>
+  <rect x="175.6" y="43.1" width="17.6" height="33.7" rx="2.4" fill="#2a3450"/>
+  <path d="M119.9 26.5L145.4 26.5" fill="none" stroke="#9a5a9c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M119.9 28L145.4 28" fill="none" stroke="#5d62c4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M189.9 26.5L200.1 26.5" fill="none" stroke="#9a5a9c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M189.9 28L200.1 28" fill="none" stroke="#5d62c4" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M121.6 120L131.6 120L131.6 128.9L140.5 128.9L140.5 138.9L131.6 138.9L131.6 147.8L121.6 147.8L121.6 138.9L112.8 138.9L112.8 128.9L121.6 128.9Z" fill="#2b2b2f" stroke="#151518" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="126.6" cy="133.9" r="2.4" fill="#47474d"/>
+  <path d="M200.3 130L182.1 138.2" fill="none" stroke="#b6b2bf" stroke-width="17.95918367346939" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="191.9" cy="111.8" r="6.7" fill="#6f2249" stroke="#45142e" stroke-width="1.2"/>
+  <circle cx="173.8" cy="120" r="6.7" fill="#6f2249" stroke="#45142e" stroke-width="1.2"/>
+  <circle cx="200.3" cy="130" r="6.7" fill="#6f2249" stroke="#45142e" stroke-width="1.2"/>
+  <circle cx="182.1" cy="138.2" r="6.7" fill="#6f2249" stroke="#45142e" stroke-width="1.2"/>
+  <path d="M140.9 161.7L149.1 157.9" fill="none" stroke="#b6b2bf" stroke-width="7.346938775510204" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M140.9 161.7L149.1 157.9" fill="none" stroke="#6c6b7d" stroke-width="4.4897959183673475" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M159.3 161.7L167.4 157.9" fill="none" stroke="#b6b2bf" stroke-width="7.346938775510204" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M159.3 161.7L167.4 157.9" fill="none" stroke="#6c6b7d" stroke-width="4.4897959183673475" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M175 172.9L182.1 187.3" fill="none" stroke="#77768a" stroke-width="2.0408163265306123" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M180.5 169.9L187.7 184.4" fill="none" stroke="#77768a" stroke-width="2.0408163265306123" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M186 166.9L193.2 181.4" fill="none" stroke="#77768a" stroke-width="2.0408163265306123" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M191.5 163.9L198.7 178.4" fill="none" stroke="#77768a" stroke-width="2.0408163265306123" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M197 160.9L204.2 175.4" fill="none" stroke="#77768a" stroke-width="2.0408163265306123" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M202.6 158L209.7 172.4" fill="none" stroke="#77768a" stroke-width="2.0408163265306123" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="145.4" y="183.9" width="16.9" height="4.5" rx="2.2" fill="#b6b2bf" stroke="#85818f" stroke-width="1"/>
+</svg>

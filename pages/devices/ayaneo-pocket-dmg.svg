@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>AYANEO Pocket DMG</title>
+  <rect x="105" y="99.2" width="2.8" height="7.2" rx="0.8" fill="#a9abb3" stroke="#9698a3" stroke-width="1.2"/>
+  <rect x="105" y="118.6" width="2.8" height="10" rx="0.8" fill="#e6d84c" stroke="#a89c22" stroke-width="1.2"/>
+  <rect x="106.8" y="11" width="106.6" height="178" rx="5.6" fill="#ececee" stroke="#9698a3" stroke-width="2.5"/>
+  <rect x="109" y="13.4" width="102.6" height="91.2" rx="2.4" fill="#101420"/>
+  <rect x="114.2" y="18.6" width="92.6" height="80.6" fill="#1b2236"/>
+  <rect x="122.1" y="39.5" width="26.9" height="38.9" rx="2.8" fill="#ff135b"/>
+  <rect x="153.6" y="39.5" width="20.4" height="38.9" rx="2.8" fill="#2a3450"/>
+  <rect x="178.6" y="39.5" width="20.4" height="38.9" rx="2.8" fill="#2a3450"/>
+  <path d="M116.4 102L134.4 102" fill="none" stroke="#3a4256" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="129.2" cy="127" r="18.4" fill="#e4e5e8"/>
+  <path d="M124 111.8L134.4 111.8L134.4 121.8L144.4 121.8L144.4 132.2L134.4 132.2L134.4 142.2L124 142.2L124 132.2L114 132.2L114 121.8L124 121.8Z" fill="#b9bbc2" stroke="#55585f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="129.2" cy="127" r="2.5" fill="#a2a4ac"/>
+  <circle cx="189.4" cy="116" r="5.4" fill="#f6f6f7" stroke="#9698a3" stroke-width="1.2"/>
+  <circle cx="178" cy="126.6" r="5.4" fill="#f6f6f7" stroke="#9698a3" stroke-width="1.2"/>
+  <circle cx="200" cy="126.6" r="5.4" fill="#b9bbc2" stroke="#9698a3" stroke-width="1.2"/>
+  <circle cx="189.4" cy="137.2" r="5.4" fill="#b9bbc2" stroke="#9698a3" stroke-width="1.2"/>
+  <rect x="108.8" y="150" width="81.2" height="37.2" rx="3.2" fill="#f3f3f4" stroke="#b4b6bf" stroke-width="1.2"/>
+  <circle cx="126" cy="171.2" r="8.8" fill="#dcdde1"/>
+  <circle cx="128.8" cy="169" r="8" fill="#dcdde1"/>
+  <circle cx="128.8" cy="169" r="7.6" fill="#f6f6f7" stroke="#a4a6af" stroke-width="1.2"/>
+  <circle cx="128.8" cy="169" r="4.7" fill="none" stroke="#a4a6af" stroke-width="1.2"/>
+  <rect x="198.4" y="150.8" width="8" height="3.2" rx="1.6" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <rect x="198.4" y="159" width="8" height="3.2" rx="1.6" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <circle cx="203" cy="175.6" r="5.4" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <circle cx="203" cy="175.6" r="1.8" fill="#b9bbc2"/>
+</svg>

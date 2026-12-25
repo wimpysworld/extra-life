@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>RetrOLED CM5</title>
+  <path d="M7.8 64.9C7.8 44.1 19.4 32.2 38.3 32.2L55 32.2L55 41.6L16.9 68.1Z" fill="#e3e8e8" stroke="#8f9aa0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M312.2 64.9C312.2 44.1 300.6 32.2 281.7 32.2L265 32.2L265 41.6L303.1 68.1Z" fill="#e3e8e8" stroke="#8f9aa0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M34.6 34.7L285.4 34.7Q310 34.7 310 59.2L310 137.6Q310 165.3 282.3 165.3L37.7 165.3Q10 165.3 10 137.6L10 59.2Q10 34.7 34.6 34.7Z" fill="#3cc6d0" stroke="#1c8791" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="65.1" y="42.6" width="193.6" height="114.3" rx="6.9" fill="#07090e"/>
+  <rect x="79.3" y="53.3" width="165.3" height="92.9" fill="#1b2236"/>
+  <rect x="109.9" y="73.4" width="36.4" height="52.7" rx="3.8" fill="#ff135b"/>
+  <rect x="152.5" y="73.4" width="27.6" height="52.7" rx="3.8" fill="#2a3450"/>
+  <rect x="186.3" y="73.4" width="27.6" height="52.7" rx="3.8" fill="#2a3450"/>
+  <rect x="47.5" y="50.8" width="7.6" height="2.5" rx="0.9" fill="#b4e3df"/>
+  <path d="M270 48.4L272.5 48.4L272.5 50.8L274.9 50.8L274.9 53.3L272.5 53.3L272.5 55.6L270 55.6L270 53.3L267.7 53.3L267.7 50.8L270 50.8Z" fill="#b4e3df" stroke="#b4e3df" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="35.5" cy="71.8" r="12.9" fill="#2b3033"/>
+  <circle cx="35.5" cy="71.8" r="11" fill="#bfcccb" stroke="#5fa9aa" stroke-width="1.2"/>
+  <circle cx="35.5" cy="71.8" r="6.8" fill="none" stroke="#5fa9aa" stroke-width="1.2"/>
+  <circle cx="288.9" cy="111.2" r="12.9" fill="#2b3033"/>
+  <circle cx="288.9" cy="111.2" r="11" fill="#bfcccb" stroke="#5fa9aa" stroke-width="1.2"/>
+  <circle cx="288.9" cy="111.2" r="6.8" fill="none" stroke="#5fa9aa" stroke-width="1.2"/>
+  <path d="M30.5 98L40.5 98L40.5 106.8L49.3 106.8L49.3 116.9L40.5 116.9L40.5 125.7L30.5 125.7L30.5 116.9L21.6 116.9L21.6 106.8L30.5 106.8Z" fill="#b4e3df" stroke="#5fa9aa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="42.7" y="137" width="8.8" height="8.8" rx="1.6" fill="#b4e3df" stroke="#5fa9aa" stroke-width="1.2"/>
+  <circle cx="276.3" cy="140.2" r="5" fill="#b4e3df" stroke="#5fa9aa" stroke-width="1.2"/>
+  <circle cx="286.4" cy="61.5" r="5" fill="#b4e3df" stroke="#5fa9aa" stroke-width="1.2"/>
+  <circle cx="275.7" cy="72.2" r="5" fill="#b4e3df" stroke="#5fa9aa" stroke-width="1.2"/>
+  <circle cx="297.4" cy="72.2" r="5" fill="#b4e3df" stroke="#5fa9aa" stroke-width="1.2"/>
+  <circle cx="286.4" cy="83.5" r="5" fill="#b4e3df" stroke="#5fa9aa" stroke-width="1.2"/>
+</svg>

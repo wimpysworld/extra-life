@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Anbernic RG35XX 2024</title>
+  <rect x="96.8" y="28" width="2.8" height="8.4" rx="0.6" fill="#a79cc6" stroke="#8376a8" stroke-width="1.2"/>
+  <rect x="96.8" y="45" width="2.8" height="8.4" rx="0.6" fill="#a79cc6" stroke="#8376a8" stroke-width="1.2"/>
+  <rect x="220.4" y="28" width="2.8" height="12" rx="0.6" fill="#a79cc6" stroke="#8376a8" stroke-width="1.2"/>
+  <path d="M103 10L217 10Q222 10 222 15L222 168Q222 190 200 190L103 190Q98 190 98 185L98 15Q98 10 103 10Z" fill="#cbc0e2" stroke="#8376a8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="195.4" cy="172" r="15.6" fill="none" stroke="#b1a5d2" stroke-width="1.2"/>
+  <circle cx="105.2" cy="115" r="1.6" fill="#b1a5d2"/>
+  <circle cx="214.8" cy="115" r="1.6" fill="#b1a5d2"/>
+  <circle cx="106" cy="152.4" r="1.6" fill="#b1a5d2"/>
+  <circle cx="213.6" cy="152.4" r="1.6" fill="#b1a5d2"/>
+  <circle cx="113" cy="181.2" r="1.6" fill="#b1a5d2"/>
+  <circle cx="167" cy="181.2" r="1.6" fill="#b1a5d2"/>
+  <rect x="99.4" y="12" width="121.2" height="93.6" rx="1.6" fill="#141018"/>
+  <rect x="104.6" y="17" width="110.8" height="83" fill="#1b2236"/>
+  <rect x="114" y="35.2" width="32.1" height="46.5" rx="3.3" fill="#ff135b"/>
+  <rect x="151.7" y="35.2" width="24.4" height="46.5" rx="3.3" fill="#2a3450"/>
+  <rect x="181.6" y="35.2" width="24.4" height="46.5" rx="3.3" fill="#2a3450"/>
+  <path d="M117.2 116.2L129.6 116.2L129.6 127.4L140.8 127.4L140.8 139.8L129.6 139.8L129.6 151L117.2 151L117.2 139.8L106 139.8L106 127.4L117.2 127.4Z" fill="#5b5d5c" stroke="#3b3d3c" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="123.4" cy="133.6" r="3" fill="#747675"/>
+  <circle cx="160.4" cy="124.6" r="4" fill="#5b5d5c"/>
+  <circle cx="196" cy="120.2" r="6.6" fill="#4c4e4c" stroke="#2f312f" stroke-width="1.2"/>
+  <circle cx="183.4" cy="132.8" r="6.6" fill="#4c4e4c" stroke="#2f312f" stroke-width="1.2"/>
+  <circle cx="208.8" cy="132.8" r="6.6" fill="#4c4e4c" stroke="#2f312f" stroke-width="1.2"/>
+  <circle cx="196" cy="145.4" r="6.6" fill="#4c4e4c" stroke="#2f312f" stroke-width="1.2"/>
+  <rect x="140.8" y="151.2" width="18.4" height="7.6" rx="3.8" fill="#5b5d5c" transform="rotate(-24 150 155)"/>
+  <rect x="161.6" y="151.2" width="18.4" height="7.6" rx="3.8" fill="#5b5d5c" transform="rotate(-24 170.8 155)"/>
+  <path d="M191.6 175.6L205 163" fill="none" stroke="#9488ba" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M194.1 177.8L207.2 165.3" fill="none" stroke="#9488ba" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M196.6 180L209.4 167.6" fill="none" stroke="#9488ba" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M199.1 182.2L211.6 169.9" fill="none" stroke="#9488ba" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M201.6 184.4L212.8 172.2" fill="none" stroke="#9488ba" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M204.1 185.8L215 174.5" fill="none" stroke="#9488ba" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

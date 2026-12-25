@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>AYN Odin 2 Mini</title>
+  <path d="M22.7 61C32 44.3 48.7 36.3 70.7 35.7L70.7 45L34 63.7Z" fill="#d3d4da" stroke="#9698a3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M297.3 61C288 44.3 271.3 36.3 249.3 35.7L249.3 45L286 63.7Z" fill="#d3d4da" stroke="#9698a3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M66.7 38L253.3 38C293.3 38 309 65.7 309 101C309 136.3 293.3 164 253.3 164L66.7 164C26.7 164 11 136.3 11 101C11 65.7 26.7 38 66.7 38Z" fill="#ececee" stroke="#9698a3" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="66" y="47.7" width="187.3" height="104" rx="2.7" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <rect x="76.7" y="54.3" width="166" height="93.3" fill="#1b2236"/>
+  <rect x="107.4" y="74.5" width="36.5" height="52.9" rx="3.8" fill="#ff135b"/>
+  <rect x="150.2" y="74.5" width="27.7" height="52.9" rx="3.8" fill="#2a3450"/>
+  <rect x="184.2" y="74.5" width="27.7" height="52.9" rx="3.8" fill="#2a3450"/>
+  <circle cx="62.7" cy="57.3" r="0.8" fill="#55585f"/>
+  <circle cx="40.7" cy="75" r="15.7" fill="#dcdde1" stroke="#b4b6bf" stroke-width="1.2"/>
+  <circle cx="40.7" cy="75" r="12" fill="#c3c5cc"/>
+  <circle cx="40.7" cy="75" r="10" fill="#d9dade" stroke="#a4a6af" stroke-width="1.2"/>
+  <circle cx="40.7" cy="75" r="6.2" fill="none" stroke="#a4a6af" stroke-width="1.2"/>
+  <circle cx="274.3" cy="115" r="15.7" fill="#dcdde1" stroke="#b4b6bf" stroke-width="1.2"/>
+  <circle cx="274.3" cy="115" r="12" fill="#c3c5cc"/>
+  <circle cx="274.3" cy="115" r="10" fill="#d9dade" stroke="#a4a6af" stroke-width="1.2"/>
+  <circle cx="274.3" cy="115" r="6.2" fill="none" stroke="#a4a6af" stroke-width="1.2"/>
+  <path d="M41 99L52.3 99L52.3 109.3L62.7 109.3L62.7 120.7L52.3 120.7L52.3 131L41 131L41 120.7L30.7 120.7L30.7 109.3L41 109.3Z" fill="#f6f6f7" stroke="#55585f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="46.7" cy="115" r="2.7" fill="#dcdde1"/>
+  <circle cx="43.3" cy="141" r="4.3" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <circle cx="57.7" cy="141" r="4.3" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <circle cx="262.7" cy="141" r="4.3" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <circle cx="276.7" cy="141" r="4.3" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <circle cx="281.7" cy="63.3" r="5.7" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <circle cx="268.3" cy="75.7" r="5.7" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <circle cx="294" cy="75.7" r="5.7" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <circle cx="281.7" cy="87.7" r="5.7" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <path d="M46 152.7L48.3 157" fill="none" stroke="#55585f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M50 152.7L52.3 157" fill="none" stroke="#55585f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M54 152.7L56.3 157" fill="none" stroke="#55585f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M58 152.7L60.3 157" fill="none" stroke="#55585f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M274 152.7L271.7 157" fill="none" stroke="#55585f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M270 152.7L267.7 157" fill="none" stroke="#55585f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M266 152.7L263.7 157" fill="none" stroke="#55585f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M262 152.7L259.7 157" fill="none" stroke="#55585f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

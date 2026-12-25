@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>AYANEO Pocket S Mini</title>
+  <rect x="23.3" y="29.5" width="40" height="6" rx="2.3" fill="#c9cbd2" stroke="#9698a3" stroke-width="1.5"/>
+  <rect x="256.7" y="29.5" width="40" height="6" rx="2.3" fill="#c9cbd2" stroke="#9698a3" stroke-width="1.5"/>
+  <rect x="11" y="31.5" width="298" height="138" rx="20.7" fill="#ececee" stroke="#9698a3" stroke-width="2.5"/>
+  <rect x="84.3" y="40.8" width="151.3" height="113.7" fill="#1b2236"/>
+  <rect x="97.2" y="65.9" width="43.9" height="63.6" rx="4.5" fill="#ff135b"/>
+  <rect x="148.6" y="65.9" width="33.3" height="63.6" rx="4.5" fill="#2a3450"/>
+  <rect x="189.5" y="65.9" width="33.3" height="63.6" rx="4.5" fill="#2a3450"/>
+  <circle cx="46.7" cy="67.2" r="23.7" fill="#dcdde1" stroke="#b4b6bf" stroke-width="1.2"/>
+  <path d="M39 46.8L54.3 46.8L54.3 59.5L67 59.5L67 74.8L54.3 74.8L54.3 87.5L39 87.5L39 74.8L26.3 74.8L26.3 59.5L39 59.5Z" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="46.7" cy="67.2" r="3.7" fill="#dcdde1"/>
+  <circle cx="274.3" cy="67.2" r="23.3" fill="#dcdde1" stroke="#b4b6bf" stroke-width="1.2"/>
+  <circle cx="274.3" cy="52.8" r="6.3" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <circle cx="259.7" cy="67.2" r="6.3" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <circle cx="289" cy="67.2" r="6.3" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <circle cx="274.3" cy="81.5" r="6.3" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <circle cx="50.7" cy="120.8" r="14" fill="#a9cfe6"/>
+  <circle cx="50.7" cy="120.8" r="11" fill="#f6f6f7" stroke="#a4a6af" stroke-width="1.2"/>
+  <circle cx="50.7" cy="120.8" r="6.8" fill="none" stroke="#a4a6af" stroke-width="1.2"/>
+  <circle cx="264.7" cy="120.8" r="14" fill="#a9cfe6"/>
+  <circle cx="264.7" cy="120.8" r="11" fill="#f6f6f7" stroke="#a4a6af" stroke-width="1.2"/>
+  <circle cx="264.7" cy="120.8" r="6.8" fill="none" stroke="#a4a6af" stroke-width="1.2"/>
+  <rect x="36.7" y="145.5" width="32.7" height="11.7" rx="5.7" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <path d="M53 146.5L53 156.2" fill="none" stroke="#b4b6bf" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="250.7" y="145.5" width="32.7" height="11.7" rx="5.7" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <circle cx="257.3" cy="151.2" r="4.3" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <circle cx="276.7" cy="151.2" r="4.3" fill="#f6f6f7" stroke="#b4b6bf" stroke-width="1.2"/>
+  <path d="M151.7 161.5L168.3 161.5" fill="none" stroke="#b4b6bf" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

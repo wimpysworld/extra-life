@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Anbernic RG351M</title>
+  <rect x="43.3" y="27.8" width="23.3" height="8" rx="2" fill="#3a3d45" stroke="#6b707c" stroke-width="1.5"/>
+  <rect x="253.3" y="27.8" width="23.3" height="8" rx="2" fill="#3a3d45" stroke="#6b707c" stroke-width="1.5"/>
+  <path d="M30.3 32.8L289.7 32.8C300.3 32.8 309 41.5 309 52.1L309 154.8C309 163.3 302.1 170.1 293.7 170.1L26.3 170.1C17.9 170.1 11 163.3 11 154.8L11 52.1C11 41.5 19.7 32.8 30.3 32.8Z" fill="#a3a6a6" stroke="#55585b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="72" y="42.1" width="175.3" height="117.3" rx="4" fill="#101420"/>
+  <rect x="84.7" y="47.5" width="150" height="100" fill="#1b2236"/>
+  <rect x="103.6" y="69.1" width="39.1" height="56.7" rx="4" fill="#ff135b"/>
+  <rect x="149.5" y="69.1" width="29.7" height="56.7" rx="4" fill="#2a3450"/>
+  <rect x="186" y="69.1" width="29.7" height="56.7" rx="4" fill="#2a3450"/>
+  <rect x="145.7" y="152.6" width="28" height="3" rx="1.5" fill="#8a8f9c"/>
+  <circle cx="60.7" cy="51.5" r="4.7" fill="#2b2c30" stroke="#17181b" stroke-width="1.2"/>
+  <circle cx="258.7" cy="51.5" r="4.7" fill="#2b2c30" stroke="#17181b" stroke-width="1.2"/>
+  <circle cx="287.3" cy="55.8" r="1.2" fill="#2b2c30"/>
+  <path d="M37 60L51.7 60L51.7 75.5L67.2 75.5L67.2 90.1L51.7 90.1L51.7 105.6L37 105.6L37 90.1L21.5 90.1L21.5 75.5L37 75.5Z" fill="#2b2c30" stroke="#17181b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="44.3" cy="82.8" r="3.5" fill="#45464b"/>
+  <circle cx="275" cy="66.3" r="8.3" fill="#2b2c30" stroke="#17181b" stroke-width="1.2"/>
+  <circle cx="258.8" cy="82.5" r="8.3" fill="#2b2c30" stroke="#17181b" stroke-width="1.2"/>
+  <circle cx="291.2" cy="82.5" r="8.3" fill="#2b2c30" stroke="#17181b" stroke-width="1.2"/>
+  <circle cx="275" cy="98.6" r="8.3" fill="#2b2c30" stroke="#17181b" stroke-width="1.2"/>
+  <circle cx="44.3" cy="136.1" r="21.7" fill="#b3b6b6" stroke="#2b2c30" stroke-width="1.5"/>
+  <circle cx="44.3" cy="136.1" r="15" fill="#2b2c30" stroke="#4b4e56" stroke-width="1.2"/>
+  <circle cx="44.3" cy="136.1" r="9.3" fill="none" stroke="#4b4e56" stroke-width="1.2"/>
+  <circle cx="275.7" cy="136.1" r="21.7" fill="#b3b6b6" stroke="#2b2c30" stroke-width="1.5"/>
+  <circle cx="275.7" cy="136.1" r="15" fill="#2b2c30" stroke="#4b4e56" stroke-width="1.2"/>
+  <circle cx="275.7" cy="136.1" r="9.3" fill="none" stroke="#4b4e56" stroke-width="1.2"/>
+</svg>

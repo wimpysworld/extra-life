@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Powkiddy X35S</title>
+  <path d="M105.9 8L214.1 8Q217.8 8 217.8 11.7L217.8 182.8Q217.8 192 208.6 192L111.4 192Q102.2 192 102.2 182.8L102.2 11.7Q102.2 8 105.9 8Z" fill="#b9a0ea" stroke="#6c4fb0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="104" y="10.2" width="111.9" height="88.3" rx="2.2" fill="#0b0d14"/>
+  <rect x="109.2" y="16.5" width="102.7" height="76.9" fill="#1b2236"/>
+  <rect x="117.9" y="33.4" width="29.8" height="43.1" rx="3.1" fill="#ff135b"/>
+  <rect x="152.8" y="33.4" width="22.6" height="43.1" rx="3.1" fill="#2a3450"/>
+  <rect x="180.6" y="33.4" width="22.6" height="43.1" rx="3.1" fill="#2a3450"/>
+  <circle cx="121.9" cy="121.2" r="15.1" fill="#9a7edb"/>
+  <circle cx="121.9" cy="121.2" r="11" fill="#26272b" stroke="#4b4e56" stroke-width="1.2"/>
+  <circle cx="121.9" cy="121.2" r="6.8" fill="none" stroke="#4b4e56" stroke-width="1.2"/>
+  <circle cx="197.5" cy="121.2" r="15.1" fill="#9a7edb"/>
+  <circle cx="197.5" cy="121.2" r="11" fill="#26272b" stroke="#4b4e56" stroke-width="1.2"/>
+  <circle cx="197.5" cy="121.2" r="6.8" fill="none" stroke="#4b4e56" stroke-width="1.2"/>
+  <circle cx="159.6" cy="121.7" r="0.7" fill="#26272b"/>
+  <rect x="143.2" y="128.7" width="12.9" height="7" rx="1.5" fill="#26272b" stroke="#111215" stroke-width="1.2"/>
+  <rect x="163.3" y="128.7" width="12.9" height="7" rx="1.5" fill="#26272b" stroke="#111215" stroke-width="1.2"/>
+  <path d="M119 146.2L130 146.2L130 157L140.8 157L140.8 168.1L130 168.1L130 178.9L119 178.9L119 168.1L108.1 168.1L108.1 157L119 157Z" fill="#26272b" stroke="#111215" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="124.5" cy="162.6" r="2.6" fill="#3c3e44"/>
+  <circle cx="193.7" cy="150.2" r="5.9" fill="#26272b" stroke="#111215" stroke-width="1.2"/>
+  <circle cx="181.7" cy="162.2" r="5.9" fill="#26272b" stroke="#111215" stroke-width="1.2"/>
+  <circle cx="205.6" cy="162.2" r="5.9" fill="#26272b" stroke="#111215" stroke-width="1.2"/>
+  <circle cx="193.7" cy="174.2" r="5.9" fill="#26272b" stroke="#111215" stroke-width="1.2"/>
+  <circle cx="151.2" cy="149.3" r="1" fill="#7a5fc4"/>
+  <circle cx="155.5" cy="149.3" r="1" fill="#7a5fc4"/>
+  <circle cx="159.8" cy="149.3" r="1" fill="#7a5fc4"/>
+  <circle cx="164.1" cy="149.3" r="1" fill="#7a5fc4"/>
+  <circle cx="168.4" cy="149.3" r="1" fill="#7a5fc4"/>
+  <circle cx="148.9" cy="153.4" r="1" fill="#7a5fc4"/>
+  <circle cx="153.3" cy="153.4" r="1" fill="#7a5fc4"/>
+  <circle cx="157.6" cy="153.4" r="1" fill="#7a5fc4"/>
+  <circle cx="162" cy="153.4" r="1" fill="#7a5fc4"/>
+  <circle cx="166.3" cy="153.4" r="1" fill="#7a5fc4"/>
+  <circle cx="170.7" cy="153.4" r="1" fill="#7a5fc4"/>
+</svg>

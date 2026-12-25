@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>GameConsole R33S</title>
+  <rect x="91.7" y="28.2" width="2.2" height="8.1" rx="0.7" fill="#b4b6ba" stroke="#85878d" stroke-width="1.2"/>
+  <rect x="91.7" y="47.6" width="2.2" height="8.1" rx="0.7" fill="#b4b6ba" stroke="#85878d" stroke-width="1.2"/>
+  <path d="M94.8 8L225.3 8Q227.1 8 227.1 9.8L227.1 176.4Q227.1 192 211.5 192L94.8 192Q93 192 93 190.2L93 9.8Q93 8 94.8 8Z" fill="#cfd0d2" stroke="#85878d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="95.2" y="10.2" width="129.7" height="98.1" rx="1.1" fill="#0b0d14"/>
+  <rect x="99.4" y="13.2" width="121.4" height="91.1" fill="#1b2236"/>
+  <rect x="109.7" y="33.2" width="35.2" height="51" rx="3.6" fill="#ff135b"/>
+  <rect x="151" y="33.2" width="26.7" height="51" rx="3.6" fill="#2a3450"/>
+  <rect x="183.8" y="33.2" width="26.7" height="51" rx="3.6" fill="#2a3450"/>
+  <path d="M118.5 123.9L131.4 123.9L131.4 135.9L143.4 135.9L143.4 148.8L131.4 148.8L131.4 160.7L118.5 160.7L118.5 148.8L106.6 148.8L106.6 135.9L118.5 135.9Z" fill="#3a3b3f" stroke="#232427" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="125" cy="142.3" r="3.1" fill="#55575c"/>
+  <circle cx="159.6" cy="125.4" r="4" fill="#3a3b3f" stroke="#232427" stroke-width="1.2"/>
+  <circle cx="160.1" cy="141.6" r="0.7" fill="#3a3b3f"/>
+  <circle cx="194.9" cy="128.3" r="7.9" fill="#b4b6ba"/>
+  <circle cx="194.9" cy="128.3" r="6.6" fill="#2b4a9e" stroke="#1c3170" stroke-width="1.2"/>
+  <circle cx="180.2" cy="142.3" r="7.9" fill="#b4b6ba"/>
+  <circle cx="180.2" cy="142.3" r="6.6" fill="#3f9079" stroke="#2a6454" stroke-width="1.2"/>
+  <circle cx="209.6" cy="142.3" r="7.9" fill="#b4b6ba"/>
+  <circle cx="209.6" cy="142.3" r="6.6" fill="#c4313d" stroke="#8a1f29" stroke-width="1.2"/>
+  <circle cx="194.9" cy="157" r="7.9" fill="#b4b6ba"/>
+  <circle cx="194.9" cy="157" r="6.6" fill="#f2a024" stroke="#b0700f" stroke-width="1.2"/>
+  <rect x="137.1" y="171.6" width="17.7" height="6.3" rx="3.1" fill="#3a3b3f" stroke="#232427" stroke-width="1.2" transform="rotate(-36 146 174.7)"/>
+  <rect x="156.3" y="171.6" width="17.7" height="6.3" rx="3.1" fill="#3a3b3f" stroke="#232427" stroke-width="1.2" transform="rotate(-36 165.1 174.7)"/>
+  <path d="M198 176.9L207 185.7" fill="none" stroke="#6f7177" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M201.7 173.2L210.8 182.2" fill="none" stroke="#6f7177" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M205.3 169.6L214.5 178.6" fill="none" stroke="#6f7177" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M209 165.9L218.2 175" fill="none" stroke="#6f7177" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M212.6 162.2L221.9 171.4" fill="none" stroke="#6f7177" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

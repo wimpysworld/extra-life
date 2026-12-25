@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>RetroFlag PiStation Case</title>
+  <path d="M26.4 22.3L293.5 22.3Q297.9 22.3 298.2 24.4L309.9 116.4L309.9 172.8Q309.9 177.6 305.1 177.6L14.8 177.6Q10 177.6 10 172.8L10 116.4L21.7 24.4Q22 22.3 26.4 22.3Z" fill="#b1afb4"/>
+  <path d="M26.4 22.3L293.5 22.3Q297.9 22.3 298.2 24.4L309.6 114.3Q309.9 116.4 305.1 116.4L14.8 116.4Q10 116.4 10.3 114.3L21.7 24.4Q22 22.3 26.4 22.3Z" fill="#c2c0c5"/>
+  <path d="M93.9 23.5L228.2 23.5L234.1 116.4L88.2 116.4Z" fill="#b8b6bb"/>
+  <path d="M93.9 22.3L88.2 116.4M228.1 22.3L234.1 116.4" fill="none" stroke="#96959b" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="161.9" cy="69.7" rx="89.8" ry="42.1" fill="#cbc9ce" stroke="#84838a" stroke-width="1.4"/>
+  <path d="M144.3 44.3L179.4 44.3L179.4 46.5L144.3 46.5Z" fill="#f08a2c"/>
+  <ellipse cx="44.8" cy="81.7" rx="9.9" ry="4.6" fill="#b3b1b6" stroke="#8d8c92" stroke-width="1"/>
+  <ellipse cx="52.1" cy="101.9" rx="20.8" ry="9.5" fill="#9c9ba1" stroke="#dcdadf" stroke-width="1.5"/>
+  <path d="M45.2 100.6L59.3 100.6Q61.7 100.6 61.6 101.7L61.5 102Q61.4 103.1 59.1 103.1L45 103.1Q42.6 103.1 42.7 102L42.8 101.7Q42.9 100.6 45.2 100.6Z" fill="#49c9b0"/>
+  <ellipse cx="269.7" cy="101.9" rx="20.8" ry="9.5" fill="#9c9ba1" stroke="#dcdadf" stroke-width="1.5"/>
+  <path d="M262.6 100.6L276.7 100.6Q279 100.6 279.1 101.7L279.2 102Q279.3 103.1 276.9 103.1L262.8 103.1Q260.4 103.1 260.4 102L260.3 101.7Q260.2 100.6 262.6 100.6Z" fill="#5b9be0"/>
+  <path d="M49 113.5L53.1 113.5L52.8 116.4L48.8 116.4Z" fill="#2a2b30"/>
+  <rect x="88.2" y="116.4" width="145.9" height="61.2" fill="#a8a6ab"/>
+  <path d="M10 116.4L309.9 116.4" fill="none" stroke="#96959b" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M88.2 116.4L88.2 177.6M234.1 116.4L234.1 177.6M10 164L88.2 164M234.1 164L309.9 164" fill="none" stroke="#96959b" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="96.4" y="134.1" width="53.7" height="25.8" rx="2" fill="#bcbabf" stroke="#84838a" stroke-width="1.2"/>
+  <rect x="105.9" y="144.3" width="34.7" height="9.5" rx="1" fill="#3a3b42"/>
+  <rect x="169.8" y="134.1" width="53.7" height="25.8" rx="2" fill="#bcbabf" stroke="#84838a" stroke-width="1.2"/>
+  <rect x="179.3" y="144.3" width="34.7" height="9.5" rx="1" fill="#3a3b42"/>
+  <path d="M26.4 22.3L293.5 22.3Q297.9 22.3 298.2 24.4L309.9 116.4L309.9 172.8Q309.9 177.6 305.1 177.6L14.8 177.6Q10 177.6 10 172.8L10 116.4L21.7 24.4Q22 22.3 26.4 22.3Z" fill="none" stroke="#77767d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

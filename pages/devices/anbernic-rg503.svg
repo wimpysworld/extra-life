@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Anbernic RG503</title>
+  <rect x="45" y="31.3" width="18.3" height="8" rx="2" fill="#3a3d45" stroke="#6b707c" stroke-width="1.5"/>
+  <rect x="257.3" y="31.3" width="18.3" height="8" rx="2" fill="#3a3d45" stroke="#6b707c" stroke-width="1.5"/>
+  <path d="M160 35.6L36.7 36.3C26 36.3 20 42.3 17.3 53C13.3 69 10.7 92.3 10.7 112.3C10.7 132.3 18.3 147.3 33.3 156.3C50 165 76.7 166.3 110 166.3L160 166.3L210 166.3C243.3 166.3 270 165 286.7 156.3C301.7 147.3 309.3 132.3 309.3 112.3C309.3 92.3 306.7 69 302.7 53C300 42.3 294 36.3 283.3 36.3L160 35.6Z" fill="#4f9fc6" stroke="#2a6687" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="60" y="45.6" width="200" height="103.3" rx="3.3" fill="#3f89b0"/>
+  <rect x="72.3" y="47.3" width="175.3" height="98.7" fill="#1b2236"/>
+  <rect x="104.7" y="68.7" width="38.6" height="55.9" rx="4" fill="#ff135b"/>
+  <rect x="150" y="68.7" width="29.3" height="55.9" rx="4" fill="#2a3450"/>
+  <rect x="186" y="68.7" width="29.3" height="55.9" rx="4" fill="#2a3450"/>
+  <circle cx="53" cy="57.3" r="4" fill="#3a3d42" stroke="#23252a" stroke-width="1.2"/>
+  <circle cx="267" cy="57.3" r="4" fill="#3a3d42" stroke="#23252a" stroke-width="1.2"/>
+  <circle cx="284" cy="60" r="1.2" fill="#c23c9a"/>
+  <path d="M37.3 68.8L48.7 68.8L48.7 81L60.8 81L60.8 92.3L48.7 92.3L48.7 104.5L37.3 104.5L37.3 92.3L25.2 92.3L25.2 81L37.3 81Z" fill="#3a3d42" stroke="#23252a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="43" cy="86.6" r="2.7" fill="#55585e"/>
+  <circle cx="277" cy="74" r="6.7" fill="#3a3d42" stroke="#23252a" stroke-width="1.2"/>
+  <circle cx="264" cy="87" r="6.7" fill="#3a3d42" stroke="#23252a" stroke-width="1.2"/>
+  <circle cx="290" cy="87" r="6.7" fill="#3a3d42" stroke="#23252a" stroke-width="1.2"/>
+  <circle cx="277" cy="100" r="6.7" fill="#3a3d42" stroke="#23252a" stroke-width="1.2"/>
+  <circle cx="43" cy="131.3" r="16.7" fill="#5aa9cf" stroke="#17456b" stroke-width="1.8"/>
+  <circle cx="43" cy="131.3" r="11.7" fill="#4a4a4c" stroke="#2e2e31" stroke-width="1.2"/>
+  <circle cx="43" cy="131.3" r="7" fill="none" stroke="#2e2e31" stroke-width="1.2"/>
+  <circle cx="277" cy="131.3" r="16.7" fill="#5aa9cf" stroke="#17456b" stroke-width="1.8"/>
+  <circle cx="277" cy="131.3" r="11.7" fill="#4a4a4c" stroke="#2e2e31" stroke-width="1.2"/>
+  <circle cx="277" cy="131.3" r="7" fill="none" stroke="#2e2e31" stroke-width="1.2"/>
+</svg>

@@ -416,14 +416,12 @@ h3 {
 /* Emulated Systems Cards */
 .systems-grid,
 .transfer-grid,
-.device-grid,
-.roadmap-grid {
+.device-grid {
   row-gap: 1.5rem;
 }
 article.system-card,
 article.transfer-card,
-article.device-card,
-article.roadmap-card {
+article.device-card {
   display: flex;
   flex-direction: column;
   height: 100%;
@@ -485,8 +483,7 @@ article.roadmap-card {
 }
 
 /* Transfer Cards */
-.transfer-badge,
-.roadmap-badge {
+.transfer-badge {
   align-self: flex-start;
   display: inline-block;
   padding: 0.15rem 0.6rem;
@@ -603,7 +600,7 @@ article.roadmap-card {
   border: 1px solid var(--mu-muted-border-color);
   border-radius: 999px;
   background: var(--mu-card-background-color);
-  color: var(--mu-color);
+  color: var(--mu-contrast);
   font-size: 0.85rem;
   font-weight: 600;
   cursor: pointer;
@@ -626,10 +623,6 @@ article.roadmap-card {
 
 /* Device Cards */
 .device-illust {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  aspect-ratio: 8 / 5;
   padding: 0.5rem;
   margin-bottom: 1rem;
   border: 1px solid var(--mu-muted-border-color);
@@ -637,12 +630,8 @@ article.roadmap-card {
   background: var(--mu-background-color);
 }
 .device-illust img {
+  display: block;
   width: 100%;
-  height: auto;
-}
-.device-illust svg {
-  width: 100%;
-  max-width: 210px;
   height: auto;
 }
 .device-meta {
@@ -699,14 +688,6 @@ article.roadmap-card {
 .device-download {
   padding: 0.45rem 0.85rem;
   font-size: 0.85rem;
-}
-.roadmap-card h3 {
-  margin: 0 0 0.5rem;
-}
-.roadmap-card > p {
-  margin: 0;
-  color: var(--mu-muted-color);
-  font-size: 0.9rem;
 }
 
 /* Footer */

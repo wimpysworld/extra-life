@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Retroid Pocket Duo Lite</title>
+  <path d="M93.8 10.9L226.2 10.9Q239.5 10.9 239.5 24.2L239.5 89.9Q239.5 93.8 235.6 93.8L84.4 93.8Q80.5 93.8 80.5 89.9L80.5 24.2Q80.5 10.9 93.8 10.9Z" fill="#b9aeac" stroke="#7b706e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M84 105.5L235.9 105.5Q239.5 105.5 239.5 109L239.5 176.3Q239.5 189.6 226.2 189.6L93.8 189.6Q80.5 189.6 80.5 176.3L80.5 109Q80.5 105.5 84 105.5Z" fill="#b9aeac" stroke="#7b706e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="95.2" y="15" width="129.6" height="74.9" rx="1.4" fill="#c4b9b1" stroke="#9d918a" stroke-width="1.2"/>
+  <rect x="97.7" y="17.1" width="124.4" height="70" fill="#1b2236"/>
+  <rect x="120.7" y="32.3" width="27.4" height="39.7" rx="2.8" fill="#ff135b"/>
+  <rect x="152.8" y="32.3" width="20.8" height="39.7" rx="2.8" fill="#2a3450"/>
+  <rect x="178.3" y="32.3" width="20.8" height="39.7" rx="2.8" fill="#2a3450"/>
+  <rect x="81.5" y="30.9" width="2.7" height="8.5" rx="1.1" fill="#d3cac7" stroke="#7b706e" stroke-width="1"/>
+  <rect x="235.8" y="30.9" width="2.7" height="8.5" rx="1.1" fill="#d3cac7" stroke="#7b706e" stroke-width="1"/>
+  <rect x="100" y="94.5" width="120" height="11.4" rx="3.2" fill="#a99e9c" stroke="#7b706e" stroke-width="1.5"/>
+  <rect x="80.8" y="95.2" width="19.2" height="9.9" rx="3.2" fill="#b9aeac" stroke="#7b706e" stroke-width="1.5"/>
+  <rect x="220" y="95.2" width="19.2" height="9.9" rx="3.2" fill="#b9aeac" stroke="#7b706e" stroke-width="1.5"/>
+  <rect x="112.9" y="109.4" width="94.1" height="75.4" rx="2.1" fill="#a3968e" stroke="#877a73" stroke-width="1.2"/>
+  <rect x="117" y="113.3" width="85.9" height="64.4" fill="#1b2236"/>
+  <path d="M93.6 117.2L101 117.2L101 123.8L107.6 123.8L107.6 131.2L101 131.2L101 137.8L93.6 137.8L93.6 131.2L87 131.2L87 123.8L93.6 123.8Z" fill="#474348" stroke="#2c2a2f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="97.3" cy="127.5" r="1.8" fill="#5c575e"/>
+  <circle cx="97.8" cy="156.1" r="12.4" fill="#353135"/>
+  <circle cx="97.8" cy="156.1" r="8.9" fill="#4f4a4f" stroke="#726c72" stroke-width="1.2"/>
+  <circle cx="97.8" cy="156.1" r="5.5" fill="none" stroke="#726c72" stroke-width="1.2"/>
+  <circle cx="221.7" cy="156.1" r="12.4" fill="#353135"/>
+  <circle cx="221.7" cy="156.1" r="8.9" fill="#4f4a4f" stroke="#726c72" stroke-width="1.2"/>
+  <circle cx="221.7" cy="156.1" r="5.5" fill="none" stroke="#726c72" stroke-width="1.2"/>
+  <circle cx="222.3" cy="119.3" r="4.3" fill="#2f46d0" stroke="#1f2f93" stroke-width="1.2"/>
+  <circle cx="213.8" cy="127.5" r="4.3" fill="#2fa83a" stroke="#1d7426" stroke-width="1.2"/>
+  <circle cx="230.8" cy="127.5" r="4.3" fill="#cf2733" stroke="#8f1820" stroke-width="1.2"/>
+  <circle cx="222.3" cy="135.7" r="4.3" fill="#e6c01e" stroke="#a88b0e" stroke-width="1.2"/>
+  <circle cx="106.7" cy="111.7" r="2.7" fill="#c9bfbc" stroke="#8f8481" stroke-width="1.2"/>
+  <circle cx="213.2" cy="111.7" r="2.7" fill="#c9bfbc" stroke="#8f8481" stroke-width="1.2"/>
+  <circle cx="106.7" cy="175.6" r="2.7" fill="#c9bfbc" stroke="#8f8481" stroke-width="1.2"/>
+  <circle cx="213.2" cy="175.6" r="2.7" fill="#c9bfbc" stroke="#8f8481" stroke-width="1.2"/>
+  <rect x="88.6" y="174.7" width="10.3" height="1.6" rx="0.7" fill="#5a5152"/>
+  <rect x="220.9" y="174.7" width="10.3" height="1.6" rx="0.7" fill="#5a5152"/>
+  <circle cx="91.8" cy="112.6" r="0.7" fill="#3a3435"/>
+</svg>

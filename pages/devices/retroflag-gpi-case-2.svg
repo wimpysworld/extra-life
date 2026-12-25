@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>RetroFlag GPi Case 2</title>
+  <rect x="122.4" y="8.5" width="5" height="2.9" rx="0.6" fill="#8d8e98" stroke="#5f606b" stroke-width="1"/>
+  <path d="M108.2 10L211.8 10Q214.8 10 214.8 12.9L214.8 166.6C214.8 179.5 204.2 190 191.4 190L109.4 190Q105.2 190 105.2 185.8L105.2 12.9Q105.2 10 108.2 10Z" fill="#c5c0c6" stroke="#7f7a82" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M105.9 20L214.1 20M114.6 10.6L114.6 20M205.8 10.6L205.8 20" fill="none" stroke="#7f7a82" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="118.4" y="13.3" width="22.7" height="4.6" rx="2.3" fill="#b0abb2" stroke="#7f7a82" stroke-width="1"/>
+  <rect x="114" y="25.2" width="91.8" height="69.9" rx="3.8" fill="#555764"/>
+  <rect x="120.5" y="30.9" width="78.8" height="59" fill="#1b2236"/>
+  <rect x="127.2" y="43.8" width="22.9" height="33.1" rx="2.4" fill="#ff135b"/>
+  <rect x="154" y="43.8" width="17.3" height="33.1" rx="2.4" fill="#2a3450"/>
+  <rect x="175.3" y="43.8" width="17.3" height="33.1" rx="2.4" fill="#2a3450"/>
+  <path d="M122.8 118.9L132.4 118.9L132.4 127.4L140.9 127.4L140.9 137L132.4 137L132.4 145.6L122.8 145.6L122.8 137L114.2 137L114.2 127.4L122.8 127.4Z" fill="#2b2b2f" stroke="#151518" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="127.6" cy="132.2" r="2.3" fill="#47474d"/>
+  <path d="M199.5 128.5L181.8 136.8" fill="none" stroke="#b0abb2" stroke-width="17.520278099652376" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="191.2" cy="110.7" r="6.5" fill="#6f2249" stroke="#45142e" stroke-width="1.2"/>
+  <circle cx="173.5" cy="119.1" r="6.5" fill="#6f2249" stroke="#45142e" stroke-width="1.2"/>
+  <circle cx="199.5" cy="128.5" r="6.5" fill="#6f2249" stroke="#45142e" stroke-width="1.2"/>
+  <circle cx="181.8" cy="136.8" r="6.5" fill="#6f2249" stroke="#45142e" stroke-width="1.2"/>
+  <circle cx="150.7" cy="143.7" r="4.2" fill="#e6e3e8" stroke="#7f7a82" stroke-width="1"/>
+  <circle cx="164.9" cy="143.7" r="4.2" fill="#e6e3e8" stroke="#7f7a82" stroke-width="1"/>
+  <path d="M141.5 159.8L149.9 155.9" fill="none" stroke="#b0abb2" stroke-width="7.508690614136733" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M141.5 159.8L149.9 155.9" fill="none" stroke="#6c6b7d" stroke-width="4.58864426419467" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M159.3 159.8L167.6 155.9" fill="none" stroke="#b0abb2" stroke-width="7.508690614136733" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M159.3 159.8L167.6 155.9" fill="none" stroke="#6c6b7d" stroke-width="4.58864426419467" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M174.1 171.2L181.4 186" fill="none" stroke="#77768a" stroke-width="2.085747392815759" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M179.5 168.2L186.8 183" fill="none" stroke="#77768a" stroke-width="2.085747392815759" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M184.9 165.1L192.2 179.9" fill="none" stroke="#77768a" stroke-width="2.085747392815759" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M190.3 162.1L197.6 176.9" fill="none" stroke="#77768a" stroke-width="2.085747392815759" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M195.8 159L203.1 173.9" fill="none" stroke="#77768a" stroke-width="2.085747392815759" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M201.2 156L208.5 170.8" fill="none" stroke="#77768a" stroke-width="2.085747392815759" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="146.3" y="181.7" width="16.3" height="4.2" rx="2.1" fill="#b0abb2" stroke="#7f7a82" stroke-width="1"/>
+</svg>

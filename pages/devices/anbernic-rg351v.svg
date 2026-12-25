@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>Anbernic RG351V</title>
+  <rect x="96.2" y="40" width="2" height="20" rx="0.6" fill="#3a3d45" stroke="#6b707c" stroke-width="1.2"/>
+  <rect x="221.8" y="40" width="2" height="9.6" rx="0.6" fill="#3a3d45" stroke="#6b707c" stroke-width="1.2"/>
+  <path d="M100.8 10.4L219.2 10.4C221.2 10.4 222.8 12 222.8 14L222.8 166C222.8 179 211.8 189.6 198.8 189.6L102 189.6C99.2 189.6 97.2 187.6 97.2 184.8L97.2 14C97.2 12 98.8 10.4 100.8 10.4Z" fill="#aaa9b4" stroke="#6a6975" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M97.6 15.6L222.4 15.6" fill="none" stroke="#8f8e9a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="105.4" y="18.6" width="109" height="86" rx="1.6" fill="#26272c"/>
+  <rect x="111.8" y="23" width="95.6" height="71.6" fill="#1b2236"/>
+  <rect x="119.9" y="38.7" width="27.7" height="40.2" rx="2.9" fill="#ff135b"/>
+  <rect x="152.4" y="38.7" width="21" height="40.2" rx="2.9" fill="#2a3450"/>
+  <rect x="178.2" y="38.7" width="21" height="40.2" rx="2.9" fill="#2a3450"/>
+  <rect x="148" y="98.3" width="24" height="2.2" rx="1.1" fill="#8a8f9c"/>
+  <path d="M118.1 109L127.5 109L127.5 119.5L138 119.5L138 128.9L127.5 128.9L127.5 139.4L118.1 139.4L118.1 128.9L107.6 128.9L107.6 119.5L118.1 119.5Z" fill="#2b2c30" stroke="#17181b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="122.8" cy="124.2" r="2.3" fill="#45464b"/>
+  <ellipse cx="159.8" cy="115.2" rx="3.2" ry="2.8" fill="#2b2c30" stroke="#17181b" stroke-width="1.2"/>
+  <circle cx="159.8" cy="128.4" r="0.7" fill="#2b2c30"/>
+  <circle cx="196.8" cy="113.6" r="5.6" fill="#2b2c30" stroke="#17181b" stroke-width="1.2"/>
+  <circle cx="186" cy="124.4" r="5.6" fill="#2b2c30" stroke="#17181b" stroke-width="1.2"/>
+  <circle cx="207.6" cy="124.4" r="5.6" fill="#2b2c30" stroke="#17181b" stroke-width="1.2"/>
+  <circle cx="196.8" cy="135.2" r="5.6" fill="#2b2c30" stroke="#17181b" stroke-width="1.2"/>
+  <path d="M146.2 148L155.4 142.4" fill="none" stroke="#2b2c30" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M164.2 148L173.4 142.4" fill="none" stroke="#2b2c30" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="123.4" cy="163" r="15" fill="#9897a3" stroke="#858491" stroke-width="1.2"/>
+  <circle cx="123.4" cy="163" r="10.4" fill="#2b2c30" stroke="#4b4e56" stroke-width="1.2"/>
+  <circle cx="123.4" cy="163" r="6.4" fill="none" stroke="#4b4e56" stroke-width="1.2"/>
+  <path d="M184.6 171.6L191.8 182.4" fill="none" stroke="#6a6975" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M188.8 169.4L195.8 180.2" fill="none" stroke="#6a6975" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M193 167.2L199.8 178" fill="none" stroke="#6a6975" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M197.2 165L203.8 175.8" fill="none" stroke="#6a6975" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M201.4 162.8L207.8 173.6" fill="none" stroke="#6a6975" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M205.6 160.6L211.8 171.4" fill="none" stroke="#6a6975" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

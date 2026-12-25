@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200">
+  <title>RetroFlag MegaPi Case</title>
+  <path d="M35.7 16.4L284.2 16.4Q297.7 16.4 298.5 23L309.7 117.7L309.7 174.1Q309.7 183.6 300.2 183.6L19.8 183.6Q10.3 183.6 10.3 174.1L10.3 117.7L21.5 23Q22.3 16.4 35.7 16.4Z" fill="#26272c"/>
+  <path d="M32.4 16.4L287.6 16.4Q297.7 16.4 298.3 21.3L309.1 112.7Q309.7 117.7 298.7 117.7L21.3 117.7Q10.3 117.7 10.9 112.7L21.7 21.3Q22.3 16.4 32.4 16.4Z" fill="#303137"/>
+  <path d="M21.1 26.6L70.7 26.6L67 75.4L15.3 75.4Z" fill="#222328" stroke="#494b54" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22.3 30.2L68.7 30.2M21.9 34.2L68.4 34.2M21.4 38.1L68.1 38.1M21 42.1L67.8 42.1M20.5 46L67.5 46M20 50L67.2 50M19.6 54L66.8 54M19.1 57.9L66.5 57.9M18.7 61.9L66.2 61.9M18.2 65.8L65.9 65.8M17.7 69.8L65.6 69.8M17.3 73.7L65.3 73.7" fill="none" stroke="#494b54" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M13.9 87.2L106.8 87.2M278.9 87.2L305.7 84.3" fill="none" stroke="#494b54" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="191.1" cy="62.2" rx="87.5" ry="41.2" fill="#17181c" stroke="#50525b" stroke-width="1.3"/>
+  <ellipse cx="191.1" cy="62.2" rx="74.2" ry="34.9" fill="#34353b"/>
+  <path d="M135.2 44.4L246.9 44.4Q256.2 44.4 256.6 48.8L256.6 49.2Q256.9 53.6 247.6 53.6L135 53.6Q125.6 53.6 125.7 49.2L125.7 48.8Q125.9 44.4 135.2 44.4Z" fill="#17181c" stroke="#50525b" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M160.3 68L222.2 68L223.5 92.7L160.4 92.7Z" fill="#17181c"/>
+  <path d="M171 77.7L212.1 77.7L212.3 82L171 82Z" fill="#d9b25a"/>
+  <path d="M222.8 100.6L207.7 102.4L192.2 103L176.6 102.4L161.5 100.6L165.6 95.5L178.6 97.1L192.1 97.6L205.5 97.1L218.4 95.5Z" fill="#b0246e"/>
+  <ellipse cx="192.1" cy="99.7" rx="2.5" ry="1.2" fill="#ff3b3b"/>
+  <path d="M40.3 87.2L103.2 87.2Q106.1 87.2 106 88.5L104.9 114.2Q104.8 115.5 101.9 115.5L37.6 115.5Q34.7 115.5 34.8 114.2L37.3 88.5Q37.5 87.2 40.3 87.2Z" fill="#222328" stroke="#494b54" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M48.8 88.9L59.5 88.9L57.8 109.9L46.9 109.9Z" fill="#17181c"/>
+  <path d="M46.4 91.5L62.1 91.5L61.6 98.1L45.8 98.1Z" fill="#5a5c66"/>
+  <path d="M72.7 88.9L99.9 88.9L99.6 94.1L72.4 94.1Z" fill="#17181c" stroke="#494b54" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M72.7 104.5L98.1 104.5L97.8 109.1L72.4 109.1Z" fill="#2f7de1"/>
+  <path d="M268 109.6L294.9 109.6L295.2 112.3L268.2 112.3Z" fill="#c9cbd3"/>
+  <path d="M10.3 117.7L309.7 117.7" fill="none" stroke="#494b54" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M10.3 158.7L309.7 158.7" fill="none" stroke="#494b54" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="213.4" y="127.9" width="83.4" height="24.9" rx="2.2" fill="#1c1d21" stroke="#494b54" stroke-width="1.2"/>
+  <rect x="220" y="133.8" width="27.1" height="12.4" rx="1.2" fill="#0d0e12" stroke="#8c909c" stroke-width="1.2"/>
+  <rect x="223.5" y="138.3" width="20" height="3.5" rx="0.7" fill="#5d606a"/>
+  <rect x="262.8" y="133.8" width="27.1" height="12.4" rx="1.2" fill="#0d0e12" stroke="#8c909c" stroke-width="1.2"/>
+  <rect x="266.4" y="138.3" width="20" height="3.5" rx="0.7" fill="#5d606a"/>
+  <path d="M35.7 16.4L284.2 16.4Q297.7 16.4 298.5 23L309.7 117.7L309.7 174.1Q309.7 183.6 300.2 183.6L19.8 183.6Q10.3 183.6 10.3 174.1L10.3 117.7L21.5 23Q22.3 16.4 35.7 16.4Z" fill="none" stroke="#6b707c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
