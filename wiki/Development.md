@@ -23,6 +23,7 @@ Run `just` with no arguments to list all recipes in the repository `justfile`. T
 | `just devices` | Lists all supported SoC variant IDs (`VARIANT_ID`), device IDs (`nixos/devices/devices.toml`), and retro case IDs. |
 | `just check` | Evaluates every `nixosConfigurations.<name>.config.system.build.toplevel.drvPath` and every per-system package and formatter derivation for the host system. |
 | `just fmt` | Runs `deadnix`, `statix fix`, and `nix fmt` (`nixfmt-tree`) across the repository or on specific paths. |
+| `just device-cards` | Builds the device cards in `pages/devices.html` from `nixos/devices/cards.toml`. Run it after you edit that file. |
 | `just build-pkg [pkg]` | Builds a single package from the flake (defaults to `ludo`) and writes the symlink to `result-<pkg>`. |
 | `just build-disk [target]` | Resolves `target` to a variant ID and builds the GUID Partition Table (GPT) disk image into `result-disk` or `result-disk-<variant>`. |
 | `just build-iso` | Builds the live bootable ISO image (`.#iso`) into `result-iso` and copies it to `.vm/extra-life.iso`. |

@@ -226,6 +226,10 @@ build-world logs="dist/build-world":
     done <<< "${families}"
     exit "${result}"
 
+# Build the device cards in pages/devices.html from nixos/devices/cards.toml
+device-cards:
+    python3 just/project/device-cards.py
+
 # Format Nix files
 fmt *paths:
     #!/usr/bin/env bash

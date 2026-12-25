@@ -471,6 +471,7 @@
                 nixfmt
                 nixfmt-tree
                 opentofu
+                python3
                 rclone
                 sops
                 statix
