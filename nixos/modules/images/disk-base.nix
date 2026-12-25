@@ -108,7 +108,7 @@ let
         dosfstools
         mtools
         e2fsprogs
-        squashfsTools
+        squashfs-tools
         erofs-utils
         btrfs-progs
         xfsprogs
@@ -501,6 +501,7 @@ in
     };
 
     image.repart = {
+      enable = true;
       name = "extra-life-${variantId}";
       partitions = {
         "10-boot".repartConfig = {
