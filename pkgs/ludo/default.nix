@@ -35,6 +35,10 @@ buildGoModule (_finalAttrs: {
 
   vendorHash = "sha256-ygteyccbRPHkAaMHw2R9geSQmKBTvOqRxLzVj5wJpmg=";
 
+  # The module download step inherits preBuild, which needs the vendor directory
+  # that this step has yet to create.
+  overrideModAttrs = _: { preBuild = ""; };
+
   subPackages = [ "." ];
 
   tags = [ "wayland" ];
