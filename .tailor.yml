@@ -1,4 +1,4 @@
-# Initially fitted by tailor on 2026-10-28
+# Refitted by tailor on 2026-12-25
 license: BlueOak-1.0.0
 
 languages:
@@ -13,11 +13,12 @@ mcp:
 
 repository:
   description: "Give Classic Games Extra Life on Modern Hardware 🕹️"
-  homepage: "https://extralife.wimpys.world"
+  homepage: https://extralife.wimpys.world
   has_wiki: true
   has_discussions: false
   has_projects: false
   has_issues: true
+  pull_request_creation_policy: all
   allow_merge_commit: false
   allow_squash_merge: true
   allow_rebase_merge: true
@@ -132,13 +133,14 @@ pages:
   enabled: true
   generator: static
   path: pages
+  cname: extralife.wimpys.world
   links:
     website: https://wimpys.world/
     forum: ""
     x: ""
-    bluesky: "https://bsky.app/profile/wimpys.world"
+    bluesky: https://bsky.app/profile/wimpys.world
     mastodon: "https://wimpysworld.social/@martin"
-    linkedin: "https://linkedin.com/in/martinwimpress"
+    linkedin: https://linkedin.com/in/martinwimpress
     slack: ""
     discord: https://discord.com/invite/vUsydfP
     matrix: ""
@@ -150,14 +152,14 @@ pages:
     instagram: ""
     pixelfed: ""
     steam: ""
-    itchio: ""    
+    itchio: ""
     patreon: ""
     github_sponsors: https://github.com/sponsors/flexiondotorg
     kofi: ""
     email: ""
     feed: ""
-  cname: extralife.wimpys.world
   # branch: main
+  # cname: www.example.com
   # Static only. Omit links to leave the page unchanged; {} clears its marked links.
   # Use full HTTPS URLs, or a bare address for email. Empty values add no icon.
   # links:
